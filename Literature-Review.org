@@ -33,4 +33,4 @@ Machine learning is one of the most popular approach today that understand patte
 
 [12] Iqbal, Z., Qadir, J., Mian, A.N. and Kamiran, F. (2017, 17 August). Machine Learning Based Student Grade Prediction: A Case Study,https://www.researchgate.net/publication/319350236_Machine_Learning_Based_Student_Grade_Prediction_A_Case_Study
 
-[13] Shahiri, A.M., Husain, W., Rashid, N.A. (2015). A Review on Predicting Student's Performance Using Data Mining Techniques. Procedia Computer Science, vol. 72, pg. 414-422
+[13] Shahiri, A.M., Husain, W., Rashid, N.A. (2015). A Review on Predicting Student's Performance Using Data Mining Techniques. Procedia Computer Science, vol. 72, pp. 414-422
