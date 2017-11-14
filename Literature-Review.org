@@ -46,6 +46,7 @@ A study from University Sains Malaysia has provided an overview to predict stude
 [4] Blikstein, P., Worsley, M., Piech, C., Sahami, M., Cooper, S., & Koller, D. (2014). Programming pluralism: Using learning analytics to detect patterns in the learning of computer programming. Journal of the Learning Sciences, 23(4), 561-599.
 
 [5] Vorhies, W. (2015). Data Science Central. Predictive Analytics Goes to College – to Predict Student Success.
+
 [6] University of Maryland University College.(2015).
 
 [7] Borray A. & Review,C.E.( 2017, April 26). Predictive Analytics For Student Success. Accessed Time: 01 October 2017, http://www.umuc.edu/documents/upload/developing-data- driven-predictive-models-of- student-success-final.pdf
@@ -56,7 +57,7 @@ A study from University Sains Malaysia has provided an overview to predict stude
 
 [10] Kamanetz, Anya. (2016, 30 October). How One University Used Big Data To Boost Graduation Rates Accesed Time: 01 October 2017,http://www.npr.org/sections/ed/2016/10/30/499200614/how-one-university-used-big-data-to-boost-graduation-rates
 
-[11] Hunt, M., Lin, S., Kulkarni, C., Predicting Course Gradeshttp://cs229.stanford.edu/proj2010/HuntLinKulkarni-PredictingCourseGrades.pdf
+[11] Hunt, M., Lin, S., Kulkarni, C., Predicting Course Grades. http://cs229.stanford.edu/proj2010/HuntLinKulkarni-PredictingCourseGrades.pdf
 
 [12] Iqbal, Z., Qadir, J., Mian, A.N. and Kamiran, F. (2017, 17 August). Machine Learning Based Student Grade Prediction: A Case Study,https://www.researchgate.net/publication/319350236_Machine_Learning_Based_Student_Grade_Prediction_A_Case_Study
 
