@@ -37,14 +37,21 @@ A study from University Sains Malaysia has provided an overview to predict stude
 
 
 ** References
+
 [1] Junco, R., & Clem, C. (2015). Predicting course outcomes with digital textbook usage data. The Internet and Higher Education, 27, 54-63.
+
 [2] Bos, N., Groeneveld, C., Bruggen, J., & Brand‐Gruwel, S. (2016). The use of recorded lectures in education and the impact on lecture attendance and exam performance. British Journal of Educational Technology, 47(5), 906-917.
+
 [3] Macfadyen, L. P., & Dawson, S. (2010). Mining LMS data to develop an “early warning system” for educators: A proof of concept. Computers & education, 54(2), 588-599.
+
 [4] Blikstein, P., Worsley, M., Piech, C., Sahami, M., Cooper, S., & Koller, D. (2014). Programming pluralism: Using learning analytics to detect patterns in the learning of computer programming. Journal of the Learning Sciences, 23(4), 561-599.
+
 [5] Vorhies, W. (2015). Data Science Central. Predictive Analytics Goes to College – to Predict    
 Student Success.
+
 [6] Kamanetz, Anya. (2016, 30 October). How One University Used Big Data To Boost Graduation Rates 
 Accesed Time: 01 October 2017,  http://www.npr.org/sections/ed/2016/10/30/499200614/how-one-university-used-big-data-to-boost-graduation-rates
+
 [7] Borray A. & Review,C.E.( 2017, April 26). Predictive Analytics For Student Success.
     Accessed Time: 01 October 2017,
     http://www.umuc.edu/documents/upload/developing-data- driven-predictive-models-of-student-success-final.pdf
