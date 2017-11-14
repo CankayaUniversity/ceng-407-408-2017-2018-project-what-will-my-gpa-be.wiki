@@ -1,5 +1,4 @@
-#+BEGIN_QUOTE
-What will my GPA be?
+* What will my GPA be?
 
 #+END_QUOTE
 #+BEGIN_QUOTE
