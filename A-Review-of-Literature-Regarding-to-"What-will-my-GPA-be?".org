@@ -40,7 +40,7 @@ In this part of the literature we will mention that how universities use big dat
 2.    Maryland University College (PASS)
 3.    An Application in the University of Darthmouth
 
-These all three projects aimed to able to predict the success of students. The first GSU project is about the graduation rates. They aimed to increasing of the university graduation rates. The second PASS project aimed to monitoring academic progress identifies success factors, and implements interventions that encourage student success and the last project aimed to discover what influences students’ grades. Fig.” “ shows universities datas and project results.
+These all three projects aimed to able to predict the success of students. The first GSU project is about the graduation rates. They aimed to increasing of the university graduation rates. The second PASS project aimed to monitoring academic progress identifies success factors, and implements interventions that encourage student success and the last project aimed to discover what influences students’ grades.The table below shows universities datas and project results.
 
 |Universities|Collected Data|Project Results|
 |---+---+-----|
@@ -52,7 +52,6 @@ These all three projects aimed to able to predict the success of students. The f
 
 The projects are explained in detail below.
 
-Data mining methods were used to identify patterns in students’ online classroom behaviors in the LMS. Students’ were profiled based on course performance and level of engagement in the LMS. Additionally, a predictive model using community college GPA and four online classroom behaviors (i.e., opening a classroom, launching a conference, reading a conference note, creating a response note) were found to predict successful course completion at the student level. Data mining proved to be a fruitful technique for exploring the complexity of the variables included in the KDM. // PASS PROJESİ [7].nci alıntı
 
 *2.1 Georgia State University (GSU) Project*
 
