@@ -92,6 +92,7 @@ In another project about this topic, three different machine languages are used 
 |Iqbal, Qadir, Mian, Kamiran [13]|Evaluate student performance and predicting GPA for a certain course|A real-world data contains 225 undergraduate student from Information Technology University |Restricted Boltzmann Machine, Collaborative Filtering, Matrix Factorization|
 |Shahiri, Husain, Rashid [14]|Overview for predicting student performance and trying to find most significant attribute|Unknown Data|Neural Networks, Decision Tree, Naive Bayes, K-Nearest Neighbor, Support Vector Machines|
 |Blikstein,Worsley,Piech,Sahami,Cooper,Koller [4]|Identify students who need to predict student success|Unknown Data|Cluster analysis algorithm,Machine learning algorithm|
+
 |Vorhies [5]|Using data to predict the success of students|The Student Management System Data|Cluster analysis algorithm,Machine learning algorithm|
 
 *Table 2. List of studies in detail*
