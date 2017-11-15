@@ -34,6 +34,25 @@ Academic research suggests that technological tools can predict results by colle
 ** 2.Models of Predictive Students Success**
 
 In this part of the literature we will mention that how universities use big data and what applications to prediction student success.
+In this part of the literature we will mention that how universities use big data and what applications to prediction student success. As listed below there are three applications about the prediction student success.
+
+1.    Georgia State University (GSU)
+2.    Maryland University College (PASS)
+3.    An Application in the University of Darthmouth
+
+These all three projects aimed to able to predict the success of students. The first GSU project is about the graduation rates. They aimed to increasing of the university graduation rates. The second PASS project aimed to monitoring academic progress identifies success factors, and implements interventions that encourage student success and the last project aimed to discover what influences students’ grades. Fig.” “ shows universities datas and project results.
+
+|Universities|Collected Data|Project Results|
+|---+---+-----|
+|Georgia State University|Analyzed 2.5 million grades earned by students in more than 10 years of courses|The University graduation rates have increased by 6 points since 2013|
+|Maryland University Collage|All students who enrolled in Spring 205 and Spring 2012|Tool can easily predict students' probability of earning a successful first-term GPA at UMUC|
+|University of Darthmouth|Thirty of the University students collected behavioral data|The results is GPA can be affected by where and how students spend their time|
+
+*Table 1. List of projects*
+
+The projects are explained in detail below.
+
+Data mining methods were used to identify patterns in students’ online classroom behaviors in the LMS. Students’ were profiled based on course performance and level of engagement in the LMS. Additionally, a predictive model using community college GPA and four online classroom behaviors (i.e., opening a classroom, launching a conference, reading a conference note, creating a response note) were found to predict successful course completion at the student level. Data mining proved to be a fruitful technique for exploring the complexity of the variables included in the KDM. // PASS PROJESİ [7].nci alıntı
 
 *2.1 Georgia State University (GSU) Project*
 
@@ -67,6 +86,16 @@ Another research from Information Technology University (ITU), Lahore, Pakistan 
 A study from University Sains Malaysia has provided an overview to predict students performances using data mining techniques and they also focused on that how this techniques can use for identifying the most significant attributes in data. In Malaysia, usually final grades which is based on course structure, final exam score, assessment mark and extracurricular activities have used for evaluate to student performance. They [14] proposed a systematical review to support main objective of study which contains identifying the gaps in existing prediction methods and the variables used in analyzing students performance,  to study the existing prediction methods for student performance. In study, they shows a list of attributes and list of methods used in prediction students’ performance. Neural networks are used for high school background, internal and external assessments and student demographics. K-Nearest Neighbor, Naive Bayes and Support Vector Machines are used for internal assessments, cumulative grade point average(CGPA), extra-cirricular activities and Decision trees for many attributes such as scholarship, social network interaction, assessments which has been used the most often and psychometric factors that is identified as student interests, study behavior, engage time and family support. At the end of the study, they found that the most effective method was neural networks. Accuracies of methods are 98% with Neural Networks followed by Decision Trees by 91%, SVM and K-Nearest Neighbor gave the same accuracy. Lastly, Naive Bayes gave lower prediction accuracy with 78%. They also mentioned that result of this work depending on features or attributes  that were used. Neural Networks gave highest prediction because of internal and external assessments. With only one attribute, NN’s accuracy was decreased by 1%.
 
 In another project about this topic, three different machine languages are used to measure student performance. Linear regression, Decision trees, Naive Bayes classifier algorithms are used. In the linear regression method, there is a scoring system for the age of the student and whether they passed the exam[15]. One (1) for past students, zero(0) for past students. The regression algorithm can find approximate values and graph the results. In the regression algorithm, the acceptable value can be between 0 and 1. Decision trees, the age of a student, and GPA, are measured. The value of the test is based on the age and the group. The success of the student is estimated by reaching the result by defining independent variables from each other in the decision tree. The success of the student is estimated by reaching the result by defining independent variables from each other in the decision tree. It uses the P (A \ B) formula to find out the probability. It calculates the achievements of people using age and GPA. It compares the likelihood of transition from 0 to 1 using the same data. The operations performed in the machine languages used are the same, different algorithms are used in the result finding section.
+
+|Study|Purpose|Data|Method|
+|---+---+-----|
+|Hunt, Lin & Kulkarni [12]|Predict student grades using transcripts and courses|CourseRank recommendation system data |Support Vector Machines,  Collaborative Filtering|
+|Iqbal, Qadir, Mian, Kamiran [13]|Evaluate student performance and predicting GPA for a certain course|A real-world data contains 225 undergraduate student from Information Technology University |Restricted Boltzmann Machine, Collaborative Filtering, Matrix Factorization|
+|Shahiri, Husain, Rashid [14]|Overview for predicting student performance and trying to find most significant attribute|Unknown Data|Neural Networks, Decision Tree, Naive Bayes, K-Nearest Neighbor, Support Vector Machines|
+|Empty|Empty|Empty|Empty|
+|Empty|Empty|Empty|Empty|
+
+*Table 2. List of studies in detail*
 
 ** 5.Conclusion
 
