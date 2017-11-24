@@ -133,7 +133,7 @@ In another project about this topic, three different machine languages are used 
 |Hunt, Lin & Kulkarni [12]|Predict student grades using transcripts and courses|CourseRank recommendation system data |Support Vector Machines,  Collaborative Filtering|
 |Iqbal, Qadir, Mian, Kamiran [13]|Evaluate student performance and predicting GPA for a certain course|A real-world data contains 225 undergraduate student from Information Technology University |Restricted Boltzmann Machine, Collaborative Filtering, Matrix Factorization|
 |Shahiri, Husain, Rashid [14]|Overview for predicting student performance and trying to find most significant attribute|Unknown Data|Neural Networks (98%), Decision Tree (91%), Naive Bayes (78%), K-Nearest Neighbor (83%), Support Vector Machines (83%)|
-|Empty|Empty|Empty|Empty|
+|Pojon [15]|Predict students about GPA|Data Mining|MARS,Chi-Square Automatic Interaction Detector, CHAID|
 |Blikstein, Worsley, Piech, Sahami, Cooper, Koller [4]|Estimates for identifying successful students|Unknown Data|Clustering analysis algorithm, Machine learning algorithm|
 |Vorhies [5]|Using data to predict the success of students|The Student Management System Data|Clustering analysis algorithm, Machine learning algorithm|
 
