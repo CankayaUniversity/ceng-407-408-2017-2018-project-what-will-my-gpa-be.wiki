@@ -74,7 +74,7 @@ Andrew Campbell, a computer research professor, found in his research that there
 
 The application rate in higher education increased, business intelligence techniques were applied. Predictive analytics is used in higher education to manage finance, operations, tools and equipment. Predictive analytics is focused on student success in higher education. For higher learning and success in schools, it is necessary to identify specific students and determine their performance. Reliable results are obtained when asking the right research results when performing predictive analysis because it contains certain rules. Predictive analytics is used to push students with predicted skill levels based on test results rather than personal passions and interest [9]. In order to keep students engaged, you must accelerate, automate and optimize your student retention strategies to support them. Maximize your student recruitment with a range of specialist services from QS Enrolment Solutions (formerly Hobsons Solutions). Hobsons is working on student-focused work to encourage many students to succeed. The student has been following regularly since the first year. Even if the students are technically ready, they see themselves at the middle school level. Hobsons aims to change this solution by presenting career advancement solutions to the second-year students until graduation. The students are expected to graduate with regard to the student. The students must make sure that they have achieved their student's success and permanence through strategic record management when applying. This has helped to increase student achievement and make predictions by controlling the student. Hobsons has determined the GPA ratio by increasing the motivation of students with various applications, especially graduate students. 
 
-*3.1 Considerable Fıve Methods for Using Predictive Analytics for Student Success*
+*3.1 Considerable Five Methods for Using Predictive Analytics for Student Success*
 
 There are many important considerations that we need to look into and investigate when starting the journey of using predictive analytics to support student achievement. In one study, it was emphasized that analytics based on guessing are some important points that need to be carefully considered in order to be based on morality. They are explaining more detail five guiding practices into report.
 
@@ -106,8 +106,8 @@ In another project about this topic, three different machine languages are used 
 |Hunt, Lin & Kulkarni [12]|Predict student grades using transcripts and courses|CourseRank recommendation system data |Support Vector Machines,  Collaborative Filtering|
 |Iqbal, Qadir, Mian, Kamiran [13]|Evaluate student performance and predicting GPA for a certain course|A real-world data contains 225 undergraduate student from Information Technology University |Restricted Boltzmann Machine, Collaborative Filtering, Matrix Factorization|
 |Shahiri, Husain, Rashid [14]|Overview for predicting student performance and trying to find most significant attribute|Unknown Data|Neural Networks, Decision Tree, Naive Bayes, K-Nearest Neighbor, Support Vector Machines|
-|Blikstein, Worsley, Piech, Sahami, Cooper, Koller [4]|Identify students who need to predict student success|Unknown Data|Cluster analysis algorithm, Machine learning algorithm|
-|Vorhies [5]|Using data to predict the success of students|The Student Management System Data|Cluster analysis algorithm, Machine learning algorithm|
+|Blikstein, Worsley, Piech, Sahami, Cooper, Koller [4]|Estimates for identifying successful students|Unknown Data|Clustering analysis algorithm, Machine learning algorithm|
+|Vorhies [5]|Using data to predict the success of students|The Student Management System Data|Clustering analysis algorithm, Machine learning algorithm|
 
 
 ** 5.Conclusion
