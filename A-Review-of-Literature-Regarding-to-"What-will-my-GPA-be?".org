@@ -48,11 +48,11 @@ These all three projects aimed to able to predict the success of students. The f
 
 *Table 1. List of projects*
 
-|Universities|Collected Data|Project Results|
+|Universities|Project's Name|Collected Data|Project Results|Purpose in the project
 |---+---+-----|
-|Georgia State University|Analyzed 2.5 million grades earned by students in more than 10 years of courses|The University graduation rates have increased by 6 points since 2013|
-|Maryland University Collage|All students who enrolled in Spring 205 and Spring 2012|Tool can easily predict students' probability of earning a successful first-term GPA at UMUC|
-|University of Darthmouth|Thirty of the University students collected behavioral data|The results are GPA can be affected by where and how students spend their time|
+|Georgia State University|GPS(Graduation and Progression Success)|Analyzed 2.5 million grades earned by students in more than 10 years of courses|The University graduation rates have increased by 6 points since 2013 and Graduates take lessons half a semester ago and also they are limited to spending about $ 12 million.|To better utilize the time of advisers in college and to get more students from the finish line and create a list of factors that affect the chance of graduation
+|Maryland University Collage|PASS (Predictive Analytics for Student Success)|All students who enrolled in Spring 2015 and Spring 2012|Tool can correctly classify 76.8% of students as having a first class GPA success.|Following academic progress and completion of community transfer students, identifying success factors, and implementing interventions that encourage student success.
+|University of Darthmouth|SmartGPA|Thirty of the University students collected behavioral data|The results are GPA can be affected by where and how students spend their time and also the predicted GPA strongly correlates with the facts obtained from students' transcripts (r = 0.81 and p <0.001) and estimates the grade average within ± 0.179 of the reported grades.|They show that with smartphone information, there are a number of important behavioral factors that are significantly related to the term and collective GPA, including time series analysis such as activity, speech interaction, mobility, class participation, learning and party.
 
 
 The projects are explained in detail below.
