@@ -162,8 +162,8 @@ The use of predictive models in higher education is at full speed, or at least i
 
 [4] Blikstein, P., Worsley, M., Piech, C., Sahami, M., Cooper, S., & Koller, D. (2014). Programming pluralism: Using learning analytics to detect patterns in the learning of computer programming. Journal of the Learning Sciences, 23(4), 561-599.
 
-[5] Vorhies, W. (2015). Data Science Central. Predictive Analytics Goes to College – to Predict    
-Student Success.
+[5] Vorhies, W. (2015). Data Science Central. Predictive Analytics Goes to College to Predict    
+Student Success. https://www.datasciencecentral.com/profiles/blogs/predictive-analytics-goes-to-college-to-predict-student-success
 
 [6] Kamanetz, Anya. (2016, 30 October). How One University Used Big Data To Boost Graduation Rates 
 Accesed Time: 01 October 2017,  http://www.npr.org/sections/ed/2016/10/30/499200614/how-one-university-used-big-data-to-boost-graduation-rates
@@ -177,7 +177,7 @@ Accesed Time: 01 October 2017,  http://www.npr.org/sections/ed/2016/10/30/499200
 [9] Vorhies, W., & Hobsons. (2016). Predictive  Analytics Goes to College- to Predict Student   
        Success. Data Science Central.
 
-[10] Ekowo M. & Palmer I. (2017). Predictive Analytics in Higher Education
+[10] Ekowo M. & Palmer I. (2017). Predictive Analytics in Higher Education https://library.educause.edu/resources/2017/4/checklist-for-ipass-predictive-analytics-technology
 
 [11] Checklist for iPASS Predictive Analytics Technology(2017). https://library.educause.edu/resources/2017/4/checklist-for-ipass-predictive-analytics-technology
 
