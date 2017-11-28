@@ -139,6 +139,9 @@ In another project about this topic, three different machine learning algorithms
 
 *Table 3. List of studies in detail*
 
+|Goal|Works|Data|Method|Success Rate|
+|---+---+----+----+---|
+
 |Study|Purpose|Data|Method(Success Rate)|
 |---+---+-----|
 |Hunt, Lin & Kulkarni [12]|Predict student grades using transcripts and courses|CourseRank recommendation system data |Support Vector Machines,  Collaborative Filtering|
