@@ -33,7 +33,9 @@ Sergen İSPİR - 201311026
     1. [[#41-data-for-predicting-student-success][Data for Predicting Student Success]]
     1. [[#42-machine-learning-in-practice][Machine Learning in Practice]]
 
-1. [[#5conclusion][Conclusion]]
+1. [[#5applications][Applications]]
+
+1. [[#6conclusion][Conclusion]]
 
 [[#references][References]]
 
@@ -138,10 +140,6 @@ University Sains Malaysia has provided an overview to predict students performan
 In another project about this topic, three different machine learning algorithms have used to measure student performance. These are Linear regression, Decision trees, Naive Bayes classifier. In the linear regression method, there is a scoring system for the age of the student and whether they passed the exam[15]. One (1) for past students, zero(0) for past students. The regression algorithm can find approximate values and graph the results. In the regression algorithm, the acceptable value can be between 0 and 1. Decision trees, the age of a student, and GPA, are measured. The value of the test is based on the age and the group. The success of the student is estimated by reaching the result by defining independent variables from each other in the decision tree. The success of the student is estimated by reaching the result by defining independent variables from each other in the decision tree. It uses the P (A \ B) formula to find out the probability. It calculates the achievements of people using age and GPA. It compares the likelihood of transition from 0 to 1 using the same data. Different algorithms have used in the result finding section.
 
 *Table 3. List of studies in detail*
-
-|Goal|Works|Data|Method|Success Rate|
-|---+---+----+----+---|
-
 |Study|Purpose|Data|Method(Success Rate)|
 |---+---+-----|
 |Hunt, Lin & Kulkarni [12]|Predict student grades using transcripts and courses|CourseRank recommendation system data |Support Vector Machines,  Collaborative Filtering|
@@ -151,7 +149,12 @@ In another project about this topic, three different machine learning algorithms
 |Blikstein, Worsley, Piech, Sahami, Cooper, Koller [4]|Estimates for identifying successful students|Unknown Data|Clustering analysis|
 |Vorhies [5]|Using data to predict the success of students|The Student Management System Data|Classification model|
 
-** 5.Conclusion
+** 5.Applications
+|Goal|Works|Data|Method|Success Rate|
+|---+---+----+----+---|
+||||||
+
+** 6.Conclusion
 
 The use of predictive models in higher education is at full speed, or at least it is growing rapidly. An in-depth examination of the large number of data collected from multiple systems helps institutions to provide information on how to support student success strategies. On the other hand, there are many benefits for the institutions to focus on the success of their students. For example, the benefits of data sharing, communication, and system-level processes are reduced by ensuring that each section in the base is intersected. In other words, the university contributes to own budget management. The students are focused on the success of the student in the estimated analytical. While aiming at success, students who are at risk should be identified and risk minimized. There must be a plan. Activities and questionnaires are conducted at many schools and universities in relation to predictive analytics. There is no exact method for academic success. It should be concrete when making predictive analytics about the success of a student. The information that he uses must be known in detail, from authorship to working with others. Based on the precise results, the student becomes predictive analytical about the success. At this point, Machine Learning is the key approach to make predictive analysis using big data. As we mentioned, we are going to build a software tool which will predict student GPA with trained data that contains graduated students grades.
 
