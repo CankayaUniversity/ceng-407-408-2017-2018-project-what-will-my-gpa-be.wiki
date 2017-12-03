@@ -1,33 +1,58 @@
->Meltem DAŞDEMİR - 201311014
+#+BEGIN_QUOTE
+Meltem DAŞDEMİR - 201311014
 
->Efnan GÜLKANAT - 201311021
+#+END_QUOTE
+#+BEGIN_QUOTE
+Efnan GÜLKANAT - 201311021
 
->Sergen İSPİR - 201311026
+#+END_QUOTE
+#+BEGIN_QUOTE
+Sergen İSPİR - 201311026
+#+END_QUOTE
 
-### Table of Contents
-1. [Introduction](#1-introduction)
-1. [Overall Description](#2-overall-description)
-1. [Requirements Specification](#3-requirements-specification)
-1. [References](#4-references)
 
-## 1. Introduction
-### 1.1 Purpose
+*** Table of Contents
+1. [[#1-introduction][Introduction]]
+
+    1.1 [[#11-purpose][Purpose]]
+
+    1.2 [[#12-scope-of-project][Scope of Project]]
+
+    1.3 [[#13-glosarry][Glosarry]]
+
+    1.4 [[#14-overview-of-the-document][Overview of the Document]]
+
+1. [[#2-overall-description][Overall Description]]
+
+    2.1 [[#21-product-perspective][Product Perspective]]
+
+    2.2 [[#22-user-characteristic][User Characteristic ]]
+1. [[#3-requirements-specification][Requirements Specification]]
+
+    3.1 [[#31-external-interface-requirements][External Interface Requirements]]
+
+    3.2 [[#32-functional-requirements][Functional Requirements]]
+
+    3.3 [[#33-performance-requirement][Performance Requirements]]
+
+
+* 1. Introduction
+** 1.1 Purpose
 
 This document describes a system capable of estimating the objective GPA Prediction…. There are different conditions for teachers and students in GPA….. 
 In this system, students have the option of calculating GPA and choosing only one lesson and recalculation GPA and it is aimed to inform the teachers about previous lessons information related to GPA or students’ informations with graphs. This document contains information on the following topics. The identified headings specify the specified functions and details of the work to be performed. Otherwise, the SRS document describes the functions and activities of persons using the GPA system. This document describes how stakeholders' needs are addressed.
 
-### 1.2 Scope of Project
+** 1.2 Scope of Project
 Students often want to have future knowledge of the notes. In addition, teachers may want to be informed about GPA or previous lessons’ letter grades and also in universities, there are worries caused by student grades and uncertainty. In the system, teachers can have knowledge about GPA estimation. A system for estimating GPA was developed to remove the problems for teachers and students.
 
 The goal of the GPA estimation system is to create a guide that can be answered by the questions, which may be information for teachers, students and students. Teachers and students use this system by making different entries. Students need to find e-mails and passwords in order to access the system. It is possible for teachers to input by e-mail to the stakeholder. Teachers have detailed information about the lessons of students from past years after they have been logged in.
 
 The GPA system has two user entrances, teachers and students. After entering the user, there are different options for teachers and students. When they enter, teachers can reach all of their grades in the past years and access the graphs based on years of students' GPAs. Students can calculate their average from next year, or choose a course and system calculates new GPA through this chosen lesson. In other words, the fact that students know their future is important to them. For example, if the system calculates a low GPA, the student may be aware of his / her situation and then he / she can fix it and work more. So knowing GPA in advance affects how they will perform in lessons in the future. On the other hand teachers reach the informations about the previous lessons' with students’ success or failures and also they can reach statistical data with graphics or lists of lessons' informations.
 
-### 1.3 Glosarry
-
+** 1.3 Glosarry
 
 |Term|Definition|
-|---+-----|
+|---+---|
 |Participant|The user who interacts with the web address of GPA Prediction. Generally students, dean or warden of the Cankaya University|
 |Stakeholders|Any person who has contribution in the project|
 |Web Site Environment|The environment that allows students learn new GPAs or allows to other important persons to show old lessons’ informations and graphics|
@@ -35,38 +60,145 @@ The GPA system has two user entrances, teachers and students. After entering the
 |Data of previous lessons|All informations about previous lessons. For example, letter grades, how many people passed or failed, graphics of the success rate or failure rate and exc|
 
 
-### 1.4 Overview of the Document
+** 1.4 Overview of the Document
 
 The second part of the document describes functionalities of our project. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.  Requirement Specification chapter is written for software developers and details of the functionality of the project are described in technical terms. 
 
-## 2. Overall Description
-## 2.1 Product Perspective
+* 2. Overall Description
+** 2.1 Product Perspective
 
 GPA Prediction.. : It is a web-based program that allows students to learn future GPAs and also allows teachers or other workers learn previous lessons’ all informations with graphics or lists. The project divided into two parts: student mode and teacher mode.
 Student mode allows student learn future GPAs. Students enter previous lessons’ letter grades then the system calculates new GPA. 
 Teacher mode allows teachers, dean or warden to learn previous lessons’ informations with graphics and lists. 
 
-## 2.1.1. Development Methodology
+*** 2.1.1 Development Methodology
 
 For developing the project, we have planned to use Scrum which is an agile software development methodology. Agile development is opened to change and also ıt allows high level of team communication, fast and continuous product delivery, test-driven understanding and simple and realistic planning. It is incremental and iterative development. Scrum is based on short cycle output generation and feedback thought. It is aimed primarily at developing important requirements for the project. It can easily apply the changes needed throughout the project time. One of Scrum's innovations is the graph of the remaining features / number of days past, showing the progress of the project clearly and continuously. All activities inside the Scrum take place in Sprint.  Every Sprint includes tasks which has own story points and risk points. Development team should have a daily meeting every morning which should be maximum 15 minutes. Product owner is the person who delivers the requirements. Development team is the group of developers who work on the project according to schedule. Thanks to constant feedbacks, it is easier to cope with changes. Sprint is very important feature for Scrum methodology. At the end of each sprint, a part of project has been completed and it has been presented to customer for validation. Thanks to all advantages, Scrum methodology is more proper to our project.
 
-## 2.2 User Characteristic 
+** 2.2 User Characteristic 
 
-### 2.2.1. Participants
+*** 2.2.1 Participants
 
-### 2.2.1.1.
+*2.2.1.1*
 
 Participant must be a student, teacher, dean, warden of the Cankaya University.
 
-### 2.2.1.2.
+*2.2.1.2*
 
 Participant must read and understand Turkish language due to simulation language is Turkish.
 
-### 2.2.1.3. 
+*2.2.1.3*
 
 If participant is a student, he or she must enter at least the first term letter grades.
 
 
-## 3. Requirements Specification
+* 3. Requirements Specification
+** 3.1 External Interface Requirements
 
-## 4. References
+*** 3.1.1 User interfaces
+	
+The user interface will be worked on web application.
+
+*** 3.1.2 Hardware interfaces
+
+There is no external hardware interface requirement.
+
+*** 3.1.3 Software interfaces
+
+There is no external software interface requirement.
+
+*** 3.1.4 Communications interfaces
+
+There is no external communication interface requirement.
+
+** 3.2 Functional Requirements
+
+*** 3.2.1 Login Use Case
+
+*Use Case*
+
+1. Start
+1. Login
+1. Exit
+
+*Diagram*
+	
+Figure 1 Login Use Case
+
+*Brief Description:*
+
+Login Use Case (Figure 1) describes related actions that students and professors(admin) can perform. Both student and professors can use Start and Exit function. Also, diagram has Login as admin function  that professors can use.
+
+*Initial Step by Step Description:*
+
+1. Students and professors should start system with login.
+1. Students must login using student id as username and password.
+1. Professors must login using password that given by system.
+1. Students and professors can exit from system.
+
+*** 3.2.2 Student Control Panel Use Case
+
+*Use Case*
+	
+1. Show transcript
+1. Select GPA prediction
+1. Select course prediction
+1. List past advices
+1. Logout		
+
+*Diagram*
+
+*Brief Description:*
+
+When student login to the system, he/she be able to see own transcript. In system, there will be two option: GPA prediction for semester and final grade score for a certain course. Each section going to provide an advice after make prediction. Also, student can see previous advice list on this panel.
+
+*Initial Step by Step Description:*
+
+1. Student can reach his/her transcript without any action.
+1. If GPA prediction selected by student, he/she is going to direct GPA prediction panel.
+1. If course prediction selected by student, he/she is going to direct course prediction panel.
+1. If list advices selected by student, all past advices will appear on panel.
+1. Student can also logout from system.
+
+*** 3.2.3 GPA Prediction Use Case
+
+*Use Case*
+
+*Diagram*
+	
+*Brief Description:*
+
+*Initial Step by Step Description:*
+
+*** 3.2.4 Final Grade Score Prediction Use Case
+
+*Use Case*
+
+*Diagram*
+
+*Brief Description:*
+
+*Initial Step by Step Description:*
+
+*** 3.2.5 Administrator (Professor) Control Panel Use Case
+
+*Use Case*
+	
+1. List all student transcripts
+1. Detailed report 
+1. Create advice for a students
+1. Share advice and report
+1. GPA prediction for a student
+1. Course prediction for a student
+1. Logout
+
+*Diagram*
+
+*Brief Description:*
+
+In this panel, professors have six different option. Every professor in faculty can list students transcripts. If a professor selects detailed report, he/she going to have students’ past actions, advices, other professors shared reports and prediction list that has been made. Further, professor can create advice list for a certain student. Not only create advice list but GPA prediction and course prediction on behalf of the student as well. Additionally, they can share or send advice or own reports.
+
+** 3.3 Performance Requirement
+
+Web application can work on different web browsers, therefore user’s PC be able to run web browsers.
+
