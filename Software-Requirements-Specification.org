@@ -14,26 +14,24 @@ Sergen İSPİR - 201311026
 *** Table of Contents
 1. [[#1-introduction][Introduction]]
 
-    1.1 [[#11-purpose][Purpose]]
-
-    1.2 [[#12-scope-of-project][Scope of Project]]
-
-    1.3 [[#13-glosarry][Glosarry]]
-
-    1.4 [[#14-overview-of-the-document][Overview of the Document]]
+ 1. [[#11-purpose][Purpose]]
+ 1. [[#12-scope-of-project][Scope of Project]]
+ 1. [[#13-glosarry][Glosarry]]
+ 1. [[#14-overview-of-the-document][Overview of the Document]]
 
 1. [[#2-overall-description][Overall Description]]
 
-    2.1 [[#21-product-perspective][Product Perspective]]
+ 1. [[#21-product-perspective][Product Perspective]]
 
-    2.2 [[#22-user-characteristic][User Characteristic ]]
+ 1. [[#22-user-characteristic][User Characteristic ]]
+ 
 1. [[#3-requirements-specification][Requirements Specification]]
 
-    3.1 [[#31-external-interface-requirements][External Interface Requirements]]
+ 1. [[#31-external-interface-requirements][External Interface Requirements]]
 
-    3.2 [[#32-functional-requirements][Functional Requirements]]
+ 1. [[#32-functional-requirements][Functional Requirements]]
 
-    3.3 [[#33-performance-requirement][Performance Requirements]]
+ 1. [[#33-performance-requirement][Performance Requirements]]
 
 
 * 1. Introduction
@@ -122,8 +120,6 @@ There is no external communication interface requirement.
 1. Exit
 
 *Diagram*
-	
-Figure 1 Login Use Case
 
 *Brief Description:*
 
@@ -164,21 +160,43 @@ When student login to the system, he/she be able to see own transcript. In syste
 
 *Use Case*
 
+1. Select taken courses and grade
+1. Predict semester GPA
+1. Print taken advice
+1. Send report to advisor
+
 *Diagram*
 	
 *Brief Description:*
 
+In this case, student be able to use system for predicting his/her semester GPA. Student should select finished course names and enter course grades. After filling necessary fields, he/she can predict semester grade with click calculate button. In report page, there will be predicted GPA for semester and an advice paragraph which contains steps that student should perform. Student can send detailed report to advisor or print it.
+
 *Initial Step by Step Description:*
+
+1. Student should enter taken courses names and grades.
+1. If student selects predict, a report page that contains GPA will appear.
+1. Student can both print and send report to advisor.
 
 *** 3.2.4 Final Grade Score Prediction Use Case
 
 *Use Case*
 
+1. Select one or more course name
+1. Predict final grade for course
+1. Print taken advice
+1. Send report to advisor
+
 *Diagram*
 
 *Brief Description:*
 
+In this case, student can predict final grade for a certain course. After the prediction, a detailed report which contains grade of course or courses and advice will appear. Student be able to send or print this report.
+
 *Initial Step by Step Description:*
+
+1. Student should select one or more course
+1. If student selects predict, a report page will appear
+1. Student can both print and send report to advisor
 
 *** 3.2.5 Administrator (Professor) Control Panel Use Case
 
