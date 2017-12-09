@@ -114,7 +114,7 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
-https://i.hizliresim.com/kXPDQD.png  
+i.hizliresim.com/kXPDQD.png
 *** 3.2.1 Login Use Case
 
 *Use Case*
@@ -237,4 +237,3 @@ The system gives advice or alerts user immediately.
 *** 3.3.4 Usability
 
 The system is easy to operate and the design of the system is very clear.
-
