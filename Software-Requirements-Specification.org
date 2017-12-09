@@ -114,8 +114,9 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
-[[https://i.hizliresim.com/1GAWgj.png]]
-*** 3.2.1 Login Use Case
+[[https://i.hizliresim.com/a1Zbm7.png]]
+
+*** 3.2.1 Profile Management Use Case
 
 *Use Case*
 
@@ -124,6 +125,7 @@ There is no external communication interface requirement.
 1. Exit
 
 *Diagram*
+
 [[https://i.hizliresim.com/ZOyoqo.png]]
 
 *Brief Description:*
@@ -145,9 +147,11 @@ Login Use Case describes related actions that students and professors(admin) can
 1. Select GPA prediction
 1. Select course prediction
 1. List advices
-1. Logout		
-
+1. Logout
+		
 *Diagram*
+
+[[https://i.hizliresim.com/JOgb5o.png]]
 
 *Brief Description:*
 When student login to the system, he/she be able to see own transcript. In system, there will be two option: GPA prediction for semester and final grade score for a certain course. Each section going to provide an advice after make prediction. Also, student can see previous advice list on this panel.
@@ -173,7 +177,8 @@ When student login to the system, he/she be able to see own transcript. In syste
 1. Logout
 
 *Diagram*
-[[https://i.hizliresim.com/a1ZrQ7.png]]
+
+[[https://i.hizliresim.com/ByB5DQ.png]]
 
 *Brief Description:*
 
