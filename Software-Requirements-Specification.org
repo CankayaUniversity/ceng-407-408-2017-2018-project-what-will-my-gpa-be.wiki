@@ -38,14 +38,17 @@ Sergen İSPİR - 201311026
 ** 1.1 Purpose
 
 This document describes a system capable of estimating the objective GPA Prediction. There are different conditions for teachers and students in GPA prediction. 
-In this system, students have the option of calculating GPA and choosing only one lesson and system calculate new final score through just this choosen lesson. It is aimed to inform the teachers about previous lessons information related to GPA or students’ informations with graphs. This document contains information on the following topics. The identified headings specify the specified functions and details of the work to be performed. Otherwise, the SRS document describes the functions and activities of persons using the GPA system. This document describes how stakeholders' needs are addressed.
+
+In this system, students have the option of calculating future GPA through old lessons' grades and also the system allows students to choosing only one lesson and calculating new final score through just this choosen lesson. On the other hand, the system does not always calculate GPA or notes, it can give advise through these calculations and it warns students who can not graduate because of fail lessons and students who are below a certain grade average. 
+
+In terms of teachers, the system aimed to inform about previous lessons information including who passes, fails, lesson grades or students’ informations with graphs. This document contains information on the following topics. The identified headings specify the specified functions and details of the work to be performed. Otherwise, the SRS document describes the functions and activities of persons using the GPA system. This document describes how stakeholders' needs are addressed.
 
 ** 1.2 Scope of Project
 Students often want to have future knowledge of the notes. In addition, teachers may want to be informed about GPA or previous lessons’ letter grades and also in universities, there are worries caused by student grades and uncertainty. In the system, teachers can have knowledge about GPA estimation. A system for estimating GPA was developed to remove the problems for teachers and students.
 
 The goal of the GPA estimation system is to create a guide that can be answered by the questions, which may be information for teachers, students and students. Teachers and students use this system by making different entries. Students need to find e-mails and passwords in order to access the system. It is possible for teachers to input by e-mail to the stakeholder. Teachers have detailed information about the lessons of students from past years after they have been logged in.
 
-The GPA system has two user entrances, teachers and students. After entering the user, there are different options for teachers and students. When they enter, teachers can reach all of their grades in the past years and access the graphs based on years of students' GPAs. Students can calculate their average from next year, or choose a course and system calculate final score through just this choosen lesson. Each section going to provide an advice after make prediction. In other words, the fact that students know their future is important to them. For example, if the system calculates a low GPA, the student may be aware of his / her situation and then he / she can fix it and work more. So knowing GPA in advance affects how they will perform in lessons in the future. On the other hand teachers reach the informations about the previous lessons' with students’ success or failures and also they can reach statistical data with graphics or lists of lessons' informations.
+The GPA system has two user entrances, teachers and students. After entering the user, there are different options for teachers and students. When they enter, teachers can reach all informations about past years. They can reach all of students' grades, lessons' informations and they can access the graphs based on years of students' GPAs. Students can calculate their average from next year, or choose a course and system calculate final score through just this choosen lesson. Also, they can be warned by system to working hard more through graduation or their GPA's. Each section going to provide an advice after make prediction. In other words, the fact that students know their future is important to them. For example, if the system calculates a low GPA, the student may be aware of his / her situation and then he / she can fix it and work more. So knowing GPA in advance affects how they will perform in lessons in the future. On the other hand teachers reach the informations about the previous lessons' with students’ success or failures and also they can reach statistical data with graphics or lists of lessons' informations.
 
 ** 1.3 Glosarry
 
@@ -66,8 +69,8 @@ The second part of the document describes functionalities of our project. Inform
 ** 2.1 Product Perspective
 
 GPA Prediction: It is a web-based program that allows students to learn future GPAs and also allows teachers or other workers learn previous lessons’ all informations with graphics or lists. The project divided into two parts: student mode and teacher mode.
-Student mode allows student learn future GPAs. Students enter previous lessons’ letter grades then the system calculates new GPA or student choose a lesson and the system calculate new final score through just this choosen lesson. After each calculation the system provide an advice to students.
-Teacher mode allows teachers, dean or warden to learn previous lessons’ informations with graphics and lists and also they do everything that students can do. 
+Student mode allows student learn future GPAs. Students enter previous lessons’ letter grades then the system calculates new GPA or student choose a lesson and the system calculate new final score through just this choosen lesson. After each calculation the system provide an advice to students or alert students.
+Teacher mode allows teachers to learn previous lessons’ informations with graphics and lists and also they can learn all informations about choosen students. On the other hand, they do everything that students can do. 
 
 *** 2.1.1 Development Methodology
 
@@ -123,7 +126,7 @@ There is no external communication interface requirement.
 
 *Brief Description:*
 
-Login Use Case (Figure 1) describes related actions that students and professors(admin) can perform. Both student and professors can use Start and Exit function. Also, diagram has Login as admin function  that professors can use.
+Login Use Case describes related actions that students and professors(admin) can perform. Both student and professors can use Start and Exit function. Also, diagram has Login as admin function  that professors can use.
 
 *Initial Step by Step Description:*
 
