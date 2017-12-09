@@ -114,7 +114,7 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
-[[https://i.hizliresim.com/kXPDQD.png]]
+
 *** 3.2.1 Login Use Case
 
 *Use Case*
