@@ -222,19 +222,19 @@ In this panel, professors have six different option. Every professor in faculty 
 
 ** 3.3 Nonfunctional Requirements
 
-*3.3.1 Adaptability*
+*** 3.3.1 Adaptability
 
 Web application can work on different web browsers, therefore user’s PC be able to run web browsers.
 
-*3.3.2 Security*
+*** 3.3.2 Security
 
 The system keeps all students' informations with high security. 
 
-*3.3.3 Performance*
+*** 3.3.3 Performance
 
 The system gives advice or alerts user immediately.
 
-*3.3.4 Usability*
+*** 3.3.4 Usability
 
 The system is easy to operate and the design of the system is very clear.
 
