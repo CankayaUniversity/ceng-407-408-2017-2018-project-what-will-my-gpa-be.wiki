@@ -126,7 +126,7 @@ There is no external communication interface requirement.
 
 *Diagram*
 
-[[https://i.hizliresim.com/LOqWBb.png]]
+[[https://i.hizliresim.com/V3JJgr.png]]
 
 *Brief Description:*
 
