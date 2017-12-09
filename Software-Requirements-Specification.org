@@ -149,7 +149,6 @@ Login Use Case describes related actions that students and professors(admin) can
 *Diagram*
 
 *Brief Description:*
-
 When student login to the system, he/she be able to see own transcript. In system, there will be two option: GPA prediction for semester and final grade score for a certain course. Each section going to provide an advice after make prediction. Also, student can see previous advice list on this panel.
 
 *Initial Step by Step Description:*
@@ -160,49 +159,7 @@ When student login to the system, he/she be able to see own transcript. In syste
 1. If list advices selected by student, all past advices will appear on panel.
 1. Student can also logout from system.
 
-*** 3.2.3 GPA Prediction Use Case
-
-*Use Case*
-
-1. Select taken courses and grade
-1. Predict semester GPA
-1. Print taken advice
-1. Send report to advisor
-
-*Diagram*
-	
-*Brief Description:*
-
-In this case, student be able to use system for predicting his/her semester GPA. Student should select finished course names and enter course grades. After filling necessary fields, he/she can predict semester grade with click calculate button. In report page, there will be predicted GPA for semester and an advice paragraph which contains steps that student should perform. Student can send detailed report to advisor or print it.
-
-*Initial Step by Step Description:*
-
-1. Student should enter taken courses names and grades.
-1. If student selects predict, a report page that contains GPA will appear.
-1. Student can both print and send report to advisor.
-
-*** 3.2.4 Final Grade Score Prediction Use Case
-
-*Use Case*
-
-1. Select one or more course name
-1. Predict final grade for course
-1. Print taken advice
-1. Send report to advisor
-
-*Diagram*
-
-*Brief Description:*
-
-In this case, student can predict final grade for a certain course. After the prediction, a detailed report which contains grade of course or courses and advice will appear. Student be able to send or print this report.
-
-*Initial Step by Step Description:*
-
-1. Student should select one or more course
-1. If student selects predict, a report page will appear
-1. Student can both print and send report to advisor
-
-*** 3.2.5 Administrator (Professor) Control Panel Use Case
+*** 3.2.3 Professor Control Panel Use Case
 
 *Use Case*
 	
@@ -219,6 +176,7 @@ In this case, student can predict final grade for a certain course. After the pr
 *Brief Description:*
 
 In this panel, professors have six different option. Every professor in faculty can list students transcripts. If a professor selects detailed report, he/she going to have students’ past actions, advices, other professors shared reports and prediction list that has been made. Further, professor can create advice list for a certain student. Not only create advice list but GPA prediction and course prediction on behalf of the student as well. Additionally, they can share or send advice or own reports.
+
 
 ** 3.3 Nonfunctional Requirements
 
