@@ -124,6 +124,7 @@ There is no external communication interface requirement.
 1. Exit
 
 *Diagram*
+[[https://i.hizliresim.com/ZOyoqo.png]]
 
 *Brief Description:*
 
@@ -172,6 +173,7 @@ When student login to the system, he/she be able to see own transcript. In syste
 1. Logout
 
 *Diagram*
+[[https://i.hizliresim.com/a1ZrQ7.png]]
 
 *Brief Description:*
 
