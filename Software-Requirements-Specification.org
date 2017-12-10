@@ -14,36 +14,57 @@ Sergen İSPİR - 201311026
 *** Table of Contents
 1. [[#1-introduction][Introduction]]
 
- 1. [[#11-purpose][Purpose]]
- 1. [[#12-scope-of-project][Scope of Project]]
- 1. [[#13-glosarry][Glosarry]]
- 1. [[#14-overview-of-the-document][Overview of the Document]]
+ * [[#11-purpose][1.1 Purpose]]
+ * [[#12-scope-of-project][1.2 Scope of Project]]
+ * [[#13-glosarry][1.3 Glosarry]]
+ * [[#14-overview-of-the-document][1.4 Overview of the Document]]
 
 1. [[#2-overall-description][Overall Description]]
 
- 1. [[#21-product-perspective][Product Perspective]]
-
- 1. [[#22-user-characteristic][User Characteristic ]]
+ * [[#21-product-perspective][2.1 Product Perspective]]
+  * [[#211-development-methodology][2.1.1 Development Methodology]]
+ * [[#22-user-characteristic][2.2 User Characteristic ]]
+  * [[#221-participants][2.2.1 Participants]]
  
 1. [[#3-requirements-specification][Requirements Specification]]
 
- 1. [[#31-external-interface-requirements][External Interface Requirements]]
-
- 1. [[#32-functional-requirements][Functional Requirements]]
-
- 1. [[#33-performance-requirement][Nonfuctional Requirements]]
-
+ * [[#31-external-interface-requirements][3.1 External Interface Requirements]]
+  * [[#311-user-interfaces][3.1.1 User Interfaces]]
+  * [[#312-hardware-interfaces][3.1.2 Hardware Interfaces]]
+  * [[#313-software-interfaces][3.1.3 Software Interfaces]]
+  * [[#314-communications-interfaces][3.1.4 Communications Interfaces]]
+ * [[#32-functional-requirements][3.2 Functional Requirements]]
+  * [[#321-profile-management-use-case][3.2.1 Profile Management Use Case]]
+  * [[#322-student-control-panel-use-case][3.2.2 Student Control Panel Use Case]]
+  * [[#323-professor-control-panel-use-case][3.2.3 Professor Control Panel Use Case]]
+ * [[#33-nonfunctional-requirements][3.3 Nonfunctional Requirements]]
+  * [[#331-adaptability][3.3.1 Adaptability]]
+  * [[#332-security][3.3.2 Security]]
+  * [[#333-performance][3.3.3 Performance]]
+  * [[#334-usability][3.3.4 Usability]]
 1. [[#4-references][References]]
 
 * List of Figures
 
-Figure 1 GPA Prediction Use Case
+[[#figure-1-login-panel][Figure 1 Login Panel]]
 
-Figure 2 Profile Management Use Case
+[[#figure-2-admin-control-panel][Figure 2 Admin Control Panel]]
 
-Figure 3 Student Control Panel Use Case
+[[#figure-3-student-panel][Figure 3 Student Panel]]
 
-Figure 4 Professor Control Panel Use Case
+[[#figure-4-course-prediction-panel][Figure 4 Course Prediction Panel]]
+
+[[#figure-5-gpa-prediction-panel][Figure 5 GPA Prediction Panel]]
+
+[[#figure-6-result-and-advice-panel][Figure 6 Result and Advice Panel]]
+
+[[#figure-7-gpa-prediction-use-case][Figure 7 GPA Prediction Use Case]]
+
+[[#figure-8-profile-management-use-case][Figure 8 Profile Management Use Case]]
+
+[[#figure-9-student-control-panel-use-case][Figure 9 Student Control Panel Use Case]]
+
+[[#figure-10-professor-control-panel-use-case][Figure 10 Professor Control Panel Use Case]]
 
 
 * 1. Introduction
@@ -112,6 +133,30 @@ If participant is a student, he or she must enter at least the first term letter
 	
 The user interface will be worked on web application.
 
+[[https://i.hizliresim.com/POjv4Q.png]]
+
+*** Figure 1 Login Panel
+
+[[https://i.hizliresim.com/rJGYBM.png]]
+
+*** Figure 2 Admin Control Panel
+
+[[https://i.hizliresim.com/g9Qjz2.png]]
+
+*** Figure 3 Student Panel
+
+[[https://i.hizliresim.com/9Djv8Q.png]]
+
+*** Figure 4 Course Prediction Panel
+
+[[https://i.hizliresim.com/qJz91W.png]]
+
+*** Figure 5 GPA Prediction Panel
+
+[[https://i.hizliresim.com/7yj2Ev.png]]
+
+*** Figure 6 Result and Advice Panel
+
 *** 3.1.2 Hardware interfaces
 
 There is no external hardware interface requirement.
@@ -127,6 +172,8 @@ There is no external communication interface requirement.
 ** 3.2 Functional Requirements
 [[https://i.hizliresim.com/POjvoO.png]]
 
+*** Figure 7 GPA Prediction Use Case
+
 *** 3.2.1 Profile Management Use Case
 
 *Use Case*
@@ -138,6 +185,8 @@ There is no external communication interface requirement.
 *Diagram*
 
 [[https://i.hizliresim.com/V3JJgr.png]]
+
+*** Figure 8 Profile Management Use Case
 
 *Brief Description:*
 
@@ -163,6 +212,8 @@ Login Use Case describes related actions that students and professors(admin) can
 *Diagram*
 
 [[https://i.hizliresim.com/PObb4v.png]]
+
+*** Figure 9 Student Control Panel Use Case
 
 *Brief Description:*
 When student login to the system, he/she be able to see own transcript. In system, there will be two option: GPA prediction for semester and final grade score for a certain course. Each section going to provide an advice after make prediction. Also, student can see previous advice list on this panel.
@@ -192,9 +243,11 @@ When student login to the system, he/she be able to see own transcript. In syste
 
 [[https://i.hizliresim.com/a17PoQ.png]]
 
+*** Figure 10 Professor Control Panel Use Case
+
 *Brief Description:*
 
-In this panel, professors have six different option. Every professor in faculty can list students transcripts. If a professor selects detailed report, he/she going to have students’ past actions, advices, other professors shared reports and prediction list that has been made. Further, professor can create advice list for a certain student. Not only create advice list but GPA prediction and course prediction on behalf of the student as well. And also, professors can also learn the information of the students whatever they want. They can learn by entering school numbers of these students. Additionally, they can share or send advice or own reports.
+In this panel, professors have six different option. Every professor in faculty can list students transcripts. If a professor selects detailed report, he/she going to have students’ past actions, advices, other professors shared reports and prediction list that has been made. Additionally, summarize data with graphic, change of notes by years and other analyzed graphics will be available in report page. Further, professor can create advice list for a certain student. Not only create advice list but GPA prediction and course prediction on behalf of the student as well. And also, professors can also learn the information of the students whatever they want. They can learn by entering school numbers of these students. Additionally, they can share or send advice or own reports.
 
 
 ** 3.3 Nonfunctional Requirements
