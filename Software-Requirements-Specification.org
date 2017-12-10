@@ -33,6 +33,17 @@ Sergen İSPİR - 201311026
 
  1. [[#33-performance-requirement][Nonfuctional Requirements]]
 
+1. [[#4-references][References]]
+
+* List of Figures
+
+Figure 1 GPA Prediction Use Case
+
+Figure 2 Profile Management Use Case
+
+Figure 3 Student Control Panel Use Case
+
+Figure 4 Professor Control Panel Use Case
 
 
 * 1. Introduction
@@ -202,3 +213,5 @@ The system gives advice or alerts user immediately.
 *** 3.3.4 Usability
 
 The system is easy to operate and the design of the system is very clear.
+
+* 4. References
