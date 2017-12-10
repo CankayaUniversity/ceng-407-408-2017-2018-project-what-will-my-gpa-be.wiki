@@ -268,4 +268,4 @@ The system is easy to operate and the design of the system is very clear.
 
 * 4. References
 
-[1]Scrum, A. (2013). What is Scrum?. We’ve been covering Scrum in such detail it makes you sick. And now.
+[1] Scrum, A. (2013). What is Scrum?. We’ve been covering Scrum in such detail it makes you sick. And now.
