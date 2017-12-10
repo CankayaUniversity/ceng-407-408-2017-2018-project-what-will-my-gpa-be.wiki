@@ -180,7 +180,7 @@ When student login to the system, he/she be able to see own transcript. In syste
 *Use Case*
 	
 1. List all student transcripts
-1. Detailed report 
+1. Get detailed report 
 1. Create advice for a students
 1. Share advice and report
 1. Learn Student Informations
