@@ -183,7 +183,8 @@ When student login to the system, he/she be able to see own transcript. In syste
 1. Detailed report 
 1. Create advice for a students
 1. Share advice and report
-1. GPA prediction for a student
+1. Learn Student Informations
+1. GPA predict for a student
 1. Course prediction for a student
 1. Logout
 
@@ -193,7 +194,7 @@ When student login to the system, he/she be able to see own transcript. In syste
 
 *Brief Description:*
 
-In this panel, professors have six different option. Every professor in faculty can list students transcripts. If a professor selects detailed report, he/she going to have students’ past actions, advices, other professors shared reports and prediction list that has been made. Further, professor can create advice list for a certain student. Not only create advice list but GPA prediction and course prediction on behalf of the student as well. Additionally, they can share or send advice or own reports.
+In this panel, professors have six different option. Every professor in faculty can list students transcripts. If a professor selects detailed report, he/she going to have students’ past actions, advices, other professors shared reports and prediction list that has been made. Further, professor can create advice list for a certain student. Not only create advice list but GPA prediction and course prediction on behalf of the student as well. And also, professors can also learn the information of the students whatever they want. They can learn by entering school numbers of these students. Additionally, they can share or send advice or own reports.
 
 
 ** 3.3 Nonfunctional Requirements
