@@ -125,7 +125,7 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
-[[https://i.hizliresim.com/a1Zbm7.png]]
+[[https://i.hizliresim.com/POjvoO.png]]
 
 *** 3.2.1 Profile Management Use Case
 
@@ -190,7 +190,7 @@ When student login to the system, he/she be able to see own transcript. In syste
 
 *Diagram*
 
-[[https://i.hizliresim.com/ByB5DQ.png]]
+[[https://i.hizliresim.com/a17PoQ.png]]
 
 *Brief Description:*
 
