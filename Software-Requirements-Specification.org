@@ -185,7 +185,7 @@ When student login to the system, he/she be able to see own transcript. In syste
 1. Share advice and report
 1. Learn Student Informations
 1. GPA predict for a student
-1. Course prediction for a student
+1. Course predict for a student
 1. Logout
 
 *Diagram*
