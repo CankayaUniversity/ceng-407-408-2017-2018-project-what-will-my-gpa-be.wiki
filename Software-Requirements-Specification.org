@@ -107,7 +107,7 @@ Teacher mode allows teachers to learn previous lessons’ informations with grap
 
 *** 2.1.1 Development Methodology
 
-For developing the project, we have planned to use Scrum which is an agile software development methodology. Agile development is opened to change and also ıt allows high level of team communication, fast and continuous product delivery, test-driven understanding and simple and realistic planning. It is incremental and iterative development. Scrum is based on short cycle output generation and feedback thought. It is aimed primarily at developing important requirements for the project. It can easily apply the changes needed throughout the project time. One of Scrum's innovations is the graph of the remaining features / number of days past, showing the progress of the project clearly and continuously. All activities inside the Scrum take place in Sprint[1].  Every Sprint includes tasks which has own story points and risk points. Development team should have a daily meeting every morning which should be maximum 15 minutes. Product owner is the person who delivers the requirements. Development team is the group of developers who work on the project according to schedule. Thanks to constant feedbacks, it is easier to cope with changes. Sprint is very important feature for Scrum methodology. At the end of each sprint, a part of project has been completed and it has been presented to customer for validation. Thanks to all advantages, Scrum methodology is more proper to our project.
+For developing the project, we have planned to use Scrum which is an agile software development methodology. Agile development is opened to change and also ıt allows high level of team communication, fast and continuous product delivery, test-driven understanding and simple and realistic planning. It is incremental and iterative development. Scrum is based on short cycle output generation and feedback thought. It is aimed primarily at developing important requirements for the project. It can easily apply the changes needed throughout the project time. One of Scrum's innovations [1] is the graph of the remaining features / number of days past, showing the progress of the project clearly and continuously. All activities inside the Scrum take place in Sprint.  Every Sprint includes tasks which has own story points and risk points. Development team should have a daily meeting every morning which should be maximum 15 minutes. Product owner is the person who delivers the requirements. Development team is the group of developers who work on the project according to schedule. Thanks to constant feedbacks, it is easier to cope with changes. Sprint is very important feature for Scrum methodology. At the end of each sprint, a part of project has been completed and it has been presented to customer for validation. Thanks to all advantages, Scrum methodology is more proper to our project.
 
 ** 2.2 User Characteristic 
 
@@ -135,7 +135,7 @@ The user interface will be worked on web application.
 
 [[https://i.hizliresim.com/POjv4Q.png]]
 
-*** Figure 1 Login Panel
+***** /Figure 1 Login Panel/
 
 [[https://i.hizliresim.com/rJGYBM.png]]
 
