@@ -134,28 +134,23 @@ If participant is a student, he or she must enter at least the first term letter
 The user interface will be worked on web application.
 
 [[https://i.hizliresim.com/POjv4Q.png]]
-
-***** /Figure 1 Login Panel/
+******* /Figure 1 Login Panel/
 
 [[https://i.hizliresim.com/rJGYBM.png]]
-
-***** /Figure 2 Admin Control Panel/
+******* /Figure 2 Admin Control Panel/
 
 [[https://i.hizliresim.com/g9Qjz2.png]]
-
-*** Figure 3 Student Panel
+******* /Figure 3 Student Panel/
 
 [[https://i.hizliresim.com/9Djv8Q.png]]
-
-*** Figure 4 Course Prediction Panel
+******* /Figure 4 Course Prediction Panel/
 
 [[https://i.hizliresim.com/qJz91W.png]]
 
-*** Figure 5 GPA Prediction Panel
+******* /Figure 5 GPA Prediction Panel/
 
 [[https://i.hizliresim.com/7yj2Ev.png]]
-
-*** Figure 6 Result and Advice Panel
+******* /Figure 6 Result and Advice Panel/
 
 *** 3.1.2 Hardware interfaces
 
@@ -171,8 +166,7 @@ There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
 [[https://i.hizliresim.com/POjvoO.png]]
-
-*** Figure 7 GPA Prediction Use Case
+     ******* /Figure 7 GPA Prediction Use Case/
 
 *** 3.2.1 Profile Management Use Case
 
@@ -185,8 +179,7 @@ There is no external communication interface requirement.
 *Diagram*
 
 [[https://i.hizliresim.com/V3JJgr.png]]
-
-*** Figure 8 Profile Management Use Case
+           ******* /Figure 8 Profile Management Use Case/
 
 *Brief Description:*
 
@@ -212,8 +205,7 @@ Login Use Case describes related actions that students and professors(admin) can
 *Diagram*
 
 [[https://i.hizliresim.com/PObb4v.png]]
-
-*** Figure 9 Student Control Panel Use Case
+******* /Figure 9 Student Control Panel Use Case/
 
 *Brief Description:*
 When student login to the system, he/she be able to see own transcript. In system, there will be two option: GPA prediction for semester and final grade score for a certain course. Each section going to provide an advice after make prediction. Also, student can see previous advice list on this panel.
@@ -242,8 +234,7 @@ When student login to the system, he/she be able to see own transcript. In syste
 *Diagram*
 
 [[https://i.hizliresim.com/a17PoQ.png]]
-
-*** Figure 10 Professor Control Panel Use Case
+******* /Figure 10 Professor Control Panel Use Case/
 
 *Brief Description:*
 
