@@ -70,13 +70,130 @@ Sergen İSPİR - 201311026
 ** 1.5 Motivation
 * 2. Architecture Design
 ** 2.1 System Design Approach
+
+For developing the project, we have planned to use Scrum which is an agile software development methodology. Agile development is opened to change and also ıt allows high level of team communication, fast and continuous product delivery, test-driven understanding and simple and realistic planning. It is incremental and iterative development. Scrum is based on short cycle output generation and feedback thought. It is aimed primarily at developing important requirements for the project. It can easily apply the changes needed throughout the project time. One of Scrum's innovations [1] is the graph of the remaining features / number of days past, showing the progress of the project clearly and continuously. All activities inside the Scrum take place in Sprint.  Every Sprint includes tasks which has own story points and risk points. Development team should have a daily meeting every morning which should be maximum 15 minutes. Product owner is the person who delivers the requirements. Development team is the group of developers who work on the project according to schedule. Thanks to constant feedbacks, it is easier to cope with changes. Sprint is very important feature for Scrum methodology. At the end of each sprint, a part of project has been completed and it has been presented to customer for validation. Thanks to all advantages, Scrum methodology is more proper to our project.
+
 *** 2.1.1 Class Diagram
+
 ** 2.2Architecture Design of System
-*** 2.2.1 Student
-*** 2.2.2 Professor/Lecturer
-*** 2.2.3 Department Head
-*** 2.2.4 Faculty Head
-*** 2.2.5 University Head
+
+*** 2.2.1 Profile Management
+
+*Summary:* This system is used by all user and admin. Users can login and exit from the system. In addition to this, admin can delete an account, approve participant accounts and add a new admin.
+
+*Actor:* Professors, Rector, Faculty Head,Department Head, Admin
+
+*Precondition:* User must enter the website.
+
+*Basic Sequence:*
+
+1. All participants should start system with login.
+1. All participant login using university mail as username and password.
+1. All users can exit from system by selecting logout button.
+
+*Exception:* Database connection can be failed.
+
+*Post Conditions:* Participant should be enrolled in Cankaya University system.
+
+*Priority:* Low
+
+*** 2.2.2 Mutual Home Page Menu 
+
+*Summary:* This page is used by all users. They can predict of critical courses that directly affect the GPA.
+
+*Actor:* Student, Professor, Rector, Faculty Head, Department Head
+
+*Prediction:* All users must be logged in the system.
+
+*Basic Sequence:*
+
+1. Users can learn critical courses for GPA that determines the high GPA by selecting predict of critical courses for GPA button from Prediction of critical courses for GPA page.
+1. Users can exit from the system by selection exit button.
+
+*Exception:* None 
+
+*Post Conditions:* All users should be enrolled in Cankaya University system.
+
+*Priority:* High
+
+
+*** 2.2.3 Reporting and learning student success page
+
+*Summary:* This page is used by all users excepting student. They can learn prediction of critical courses which causes of dropout of students. They can learn students’ transcript, students’ lessons informations with graphs or lists. Graphs show the comparison of other students’ success with chosen student’s success rate of the each lesson. Lists show the success rate of each spring terms or fall terms and also they can access students’ transcripts.  On the other hand, users get detailed report about: 
+
+-Grade distributions: by course/year, course/program/year, department/year, faculty/year, university/year, professor/year, gender/year
+
+-Graduation distributions: by length/dept/year, length/faculty/year, length/univ/year
+
+-Course success distributions: fail/pass rates by professor/year
+
+-Professor success distributions: fail/pass rates by course/year
+
+-Dropout distributions: by department/year, faculty/year, university/year
+
+-Average GPA distributions: by dept/year, faculty/year, university/year
+
+*Actor:* Professor, Rector, Faculty Head, Department Head
+
+*Prediction:* All users must be logged in the system.
+
+*Basic Sequence:* 
+
+1. Users can learn critical courses for dropout by selecting critical courses for dropout button from mutual home Page menu.
+1. Users can get detailed report by selection the desired report type. For this, they can select detailed report button and select report’s type from mutual home Page menu.
+1. Users can continue the system by selecting detailed report button from mutual home page menu.
+1. Users can exit from the system by selection exit button.
+
+*Exception:* None 
+
+*Post Conditions:* All users should be enrolled in Cankaya University system.
+
+*Priority:* High
+
+*** 2.2.4 Student Home Page Menu
+
+*Summary:* Student can learn prediction of GPA, prediction of course final grade and and also they can view course suggestion.
+
+*Actor:* Student
+
+*Precondition:* Student must be logged in the system.
+
+*Basic Sequence:*
+
+1. Student can learn GPA prediction by selecting predict GPA button from Student Home Page menu. 
+1. Student can display course suggestion for boost GPA.
+1. Student can learn critical courses for GPA prediction by selecting predict critical courses for GPA button from Student Home Page menu.
+1. Student can continue the system by selecting predict course final grade button from Student Home Page menu.
+1. Student can exit from the system by selection exit button.
+
+*Exception:* None 
+
+*Post Conditions:* Student should be enrolled in Cankaya University system.
+
+*Priority:* High
+
+*** 2.2.5 Professor Home Page Menu
+
+*Summary:* Professor can learn length of study and graduation GPA for student, prediction of course final grade for a student and prediction of dropout for a student.
+ 
+*Actor:* Professor
+
+*Precondition:* Professor must be logged in the system.
+
+*Basic Sequence:*
+
+1. Professor can learn length of study and graduation GPA for any student with selecting prediction of length of study and graduation GPA for student button from Professor Home Page menu. 
+1. Professor can continue the system by selecting predict course final grade button for any student from Professor Home Page menu. 
+1. Professor can learn prediction of students’ dropouts with selecting predict of dropout for a student button from Professor Home Page menu.
+1. Professor can exit from the system by selection exit button.
+
+*Exception:* None 
+
+*Post Conditions:* Professor should be enrolled in Cankaya University system.
+
+*Priority:* High
+
+
 ** 2.3Activity Diagram
 * 3. Use Case Realizations
 ** 3.1 Brief Description of Figure X
