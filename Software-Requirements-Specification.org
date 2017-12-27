@@ -165,9 +165,9 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
-[[https://i.hizliresim.com/POjEO8.png]]
+[[https://i.hizliresim.com/8NVgdQ.png]]
 
-***** /Figure 7 GPA Prediction Use Case/
+***** /Figure 7 Predic Student Success Diagram/
 
 *** 3.2.1 Profile Management Use Case
 
@@ -179,74 +179,96 @@ There is no external communication interface requirement.
 
 *Diagram*
 
-[[https://i.hizliresim.com/g9QL70.png]]
+[[https://i.hizliresim.com/MaO6O1.png]]
 
 ***** /Figure 8 Profile Management Use Case/
 
 
 *Brief Description:*
 
-Login Use Case describes related actions that students and professors(admin) can perform. Both student and professors can use Start and Exit function. Also, diagram has Login as admin function  that professors can use.
+Login Use Case describes related actions that all users (admin) can perform. The user of the system should login before starting to use our system. Students must login using student mail as username and password. Professors, Rector, Faculty Head,Department Head must login using uviversity mail as username and password.
 
 *Initial Step by Step Description:*
 
 1. Students and professors should start system with login.
 1. Students must login using student mail as username and password.
-1. Professors must login using username and password.
+1. Professors must login using university mail username and password.
 1. Students and professors can exit from system.
 
-*** 3.2.2 Student Control Panel Use Case
+*** 3.2.2 GPA Predict Use Case
 
-*Use Case*
+*Brief Description:*
+
+Students easily learn new future GPA through old lessons grades. The system access old lesson grades and predicts new GPA.
+
+*Initial Step by Step Description:*
 	
-1. Show transcript
-1. Select GPA prediction
-1. Select course prediction
-1. List advices
-1. Logout
+1. Student clicks ‘GPA Predict’ button.
+1. The system opens GPA Predict Panel and access student’s old lessons grades.
+1. The system calculates new future GPA and shows this number into the GPA Predict panel.
 		
 *Diagram*
 
-[[https://i.hizliresim.com/V3jy8P.png]]
+[[https://i.hizliresim.com/POy5L5.png]]
 
-***** /Figure 9 Student Control Panel Use Case/
+***** /Figure 9 GPA Predict Use Case/
 
+*** 3.2.3 Predict Course Grade Use Case
 
 *Brief Description:*
-When student login to the system, he/she be able to see own transcript. In system, there will be two option: GPA prediction for semester and final grade score for a certain course. Each section going to provide an advice after make prediction. Also, student can see previous advice list on this panel.
+
+When student login to the system, he/she be able to see own transcript. Student can selects course whatever they want and the system calculates future final grade of this choosen lesson.
 
 *Initial Step by Step Description:*
 
-1. Student can reach his/her transcript without any action.
-1. If GPA prediction selected by student, he/she is going to direct GPA prediction panel.
-1. If course prediction selected by student, he/she is going to direct course prediction panel.
-1. If list advices selected by student, all past advices will appear on panel.
-1. Student can also logout from system.
+1. Student click ‘Predict Course Grade’ button.
+1. The system opens Predict Course Grade Panel.
+1. Student chooses any lesson which includes students department.
+1. The system predicts new final score and appears into the Predict Course Grade panel.
 
-*** 3.2.3 Professor Control Panel Use Case
 
-*Use Case*
-	
-1. List all student transcripts
-1. Get detailed report 
-1. Create advice for a students
-1. Share advice and report
-1. Learn Student Informations
-1. GPA predict for a student
-1. Course predict for a student
-1. Logout
+[[https://i.hizliresim.com/lbM7LB.png]]
 
-*Diagram*
+***** /Figure 10 Predict Course Grade Use Case/
 
-[[https://i.hizliresim.com/bLP4VG.png]]
-
-***** /Figure 10 Professor Control Panel Use Case/
-
+*** 3.2.4 View Course Suggestion Use Case
 
 *Brief Description:*
 
-In this panel, professors have six different option. Every professor in faculty can list students transcripts. If a professor selects detailed report, he/she going to have students’ past actions, advices, other professors shared reports and prediction list that has been made. Additionally, summarize data with graphic, change of notes by years and other analyzed graphics will be available in report page. Further, professor can create advice list for a certain student. Not only create advice list but GPA prediction and course prediction on behalf of the student as well. And also, professors can also learn the information of the students whatever they want. They can learn by entering school numbers of these students. Additionally, they can share or send advice or own reports.
+Students can view course suggestions which are given by Professors or the system. This suggestions include what courses should a student take in a semester that will likely boost gpa, and these courses' websites and instructor emails.
 
+*Initial Step by Step Description:*
+	
+1. Student clicks ‘View Course Suggestion’ button.
+1. System opens course suggestion panel.
+1. System creates a list which includes course suggestion, their websites and lecturer mails.
+1. List appears into the course suggestion panel.
+
+*Diagram*
+
+[[https://i.hizliresim.com/d71574.png]]
+
+***** /Figure 11 View Course Suggestion Use Case/
+
+*** 3.2.5 Predict course grade for a student Use Case
+
+*Brief Description:*
+
+Professor calculates lesson final grade of any student. Professor enter student’s ıd number and the lesson code, system automatically calculate final grade of the choosen lesson.
+
+*Initial Step by Step Description:*
+
+1. Professor clicks ‘Predict course grade for a student’ button.
+1. System opens Predict course grade for a student panel.
+1. Professor enter student ıd and course code.
+1. The system takes student ıd and course code and calculates final score.
+1. The system shows this number into the Predict course grade for a student panel.
+
+*Diagram*
+
+[[https://i.hizliresim.com/rJAQk1.png]]
+
+***** /Figure 12 Predict course grade for a student Use Case/
 
 ** 3.3 Nonfunctional Requirements
 
