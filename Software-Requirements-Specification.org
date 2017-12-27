@@ -35,8 +35,16 @@ Sergen İSPİR - 201311026
   * [[#314-communications-interfaces][3.1.4 Communications Interfaces]]
  * [[#32-functional-requirements][3.2 Functional Requirements]]
   * [[#321-profile-management-use-case][3.2.1 Profile Management Use Case]]
-  * [[#322-student-control-panel-use-case][3.2.2 Student Control Panel Use Case]]
-  * [[#323-professor-control-panel-use-case][3.2.3 Professor Control Panel Use Case]]
+  * [[#322-gpa-predict-use-case][3.2.2 GPA Predict Use Case]]
+  * [[#323-predict-course-grade-use-case][3.2.3 Predict Course Grade Use Case]]
+  * [[#324-view-course-suggestion-use-case][3.2.4 View Course Suggestion Use Case]]
+  * [[#325-predict-course-grade-for-a-student-use-case][3.2.5 Predict course grade for a student Use Case]]
+  * [[#326-predict-critical-courses-for-gpa-use-case][3.2.6 Predict critical courses for GPA Use Case]]
+  * [[#327-predict-critical-courses-for-dropout-use-case][3.2.7 Predict critical courses for dropout Use Case]]
+  * [[#328-view-student-information-use-case][3.2.8 View student information Use Case]]
+  * [[#329-detailed-report-use-case][3.2.9 Detailed Report Use Case]]
+  * [[#3210-predict-length-of-study-and-graduation-gpa-for-a-student-use-case][3.2.10 Predict length of study and graduation GPA for a student Use Case]]
+  * [[#3211-predict-dropout-for-a-student-use-case][3.2.11 Predict dropout for a student Use Case]]
  * [[#33-nonfunctional-requirements][3.3 Nonfunctional Requirements]]
   * [[#331-adaptability][3.3.1 Adaptability]]
   * [[#332-security][3.3.2 Security]]
@@ -62,10 +70,25 @@ Sergen İSPİR - 201311026
 
 [[#figure-8-profile-management-use-case][Figure 8 Profile Management Use Case]]
 
-[[#figure-9-student-control-panel-use-case][Figure 9 Student Control Panel Use Case]]
+[[#figure-9-gpa-predict-use-case][Figure 9 GPA Predict Use Case]]
 
-[[#figure-10-professor-control-panel-use-case][Figure 10 Professor Control Panel Use Case]]
+[[#figure-10-predict-course-grade-use-case][Figure 10 Predict Course Grade Use Case]]
 
+[[#figure-11-view-course-suggestion-use-case][Figure 11 View Course Suggestion Use Case]]
+
+[[#figure-12-predict-course-grade-for-a-student-use-case][Figure 12 Predict course grade for a student Use Case]]
+
+[[#figure-13-predict-critical-courses-for-GPA-use-case][Figure 13 Predict critical courses for GPA Use Case]]
+
+[[#figure-14-predict-critical-courses-for-GPA-use-case][Figure 14 Predict critical courses for GPA Use Case]]
+
+[[#figure-15-view-student-information-use-case][Figure 15 View student information Use Case]]
+
+[[#figure-16-detailed-report-use-case][Figure 16 Detailed Report Use Case]]
+
+[[#figure-17-predict-length-of-study-and-graduation-gpa-for-a-student-use-case][Figure 17 Predict length of study and graduation GPA for a student Use Case]]
+
+[[#figure-18-predict-dropout-for-a-student-use-case][Figure 18 Predict dropout for a student Use Case]]
 
 * 1. Introduction
 ** 1.1 Purpose
@@ -289,7 +312,7 @@ All users can learn which courses determine the success at GPA.
 
 ***** /Figure 13 Predict critical courses for GPA Use Case/
 
-*** 3.2.7  Predict critical courses for dropout Use Case
+*** 3.2.7 Predict critical courses for dropout Use Case
 
 *Brief Description:*
 
@@ -308,7 +331,7 @@ The user(excluding Students) can learn failing which courses cause dropout.
 
 ***** /Figure 14 Predict critical courses for GPA Use Case/
 
-*** 3.2.8  View student information Use Case
+*** 3.2.8 View student information Use Case
 
 *Brief Description:*
 
@@ -328,18 +351,24 @@ The user (excluding student) learns all information for the student he/she wants
 
 [[https://i.hizliresim.com/o6br57.png]]
 
+***** /Figure 15 View student information Use Case/
 
-*** 3.2.9  Detailed Report Use Case
+*** 3.2.9 Detailed Report Use Case
 
 *Brief Description:*
 
 The user(excluding Student) get detailed report with graphs or lists about: 
 
 -Grade distributions: by course/year, course/program/year, department/year, faculty/year, university/year, professor/year, gender/year
+
 -Graduation distributions: by length/dept/year, length/faculty/year, length/univ/year
+
 -Course success distributions: fail/pass rates by professor/year
+
 -Professor success distributions: fail/pass rates by course/year
+
 -Dropout distributions: by department/year, faculty/year, university/year
+
 -Average GPA distributions: by dept/year, faculty/year, university/year
 
 
@@ -356,7 +385,9 @@ The user(excluding Student) get detailed report with graphs or lists about:
 
 [[https://i.hizliresim.com/d71kyV.png]]
 
-*** 3.2.10  Predict length of study and graduation GPA for a student Use Case
+***** /Figure 16 Detailed Report Use Case/
+
+*** 3.2.10 Predict length of study and graduation GPA for a student Use Case
 
 *Brief Description:*
 
@@ -373,6 +404,8 @@ Professors can learn prediction of students graduation GPA and their length of s
 *Diagram*
 
 [[https://i.hizliresim.com/zJ65Q7.png]]
+
+***** /Figure 17 Predict length of study and graduation GPA for a student Use Case/
 
 *** 3.2.11 Predict dropout for a student Use Case
 
@@ -392,7 +425,7 @@ Professors can learn prediction of dropout of students. System control student's
 
 [[https://i.hizliresim.com/zJ65Q7.png]]
 
-
+***** /Figure 18 Predict dropout for a student Use Case/
 
 ** 3.3 Nonfunctional Requirements
 
