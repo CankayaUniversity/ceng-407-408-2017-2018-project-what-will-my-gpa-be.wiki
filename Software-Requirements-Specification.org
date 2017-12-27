@@ -270,6 +270,45 @@ Professor calculates lesson final grade of any student. Professor enter student�
 
 ***** /Figure 12 Predict course grade for a student Use Case/
 
+*** 3.2.6 Predict critical courses for GPA Use Case
+
+*Brief Description:*
+
+All users can learn which courses determine the success at GPA. 
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Predict critical courses for GPA’ button.
+1. System opens critical courses for GPA panel.
+1. System access all courses’ credits and finds courses which determine the success at GPA.
+1. The system shows courses’ information with list into the Predict critical courses for GPA panel.
+
+*Diagram*
+
+[[https://i.hizliresim.com/LOB4Aa.png]]
+
+***** /Figure 13 Predict critical courses for GPA Use Case/
+
+*** 3.2.7  Predict critical courses for dropout
+
+*Brief Description:*
+
+The user(excluding Students) can learn failing which courses cause dropout.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Predict critical courses for dropout’ button.
+1. System opens Predict critical courses for dropout panel.
+1. System access all dropout information which course causes.
+1. The system shows courses’ information with list into the Predict critical courses for dropout panel.
+
+*Diagram*
+
+[[https://i.hizliresim.com/ROWVOG.png]]
+
+***** /Figure 14 Predict critical courses for GPA Use Case/
+
+
 ** 3.3 Nonfunctional Requirements
 
 *** 3.3.1 Adaptability
