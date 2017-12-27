@@ -195,6 +195,11 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 
 ** 2.3Activity Diagram
+
+[[https://i.hizliresim.com/yzBEN0.png]]
+
+Figure ..  shows how the scenario generation works as an activity diagram. When the user login to the system, it controls whether the user is a member of Cankaya University or not. If the user is a member, system opens user’s home page with all buttons. User selects a button which he/she wants and then system generate this buttons functions. When he/she finished their request to the system, they can exit from the system.
+
 * 3. Use Case Realizations
 ** 3.1 Brief Description of Figure X
 *** 3.1.1 Student Panel Design
