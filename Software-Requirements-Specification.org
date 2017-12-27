@@ -258,7 +258,7 @@ When student login to the system, he/she be able to see own transcript. Student 
 
 *Brief Description:*
 
-Students can view course suggestions which are given by Professors or the system. This suggestions include what courses should a student take in a semester that will likely boost gpa, and these courses' websites and instructor emails.
+Students can view course suggestions which are given by the system. This suggestions include what courses should a student take in a semester that will likely boost gpa, and these courses' websites and instructor emails.
 
 *Initial Step by Step Description:*
 	
