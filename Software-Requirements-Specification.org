@@ -165,7 +165,7 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
-[[https://i.hizliresim.com/8NVgdQ.png]]
+[[https://i.hizliresim.com/jQ93Ar.png]]
 
 ***** /Figure 7 Predic Student Success Diagram/
 
@@ -289,7 +289,7 @@ All users can learn which courses determine the success at GPA.
 
 ***** /Figure 13 Predict critical courses for GPA Use Case/
 
-*** 3.2.7  Predict critical courses for dropout
+*** 3.2.7  Predict critical courses for dropout Use Case
 
 *Brief Description:*
 
@@ -307,6 +307,91 @@ The user(excluding Students) can learn failing which courses cause dropout.
 [[https://i.hizliresim.com/ROWVOG.png]]
 
 ***** /Figure 14 Predict critical courses for GPA Use Case/
+
+*** 3.2.8  View student information Use Case
+
+*Brief Description:*
+
+The user (excluding student) learns all information for the student he/she wants with graphs or lists. Graphs show the comparison of other students’ success with chosen student’s success rate of the each lesson. Lists show the success rate of each spring terms or fall terms and also they can access students' transcripts.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘View Student Information’ button.
+1. System opens Learn Student Information panel.
+1. The user enter student’s ıd number and choose what they want to learn about this student.
+1. If the user want to learn success rate, they enter course grade and the system creates graph of comparison informations.
+1. If the user want to learn just student transcript, the system access just that chosen student's transcript.
+1. If the user want to learn terms' success rate, the system creates lists of success rate of spring and fall terms.
+1. The system shows related informations about this student with graphs or list into the Learn Student Information panel.
+
+*Diagram*
+
+[[https://i.hizliresim.com/o6br57.png]]
+
+
+*** 3.2.9  Detailed Report Use Case
+
+*Brief Description:*
+
+The user(excluding Student) get detailed report with graphs or lists about: 
+
+-Grade distributions: by course/year, course/program/year, department/year, faculty/year, university/year, professor/year, gender/year
+-Graduation distributions: by length/dept/year, length/faculty/year, length/univ/year
+-Course success distributions: fail/pass rates by professor/year
+-Professor success distributions: fail/pass rates by course/year
+-Dropout distributions: by department/year, faculty/year, university/year
+-Average GPA distributions: by dept/year, faculty/year, university/year
+
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Detailed Report’ button.
+1. System opens Detailed Report panel.
+1. The user choose which informations' report want to see.
+1. System access all informations about this chosen report.
+1. System creates graphs or lists with these informations.
+1. System shows this lists or graphs into the Detailed Report panel.
+
+*Diagram*
+
+[[https://i.hizliresim.com/d71kyV.png]]
+
+*** 3.2.10  Predict length of study and graduation GPA for a student Use Case
+
+*Brief Description:*
+
+Professors can learn prediction of students graduation GPA and their length of study.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Predict length of study’ and graduation GPA for a student’ button.
+1. System opens Predict length and graduation GPA for a student of study panel.
+1. User enter student's ıd number and the system access all previous course grades.
+1. System predicts length of the study and graduation GPA for a chosen student.
+1. System shows this predictions into a Predict length and graduation GPA for a student of study panel.
+
+*Diagram*
+
+[[https://i.hizliresim.com/zJ65Q7.png]]
+
+*** 3.2.11 Predict dropout for a student Use Case
+
+*Brief Description:*
+
+Professors can learn prediction of dropout of students. System control student's previous course grade and calculate a prediction of dropout.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Predict dropout for a student’ button.
+1. System opens Predict dropout for a student panel.
+1. User enter student's ıd number and the system access all previous course grades.
+1. System predicts chosen student dropout possibility.
+1. System shows this predictions into a Predict dropout for a student panel.
+
+*Diagram*
+
+[[https://i.hizliresim.com/zJ65Q7.png]]
+
 
 
 ** 3.3 Nonfunctional Requirements
