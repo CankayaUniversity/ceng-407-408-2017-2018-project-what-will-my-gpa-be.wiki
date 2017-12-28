@@ -58,7 +58,28 @@ Sergen İSPİR - 201311026
 
 * 1. Introduction
 ** 1.1 Purpose
+
+              The purpose of this Software Design Document is "What will my GPA be?" to give detailed information about the project.
+
+             The target audience is primarily the students, teachers, rector, department head, faculty head. When GPA is calculated, students can get clearer results about their education life. The teacher, rector, department chair, faculty president may have knowledge about the information, graphics and various documents belonging to the student. Students are expected to take GPA calculations in the future by taking past course grades. The other users are aimed to get information about the students, graphics, course contents.
+          
+             The aim of the GPA estimating project is to create an easy-to-use system that is both realistic and user-friendly. The GPA estimate is available in two different modes. If you are a student, you will be logged in via email and password. Other  users  can  only login with their  username. The student logs in to the system with e-mail and password. GPA predict, Predict course grade, view course suggestion. After doing the teacher user login, predict length of study and graduation GPA for a student, predict course grade for a student, detailed report, view student information, predict critical courses for GPA, predict dropout for a student, predict critical courses for dropout.Once the department head user enters the system, he / she performs detailed report, view student information, predict critical courses for GPA, predict dropout for a student, predict critical courses for dropout.After login to the faculty head user login, you can perform detailed reports, view student information, predict critical courses for GPA, predict critical courses for dropout. After logging in, the Rector can view student information, predict critical courses for GPA, predict critical courses for dropout, detailed report. Users in the system can perform many operations. They exit the system after their processes are finished.
+       
+      All the elements that can help the user from the system are in the category when they are entered into the system. Our GPA estimate can be in the form of an application site that will be easy to reach by everyone. SDD, Block Diagram, and UML Diagram are available for better and detailed introduction to the system.
+
+
 ** 1.2 Scope
+
+            This document should read "What will my GPA be?" provides details and information about the design of the project.
+
+        Python is an object-oriented, interactive, modular, handy high-level programming language. Python graphical faces are very convenient to use in intermediate design, web site construction, database access, software and games. It has a dynamic structure and can be integrated very quickly and easily into languages. Python is a programming language that can perform operations quickly and dynamically with the system. Pyhton works on Linux /Unix, Windows and Mac-OS, and Java is integrated with .NET. We chose the Python programming language because of its easy and fast access, dynamic structure and types, open source, easy to read and write, and a variety of interface and web interface transitions.
+
+       Kibana provides diversity and ease of visualization visualization. We can make a transition by clicking on the overview part in the system by naming the cluster part in Kibana.
+There are various graphics on this page. It is possible to reach the index number, node number, document pages. Elasticsearch  it allows us to easily visualize the indices found. Once visualization has been enabled, it is possible to do so without reaching various tables. Using Elasticsearch summaries, you can create charts that show the trends, increments, and diversions you need.
+
+       Phyton was rich in visuality, easy to understand by people, and we preferred the programming language because it had a lot of features in its structure. We have enriched our project with visualization using Kibana visualization. The designed user interface is made more dynamic. Thus, people entering the system can easily exit the system after using the system and performing the necessary operations.
+
+
 ** 1.3 Glossary
 |one|two|
 |---+---|
@@ -67,7 +88,18 @@ Sergen İSPİR - 201311026
 |null|null|
 |null|null|
 ** 1.4 Overview of Document
+      The remaining chapters and their contents are listed below.
+     
+      Section 2, discusses the Architectural Design of the project. In this section, users and their actions, pre-conditions and post conditions. The software development method used is mentioned.
+    
+     Section 3 is Use Case Realization. In this section which is designed according to use cases in SRS document, a block diagram of the system, visuals and explanations.
+
+
 ** 1.5 Motivation
+      
+        We are a group of students who develop a system that helps the school system in computer engineering department. As a group, we participated in Kibana  lessons, materials that can help my project, online lectures where we can improve the design. We use the Python programming language because it is useful, understandable and very suitable for our project. In order to do our project well, we tried to study various materials, research about the design and to strengthen the programming language.
+
+
 * 2. Architecture Design
 ** 2.1 System Design Approach
 
