@@ -24,6 +24,23 @@ Sergen İSPİR - 201311026
 
  * [[#21-system-design-approach][2.1 System Design Approach]]
   * [[#211-class-diagram][2.1.1 Class Diagram]]
+  * [[#212-database-tables][2.1.2 Database Tables]]
+   * [[#2121-student-table][2.1.2.1 Student Table]]
+   * [[#2122-grades-table][2.1.2.2 Grades Table]]
+   * [[#2123-lecturercourse-table][2.1.2.3 Lecturer/Course Table]]
+   * [[#2124-function-trained-data-table][2.1.2.4 Function Trained Data Table]]
+  * [[#213-sequence-diagram][2.1.3 Sequence Diagram]]
+   * [[#2131-login-web-applicaton][2.1.3.1 Login Web Application]]
+   * [[#2132-view-student-information][2.1.3.2 View Student Information]]
+   * [[#2133-get-course-suggestion][2.1.3.3 Get Course Suggestion]]
+   * [[#2134-detailed-report][2.1.3.4 Detailed Report]]
+   * [[#2135-prediction-of-dropout-for-a-student][2.1.3.5 Prediction of dropout for a student]]
+   * [[#2136-prediction-of-gpa][2.1.3.6 Prediction of GPA]]
+   * [[#2137-prediction-of-length-of-study-and-graduation-gpa-for-a-student][2.1.3.7 Prediction of Length of study and Graduation GPA]]
+   * [[#2138-prediction-of-critical-courses-for-dropout][2.1.3.8 Prediction of Critical Courses for Dropout]]
+   * [[#2139-prediction-of-course-grade][2.1.3.9 Prediction of Course Grade]]
+   * [[#21310-prediction-of-critical-courses-for-gpa][2.1.3.10 Prediction of Critical Courses for GPA]]
+
  * [[#22architecture-design-of-system][2.2 Architecture Design of System]]
   * [[#221-student][2.2.1 Student]]
   * [[#222-professorlecturer][2.2.2 Professor/Lecturer]]
@@ -41,19 +58,41 @@ Sergen İSPİR - 201311026
   * [[#314-faculty-head-panel-design][3.1.4 Faculty Head Panel Design]]
   * [[#315-university-head-panel-design][3.1.5 University Head Panel Design]]
 
-1. [[#4-references][References]]
-
 *** List of Figures
 
-[[#figure-1-login-panel][Figure 1]]
+[[#figure-1-class-diagram][Figure 1 Class Diagram]]
 
-[[#figure-2-admin-control-panel][Figure 2]]
+[[#figure-2-student-table][Figure 2 Student Table]]
 
-[[#figure-3-student-panel][Figure 3]]
+[[#figure-3-grades-table][Figure 3 Grades Table]]
 
-[[#figure-4-course-prediction-panel][Figure 4]]
+[[#figure-4-lecturercourse-table][Figure 4 Lecturer/Course Table]]
 
-[[#figure-5-gpa-prediction-panel][Figure 5]]
+[[#figure-5-function-trained-data-table][Figure 5 Function Trained Data Table]]
+
+[[#figure-6-login-web-applicaton][Figure 6 Login Web Application]]
+
+[[#figure-7-view-student-information-diagram][Figure 7 View Student Information Diagram]]
+
+[[#figure-8-get-course-suggestion-diagram][Figure 8 Get Course Suggestion Diagram]]
+
+[[#figure-9-detailed-report][Figure 9 Detailed Report]]
+
+[[#figure-10-prediction-of-dropout-for-a-student-diagram][Figure 10 Prediction of Dropout for a Student]]
+
+[[#figure-11-prediction-of-gpa-diagram][Figure 11 Prediction of GPA Diagram]]
+
+[[#figure-12-prediction-of-length-of-study-and-graduation-gpa-for-a-student-diagram][Figure 12 Prediction of Length of study and Graduation GPA for a Student Diagram]]
+
+[[#figure-13-prediction-of-critical-courses-for-dropout-diagram][Figure 13 Prediction of Critical Courses for Dropout Diagram]]
+
+[[#figure-14-prediction-of-course-grade-diagram][Figure 14 Prediction of Course Grade Diagram]]
+
+[[#figure-15-prediction-of-critical-courses-for-gpa-diagram][Figure 15 Prediction of Critical Courses for GPA Diagram]]
+
+[[#figure-16-activity-diagram][Figure 16 Activity Diagram]]
+
+[[#figure-17-block-diagram][Figure 17 Block Diagram]]
 
 
 * 1. Introduction
@@ -114,92 +153,124 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 The class diagram consists of four tables. User, Controller, Report, UserInfo tables. The User tables contains  UserInfo, Controller, and Report  tables. There are five user types in the User  table. Users can login to the system using email and passwords. The UserInfo table holds information for students, professor, department head, faculty head, and university head. In the controller table there are functions such as GPA estimation, GPA estimation of those who can graduate, list of classroom drop-outs, lecture notes, which courses should be taken for high GPA. In the reporting table; the distribution of grades, the proportion of graduates, course success rates, the success rate of teachers, the average distribution of GPA estimates, and the distribution of classroom attendants by years.
 
-*** 2.1.2 Database Diagram
+*** 2.1.2 Database Tables
+
+**** 2.1.2.1 Student Table
+[[https://i.hizliresim.com/ZOr77z.png]]
+***** /Figure 2 Student Table/
+
+*Description:*
+
+Student table holds graduated and non-graduated students information such as gpa, class, start date, dropout date, graduated date and so on. When related function called by user, related information uses by system. 
+
+**** 2.1.2.2 Grades Table
+[[https://i.hizliresim.com/2EM88O.png]]
+***** /Figure 3 Grades Table/
+
+*Description:*
+
+Grades table holds information such as student number, course, grade, course name and code, credit of course, year and so on. This values are necessary for making a model using machine learning algorithms. When user call a prediction function, trained data is obtained after system takes this information and processing it. Therefore, for any prediction function, system should use this data.
+
+**** 2.1.2.3 Lecturer/Course Table
+[[https://i.hizliresim.com/ByVDDG.png]]
+***** /Figure 4 Lecturer/Course Table/
+
+*Description:*
+
+Lecturer/Course table holds course code and number, group, lecturer, year and semester. System takes information when related function called by user. 
+
+**** 2.1.2.4 Function Trained Data Table
+[[https://i.hizliresim.com/jQEVVg.png]]
+***** /Figure 5 Function Trained Data Table/
+
+*Description:*
+
+FunctionTrainedData table contains path of trained data files. Trained data can obtain after finding pattern from machine learning algorithms. When user want to use any prediction function, these trained data uses or updates. After analyzing or retrain data, related files should update.
 
 *** 2.1.3 Sequence Diagram
 
-*Login Web Applicaton* 
+**** 2.1.3.1 Login Web Applicaton
 
 [[https://i.hizliresim.com/7yOMbP.png]]
 
-***** /Figure 2 Login Web Applicaton/
+***** /Figure 6 Login Web Applicaton/
 
 In figure 1,All participants enter their emails and passwords then the system sends this information to the database system and if the informations about people is true, they can login to the web page succesfully and access their homepages.
 
-*View Student Information* 
+**** 2.1.3.2 View Student Information
 
 [[https://i.hizliresim.com/MazLL7.png]]
 
-***** /Figure 3 View Student Information Diagram/
+***** /Figure 7 View Student Information Diagram/
 
 The user click the “View Student Information” button and necessary informations are showed by the system.
 
-*Get Course Suggestion* 
+**** 2.1.3.3 Get Course Suggestion
 
 [[https://i.hizliresim.com/Ey75gn.png]]
 
-***** /Figure 4 Get Course Suggestion Diagram/
+***** /Figure 8 Get Course Suggestion Diagram/
 
 The user click the “Get Course Suggestion” button and courses are showed by the system.
 
-*Detailed Report* 
+**** 2.1.3.4 Detailed Report
 
 [[https://i.hizliresim.com/OyW7LQ.png]]
 
-***** /Figure 5 Get Course Suggestion Diagram/
+***** /Figure 9 Detailed Report/
 
 The user click the “Detailed Report” button and reports are showed by the system.
 
-*Prediction of dropout for a student*
+**** 2.1.3.5 Prediction of dropout for a student
 
 [[https://i.hizliresim.com/rJqZO7.png]]
 
-***** /Figure 6 Prediction of dropout for a student Diagram/
+***** /Figure 10 Prediction of dropout for a student Diagram/
 
 The user click the “Predict of dropout for a student” button and the dropout rate are showed by the system.
 
-*Prediction of GPA*
+**** 2.1.3.6 Prediction of GPA
 
 [[https://i.hizliresim.com/QpkZ2k.png]]
 
-***** /Figure 7 Prediction of GPA Diagram/
+***** /Figure 11 Prediction of GPA Diagram/
 
 The user click the “Detailed Report” button and GPA value are showed by the system.
 
-*Prediction of length of study and Graduation GPA for a student*
+**** 2.1.3.7 Prediction of length of study and Graduation GPA for a student
 
 [[https://i.hizliresim.com/nJvLyV.png]]
 
-***** /Figure 8 Prediction of length of study and Graduation GPA for a student Diagram/
+***** /Figure 12 Prediction of length of study and Graduation GPA for a student Diagram/
 
 The user click the “Predict of length of study and Graduation GPA for a student” button and graduation GPA value and length of study are showed by the system.
 
-*Prediction of critical courses for dropout*
+**** 2.1.3.8 Prediction of critical courses for dropout
 
 [[https://i.hizliresim.com/a14284.png]]
 
-***** /Figure 9 of critical courses for dropout Diagram/
+***** /Figure 13 Prediction of critical courses for dropout Diagram/
 
 The user click the “Predict of critical courses for dropout” button and list of critical courses are showed by the system.
 
-*Prediction of course grade*
+**** 2.1.3.9 Prediction of course grade
 
 [[https://i.hizliresim.com/DyL4r3.png]]
 
-***** /Figure 10 of Prediction of course grade Diagram/
+***** /Figure 14 Prediction of course grade Diagram/
 
 The user click the “Predict of course grade” button and course grade are showed by the system.
 
-*Prediction of critical courses for GPA*
+**** 2.1.3.10 Prediction of critical courses for GPA
 
 [[https://i.hizliresim.com/3pXY5p.png]]
 
-***** /Figure 11 of Prediction of critical courses for GPA Diagram/
+***** /Figure 15 Prediction of critical courses for GPA Diagram/
 
 The user click the “Predict of critical courses for GPA” button and list of critical courses are showed by the system.
 
 
-** 2.2Architecture Design of System
+** 2.2 Architecture Design of System
 
 *** 2.2.1 Profile Management
 
@@ -321,13 +392,16 @@ The user click the “Predict of critical courses for GPA” button and list of 
 ** 2.3Activity Diagram
 
 [[https://i.hizliresim.com/yzBEN0.png]]
+***** /Figure 16 Activity Diagram/
 
-Figure ..  shows how the scenario generation works as an activity diagram. When the user login to the system, it controls whether the user is a member of Cankaya University or not. If the user is a member, system opens user’s home page with all buttons. User selects a button which he/she wants and then system generate this buttons functions. When he/she finished their request to the system, they can exit from the system.
+Figure 16 shows that how the scenario generation works as an activity diagram. When the user login to the system, it controls whether the user is a member of Cankaya University or not. If the user is a member, system opens user’s home page with all buttons. User selects a button which he/she wants and then system generate this buttons functions. When he/she finished their request to the system, they can exit from the system.
 
 * 3. Use Case Realizations
 [[https://i.hizliresim.com/6yo9V9.png]]
-** 3.1 Brief Description of Figure X
-In figure x, all designed system is displayed in block diagram. Diagram includes five main component and their sub-systems.
+***** /Figure 17 Block Diagram/
+
+** 3.1 Brief Description of Figure 17
+In figure 17, all designed system is displayed in block diagram. Diagram includes five main component and their sub-systems.
 *** 3.1.1 Student Panel Design
 In student panel, student be able to interact with system. System has own student main page and it contains three sub-system; GPA prediction, course prediction, prediction of critical courses for GPA and view course suggestion. GPA prediction is responsible for making a prediction of a semester GPA. Student must enter his/her available past semester grades and GPA. Course prediction makes an estimate for a certain course. To do so, student must fill all required fields and enter his/her available past grades. After GPA and course prediction, system is responsible to give a suggest that includes critical course names, lecturer name and websites for student. Student page can be accessible after login to the system. In student page, personal information and three function are located in the middle of the page. Student will be directed to responsible page after clicking one of the functions. Prediction of critical courses page has a predict button and list of courses that student has been enrolled. After click predict button, name of critical courses can be seen in result section where at the bottom of the page.
 *** 3.1.2 Professor/Lecturer Panel Design
@@ -339,4 +413,3 @@ In department head panel, department head be able to interact with system. There
 In faculty head panel, department head be able to interact with system. Faculty head panel has four sub-system. These are critical course prediction for GPA and dropouts, view student information and detailed report. Similar to other pages, faculty head page includes personal information and sub-system buttons. Each button related to sub-systems. Predict critical course for GPA and dropout, view student information and detailed report pages have same structure with other page structures that has mentioned.
 *** 3.1.5 University Head Panel Design
 In university head panel, university head be able to interact with system. Main page includes four sub-system which are critical course prediction for GPA and dropouts, view student information and detailed report. At the top of the page personal information can be seen. Four sub-system buttons placed under the personal information. Every sub-system page have same structure with other page structures that has mentioned.
-* 4. References
