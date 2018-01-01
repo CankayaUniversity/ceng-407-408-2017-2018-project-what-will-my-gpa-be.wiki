@@ -85,8 +85,9 @@ There are various graphics on this page. It is possible to reach the index numbe
 |---+---|
 |BLOCK DIAGRAM|This is a schema that which comprise of blocks to show compononents of the system.|
 |SDD|Software Design Document.|
-|WEB SITE ENVIRONMENT|null|
-|null|null|
+|WEB SITE ENVIRONMENT|The loaded documents, the results of the tested data, and the environment in which access to the classified data is provided.|
+|PARTICIPANT|The user who interact with the documents classified by the semantic approach.|
+|UML DIAGRAM|It is a modelling language of visualizing a software program using a collection of diagrams.|
 ** 1.4 Overview of Document
       The remaining chapters and their contents are listed below.
      
@@ -106,6 +107,97 @@ There are various graphics on this page. It is possible to reach the index numbe
 For developing the project, we have planned to use Scrum which is an agile software development methodology. Agile development is opened to change and also ıt allows high level of team communication, fast and continuous product delivery, test-driven understanding and simple and realistic planning. It is incremental and iterative development. Scrum is based on short cycle output generation and feedback thought. It is aimed primarily at developing important requirements for the project. It can easily apply the changes needed throughout the project time. One of Scrum's innovations [1] is the graph of the remaining features / number of days past, showing the progress of the project clearly and continuously. All activities inside the Scrum take place in Sprint.  Every Sprint includes tasks which has own story points and risk points. Development team should have a daily meeting every morning which should be maximum 15 minutes. Product owner is the person who delivers the requirements. Development team is the group of developers who work on the project according to schedule. Thanks to constant feedbacks, it is easier to cope with changes. Sprint is very important feature for Scrum methodology. At the end of each sprint, a part of project has been completed and it has been presented to customer for validation. Thanks to all advantages, Scrum methodology is more proper to our project.
 
 *** 2.1.1 Class Diagram
+
+[[https://i.hizliresim.com/g9NZkZ.png]]
+
+***** /Figure 1 Class Diagram/
+
+The class diagram consists of four tables. User, Controller, Report, UserInfo tables. The User tables contains  UserInfo, Controller, and Report  tables. There are five user types in the User  table. Users can login to the system using email and passwords. The UserInfo table holds information for students, professor, department head, faculty head, and university head. In the controller table there are functions such as GPA estimation, GPA estimation of those who can graduate, list of classroom drop-outs, lecture notes, which courses should be taken for high GPA. In the reporting table; the distribution of grades, the proportion of graduates, course success rates, the success rate of teachers, the average distribution of GPA estimates, and the distribution of classroom attendants by years.
+
+*** 2.1.2 Database Diagram
+
+*** 2.1.3 Sequence Diagram
+
+*Login Web Applicaton* 
+
+[[https://i.hizliresim.com/7yOMbP.png]]
+
+***** /Figure 2 Login Web Applicaton/
+
+In figure 1,All participants enter their emails and passwords then the system sends this information to the database system and if the informations about people is true, they can login to the web page succesfully and access their homepages.
+
+*View Student Information* 
+
+[[https://i.hizliresim.com/MazLL7.png]]
+
+***** /Figure 3 View Student Information Diagram/
+
+The user click the “View Student Information” button and necessary informations are showed by the system.
+
+*Get Course Suggestion* 
+
+[[https://i.hizliresim.com/Ey75gn.png]]
+
+***** /Figure 4 Get Course Suggestion Diagram/
+
+The user click the “Get Course Suggestion” button and courses are showed by the system.
+
+*Detailed Report* 
+
+[[https://i.hizliresim.com/OyW7LQ.png]]
+
+***** /Figure 5 Get Course Suggestion Diagram/
+
+The user click the “Detailed Report” button and reports are showed by the system.
+
+*Prediction of dropout for a student*
+
+[[https://i.hizliresim.com/rJqZO7.png]]
+
+***** /Figure 6 Prediction of dropout for a student Diagram/
+
+The user click the “Predict of dropout for a student” button and the dropout rate are showed by the system.
+
+*Prediction of GPA*
+
+[[https://i.hizliresim.com/QpkZ2k.png]]
+
+***** /Figure 7 Prediction of GPA Diagram/
+
+The user click the “Detailed Report” button and GPA value are showed by the system.
+
+*Prediction of length of study and Graduation GPA for a student*
+
+[[https://i.hizliresim.com/nJvLyV.png]]
+
+***** /Figure 8 Prediction of length of study and Graduation GPA for a student Diagram/
+
+The user click the “Predict of length of study and Graduation GPA for a student” button and graduation GPA value and length of study are showed by the system.
+
+*Prediction of critical courses for dropout*
+
+[[https://i.hizliresim.com/a14284.png]]
+
+***** /Figure 9 of critical courses for dropout Diagram/
+
+The user click the “Predict of critical courses for dropout” button and list of critical courses are showed by the system.
+
+*Prediction of course grade*
+
+[[https://i.hizliresim.com/DyL4r3.png]]
+
+***** /Figure 10 of Prediction of course grade Diagram/
+
+The user click the “Predict of course grade” button and course grade are showed by the system.
+
+*Prediction of critical courses for GPA*
+
+[[https://i.hizliresim.com/3pXY5p.png]]
+
+***** /Figure 11 of Prediction of critical courses for GPA Diagram/
+
+The user click the “Predict of critical courses for GPA” button and list of critical courses are showed by the system.
+
 
 ** 2.2Architecture Design of System
 
