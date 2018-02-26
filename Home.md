@@ -7,6 +7,7 @@ Welcome to the "What will my GPA be?" wiki!
 * Software Requirements Specification
 * Software Design Document
 * [Project Report](http://m.yollayap.com/bbtc/1515524451414.pdf)
+* [Project Work Plan](https://docs.google.com/spreadsheets/d/1hwHf_CGUfZB2j-VKLX-bZ4MvCnKD7OXTz5bBPSqdBOM/edit?usp=sharing)
 
 Here project [website](https://meltem123.github.io/whatwillmygpabe.github.io/)! [Available]
 
