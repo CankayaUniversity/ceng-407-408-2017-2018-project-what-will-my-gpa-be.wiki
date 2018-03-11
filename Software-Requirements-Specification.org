@@ -213,10 +213,10 @@ Login Use Case describes related actions that all users (admin) can perform. The
 
 *Initial Step by Step Description:*
 
-1. Students and professors should start system with login.
-1. Students must login using student mail as username and password.
-1. Professors must login using university mail username and password.
-1. Students and professors can exit from system.
+1. Participants should start system with login.
+1. Participants must login using student mail as username and password.
+1. Participants must login using university mail username and password.
+1. Participants can exit from system.
 
 *** 3.2.2 GPA Predict Use Case
 
