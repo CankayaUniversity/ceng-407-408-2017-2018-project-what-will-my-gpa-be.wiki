@@ -1,11 +1,11 @@
-## 1. INTRODUCTION
-### 1.1 Version Control
+* 1. INTRODUCTION
+** 1.1 Version Control
 
 |Version No|Description of Changes|Date|
 |---+---+-----|
 |1.0|First Version|May 8, 2018|
 
-###  1.2 Overview
+*** 1.2 Overview
 
 The use case of What Will My Gpa Be? System users namely participant and admin which had been determined in SRS document will be tested.
 ### 1.3 Scope
@@ -70,3 +70,38 @@ Students can display the predicted course final grade value.
 ### 5.2.1.3 View Course Suggestion (SWP.VCS)
 Students can display the course suggestion which includes course suggestion, their websites and lecturer mails.
 ### 5.2.1 Test Cases
+
+
+
+|---+---+-----|
+|TC_ID|null|
+|Purpose|null|
+|Requirements|null|
+|Priority|null|
+|Estimated Time Needed|null|
+|Dependency|null|
+|Setup|null|
+|Procedure|null|
+||null|
+||null|
+||null|
+||null|
+||null|
+|Cleanup|null|
+-----------------------------------
+|---+---+-----|
+|TC_ID|MWP.PLG.01|
+|Purpose|Enter a valid user university email and password|
+|Requirements|3.2.1|
+|Priority|High.|
+|Estimated Time Needed|5 Minutes|
+|Dependency|Web Page should be opened.|
+|Setup|A user should be a member of Cankaya University.|
+|Procedure|[A01] Go to login page.|
+||[A02] Enter a valid user university email.|
+||[A03] Enter the valid password for this user.|
+||[A04] Click on the “Login” button.|
+||[V01] Observe that the login is successful and the user main page appears.|
+|Cleanup|Exit|
+
+
