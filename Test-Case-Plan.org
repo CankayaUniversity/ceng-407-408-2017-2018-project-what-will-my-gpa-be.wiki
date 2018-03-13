@@ -158,8 +158,7 @@ Students can display the course suggestion which includes course suggestion, the
 ||[A02] Enter a valid user university email.|
 ||[A03] Enter the invalid password for this user.|
 ||[A04] Click on the “Login” button.|
-||[V01] Observe that “Password is invalid” error message is displayed
-|
+||[V01] Observe that “Password is invalid” error message is displayed|
 |Cleanup|Close Main Page|
 ** 6.4 MWP.PLG.04
 |---+---+-----|
