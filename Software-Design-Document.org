@@ -29,14 +29,11 @@ Sergen İSPİR - 201311026
   * [[#213-sequence-diagram][2.1.3 Sequence Diagram]]
    * [[#2131-login-web-applicaton][2.1.3.1 Login Web Application]]
    * [[#2132-view-student-information][2.1.3.2 View Student Information]]
-   * [[#2133-get-course-suggestion][2.1.3.3 Get Course Suggestion]]
    * [[#2134-detailed-report][2.1.3.4 Detailed Report]]
-   * [[#2135-prediction-of-dropout-for-a-student][2.1.3.5 Prediction of dropout for a student]]
    * [[#2136-prediction-of-gpa][2.1.3.6 Prediction of GPA]]
    * [[#2137-prediction-of-length-of-study-and-graduation-gpa-for-a-student][2.1.3.7 Prediction of Length of study and Graduation GPA]]
    * [[#2138-prediction-of-critical-courses-for-dropout][2.1.3.8 Prediction of Critical Courses for Dropout]]
    * [[#2139-prediction-of-course-grade][2.1.3.9 Prediction of Course Grade]]
-   * [[#21310-prediction-of-critical-courses-for-gpa][2.1.3.10 Prediction of Critical Courses for GPA]]
 
  * [[#22architecture-design-of-system][2.2 Architecture Design of System]]
   * [[#221-student][2.2.1 Student]]
@@ -172,13 +169,6 @@ In figure 1,All participants enter their emails and passwords then the system se
 
 The user click the “View Student Information” button and necessary informations are showed by the system.
 
-**** 2.1.3.3 Get Course Suggestion
-
-[[https://i.hizliresim.com/Ey75gn.png]]
-
-***** /Figure 5 Get Course Suggestion Diagram/
-
-The user click the “Get Course Suggestion” button and courses are showed by the system.
 
 **** 2.1.3.4 Detailed Report
 
@@ -188,13 +178,6 @@ The user click the “Get Course Suggestion” button and courses are showed by 
 
 The user click the “Detailed Report” button and reports are showed by the system.
 
-**** 2.1.3.5 Prediction of dropout for a student
-
-[[https://i.hizliresim.com/rJqZO7.png]]
-
-***** /Figure 7 Prediction of dropout for a student Diagram/
-
-The user click the “Predict of dropout for a student” button and the dropout rate are showed by the system.
 
 **** 2.1.3.6 Prediction of GPA
 
@@ -228,13 +211,6 @@ The user click the “Predict of critical courses for dropout” button and list
 
 The user click the “Predict of course grade” button and course grade are showed by the system.
 
-**** 2.1.3.10 Prediction of critical courses for GPA
-
-[[https://i.hizliresim.com/3pXY5p.png]]
-
-***** /Figure 12 Prediction of critical courses for GPA Diagram/
-
-The user click the “Predict of critical courses for GPA” button and list of critical courses are showed by the system.
 
 
 ** 2.2 Architecture Design of System
