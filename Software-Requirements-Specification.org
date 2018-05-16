@@ -192,13 +192,13 @@ There is no external communication interface requirement.
 
 *Use Case*
 
-1. Start
 1. Login
-1. Exit
+1. Logout
+
 
 *Diagram*
 
-[[https://i.hizliresim.com/MaO6O1.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/LOG%C4%B0N.PNG]]
 
 ***** /Figure 8 Profile Management Use Case/
 
