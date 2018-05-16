@@ -78,7 +78,7 @@ Sergen İSPİR - 201311026
 
 [[#figure-14-predict-length-of-study-and-graduation-gpa-for-a-student-use-case][Figure 14 Predict length of study and graduation GPA for a student Use Case]]
 
-[[#figure-15-predict-dropout-for-a-student-use-case][Figure 15 Predict dropout for a student Use Case]]
+
 
 * 1. Introduction
 ** 1.1 Purpose
