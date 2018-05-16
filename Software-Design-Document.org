@@ -149,7 +149,7 @@ FunctionTrainedData table contains path of trained data files. Trained data can 
 
 **** 2.1.3.1 Login Web Application
 
-[[https://i.hizliresim.com/9D6om9.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/loginwebsdd.png]]
 
 ***** /Figure 3 Login Web Application/
 
@@ -157,7 +157,7 @@ In figure 1,All participants enter their emails and passwords then the system se
 
 **** 2.1.3.2 View Student Information
 
-[[https://i.hizliresim.com/DyL2D1.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/viewinfosdd.png]]
 
 ***** /Figure 4 View Student Information Diagram/
 
@@ -166,7 +166,7 @@ The user click the “View Student Information” button and necessary informati
 
 **** 2.1.3.3 Detailed Report
 
-[[https://i.hizliresim.com/lbojOl.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/detailedreportsdd.png]]
 
 ***** /Figure 5 Detailed Report/
 
@@ -175,7 +175,7 @@ The user click the “Detailed Report” button and reports are showed by the sy
 
 **** 2.1.3.4 Prediction of GPA
 
-[[https://i.hizliresim.com/QpkZ2k.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/pregpasdd.png]]
 
 ***** /Figure 6 Prediction of GPA Diagram/
 
@@ -183,7 +183,7 @@ The user click the “Detailed Report” button and GPA value are showed by the 
 
 **** 2.1.3.5 Prediction of length of study and Graduation GPA for a student
 
-[[https://i.hizliresim.com/nJvLyV.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/lengthsdd.png]]
 
 ***** /Figure 7 Prediction of length of study and Graduation GPA for a student Diagram/
 
@@ -191,7 +191,7 @@ The user click the “Predict of length of study and Graduation GPA for a studen
 
 **** 2.1.3.6 Prediction of critical courses for dropout
 
-[[https://i.hizliresim.com/a14284.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/ctitcvdprotsdd.png]]
 
 ***** /Figure 8 Prediction of critical courses for dropout Diagram/
 
@@ -199,7 +199,7 @@ The user click the “Predict of critical courses for dropout” button and list
 
 **** 2.1.3.7 Prediction of course grade
 
-[[https://i.hizliresim.com/DyL4r3.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/predictcoursegradesdd.png]]
 
 ***** /Figure 9 Prediction of course grade Diagram/
 
