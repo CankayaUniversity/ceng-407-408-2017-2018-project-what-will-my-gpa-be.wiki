@@ -70,15 +70,15 @@ Sergen İSPİR - 201311026
 
 [[#figure-10-predict-course-grade-use-case][Figure 10 Predict Course Grade Use Case]]
 
-[[#figure-11-predict-critical-courses-for-GPA-use-case][Figure 14 Predict critical courses for GPA Use Case]]
+[[#figure-11-predict-critical-courses-for-GPA-use-case][Figure 11 Predict critical courses for GPA Use Case]]
 
-[[#figure-12-view-student-information-use-case][Figure 15 View student information Use Case]]
+[[#figure-12-view-student-information-use-case][Figure 12 View student information Use Case]]
 
-[[#figure-13-detailed-report-use-case][Figure 16 Detailed Report Use Case]]
+[[#figure-13-detailed-report-use-case][Figure 13 Detailed Report Use Case]]
 
-[[#figure-14-predict-length-of-study-and-graduation-gpa-for-a-student-use-case][Figure 17 Predict length of study and graduation GPA for a student Use Case]]
+[[#figure-14-predict-length-of-study-and-graduation-gpa-for-a-student-use-case][Figure 14 Predict length of study and graduation GPA for a student Use Case]]
 
-[[#figure-15-predict-dropout-for-a-student-use-case][Figure 18 Predict dropout for a student Use Case]]
+[[#figure-15-predict-dropout-for-a-student-use-case][Figure 15 Predict dropout for a student Use Case]]
 
 * 1. Introduction
 ** 1.1 Purpose
