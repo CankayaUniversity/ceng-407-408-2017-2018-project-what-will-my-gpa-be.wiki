@@ -37,14 +37,10 @@ Sergen İSPİR - 201311026
   * [[#321-profile-management-use-case][3.2.1 Profile Management Use Case]]
   * [[#322-gpa-predict-use-case][3.2.2 GPA Predict Use Case]]
   * [[#323-predict-course-grade-use-case][3.2.3 Predict Course Grade Use Case]]
-  * [[#324-view-course-suggestion-use-case][3.2.4 View Course Suggestion Use Case]]
-  * [[#325-predict-course-grade-for-a-student-use-case][3.2.5 Predict course grade for a student Use Case]]
-  * [[#326-predict-critical-courses-for-gpa-use-case][3.2.6 Predict critical courses for GPA Use Case]]
   * [[#327-predict-critical-courses-for-dropout-use-case][3.2.7 Predict critical courses for dropout Use Case]]
   * [[#328-view-student-information-use-case][3.2.8 View student information Use Case]]
   * [[#329-detailed-report-use-case][3.2.9 Detailed Report Use Case]]
   * [[#3210-predict-length-of-study-and-graduation-gpa-for-a-student-use-case][3.2.10 Predict length of study and graduation GPA for a student Use Case]]
-  * [[#3211-predict-dropout-for-a-student-use-case][3.2.11 Predict dropout for a student Use Case]]
  * [[#33-nonfunctional-requirements][3.3 Nonfunctional Requirements]]
   * [[#331-adaptability][3.3.1 Adaptability]]
   * [[#332-security][3.3.2 Security]]
@@ -254,63 +250,7 @@ When student login to the system, he/she be able to see own transcript. Student 
 
 ***** /Figure 10 Predict Course Grade Use Case/
 
-*** 3.2.4 View Course Suggestion Use Case
 
-*Brief Description:*
-
-Students can view course suggestions which are given by the system. This suggestions include what courses should a student take in a semester that will likely boost gpa, and these courses' websites and instructor emails.
-
-*Initial Step by Step Description:*
-	
-1. Student clicks ‘View Course Suggestion’ button.
-1. System opens course suggestion panel.
-1. System creates a list which includes course suggestion, their websites and lecturer mails.
-1. List appears into the course suggestion panel.
-
-*Diagram*
-
-[[https://i.hizliresim.com/d71574.png]]
-
-***** /Figure 11 View Course Suggestion Use Case/
-
-*** 3.2.5 Predict course grade for a student Use Case
-
-*Brief Description:*
-
-Professor calculates lesson final grade of any student. Professor enter student’s ıd number and the lesson code, system automatically calculate final grade of the choosen lesson.
-
-*Initial Step by Step Description:*
-
-1. Professor clicks ‘Predict course grade for a student’ button.
-1. System opens Predict course grade for a student panel.
-1. Professor enter student ıd and course code.
-1. The system takes student ıd and course code and calculates final score.
-1. The system shows this number into the Predict course grade for a student panel.
-
-*Diagram*
-
-[[https://i.hizliresim.com/rJAQk1.png]]
-
-***** /Figure 12 Predict course grade for a student Use Case/
-
-*** 3.2.6 Predict critical courses for GPA Use Case
-
-*Brief Description:*
-
-All users can learn which courses determine the success at GPA. 
-
-*Initial Step by Step Description:*
-
-1. The user clicks ‘Predict critical courses for GPA’ button.
-1. System opens critical courses for GPA panel.
-1. System access all courses’ credits and finds courses which determine the success at GPA.
-1. The system shows courses’ information with list into the Predict critical courses for GPA panel.
-
-*Diagram*
-
-[[https://i.hizliresim.com/LOB4Aa.png]]
-
-***** /Figure 13 Predict critical courses for GPA Use Case/
 
 *** 3.2.7 Predict critical courses for dropout Use Case
 
@@ -407,25 +347,6 @@ Professors can learn prediction of students graduation GPA and their length of s
 
 ***** /Figure 17 Predict length of study and graduation GPA for a student Use Case/
 
-*** 3.2.11 Predict dropout for a student Use Case
-
-*Brief Description:*
-
-Professors can learn prediction of dropout of students. System control student's previous course grade and calculate a prediction of dropout.
-
-*Initial Step by Step Description:*
-
-1. The user clicks ‘Predict dropout for a student’ button.
-1. System opens Predict dropout for a student panel.
-1. User enter student's ıd number and the system access all previous course grades.
-1. System predicts chosen student dropout possibility.
-1. System shows this predictions into a Predict dropout for a student panel.
-
-*Diagram*
-
-[[https://i.hizliresim.com/zJ65Q7.png]]
-
-***** /Figure 18 Predict dropout for a student Use Case/
 
 ** 3.3 Nonfunctional Requirements
 
