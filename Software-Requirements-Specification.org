@@ -351,9 +351,11 @@ Creating machine learning model for prediction.
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘Predict length of study’ and graduation GPA for a student’ button.
-1. System opens Predict length and graduation GPA for a student of study panel.
-1. User enter student's ıd number and the system access all previous course grades.
+1. The user clicks 'Create Model' button.
+1. User selects types of creating new models.
+1. User enter parameters for models and clicks create model button.
+1. User can save models into databases.
+1. The system create and save model and getting predictions through that data files.
 
 *** 3.2.12 Add Data
 
@@ -363,10 +365,8 @@ Users can add new .cvc files.
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘Predict length of study’ and graduation GPA for a student’ button.
-1. System opens Predict length and graduation GPA for a student of study panel.
-1. User enter student's ıd number and the system access all previous course grades.
-
+1. The user clicks ‘Add Data Button’ user selects which data file to add.
+1. The system add data file and show calculations for that file.
 
 ** 3.3 Nonfunctional Requirements
 
