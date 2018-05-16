@@ -70,21 +70,15 @@ Sergen İSPİR - 201311026
 
 [[#figure-10-predict-course-grade-use-case][Figure 10 Predict Course Grade Use Case]]
 
-[[#figure-11-view-course-suggestion-use-case][Figure 11 View Course Suggestion Use Case]]
+[[#figure-11-predict-critical-courses-for-GPA-use-case][Figure 14 Predict critical courses for GPA Use Case]]
 
-[[#figure-12-predict-course-grade-for-a-student-use-case][Figure 12 Predict course grade for a student Use Case]]
+[[#figure-12-view-student-information-use-case][Figure 15 View student information Use Case]]
 
-[[#figure-13-predict-critical-courses-for-GPA-use-case][Figure 13 Predict critical courses for GPA Use Case]]
+[[#figure-13-detailed-report-use-case][Figure 16 Detailed Report Use Case]]
 
-[[#figure-14-predict-critical-courses-for-GPA-use-case][Figure 14 Predict critical courses for GPA Use Case]]
+[[#figure-14-predict-length-of-study-and-graduation-gpa-for-a-student-use-case][Figure 17 Predict length of study and graduation GPA for a student Use Case]]
 
-[[#figure-15-view-student-information-use-case][Figure 15 View student information Use Case]]
-
-[[#figure-16-detailed-report-use-case][Figure 16 Detailed Report Use Case]]
-
-[[#figure-17-predict-length-of-study-and-graduation-gpa-for-a-student-use-case][Figure 17 Predict length of study and graduation GPA for a student Use Case]]
-
-[[#figure-18-predict-dropout-for-a-student-use-case][Figure 18 Predict dropout for a student Use Case]]
+[[#figure-15-predict-dropout-for-a-student-use-case][Figure 18 Predict dropout for a student Use Case]]
 
 * 1. Introduction
 ** 1.1 Purpose
@@ -269,7 +263,7 @@ The user(excluding Students) can learn failing which courses cause dropout.
 
 [[https://i.hizliresim.com/ROWVOG.png]]
 
-***** /Figure 14 Predict critical courses for GPA Use Case/
+***** /Figure 11 Predict critical courses for GPA Use Case/
 
 *** 3.2.8 View student information Use Case
 
@@ -291,7 +285,7 @@ The user (excluding student) learns all information for the student he/she wants
 
 [[https://i.hizliresim.com/o6br57.png]]
 
-***** /Figure 15 View student information Use Case/
+***** /Figure 12 View student information Use Case/
 
 *** 3.2.9 Detailed Report Use Case
 
@@ -325,7 +319,7 @@ The user(excluding Student) get detailed report with graphs or lists about:
 
 [[https://i.hizliresim.com/d71kyV.png]]
 
-***** /Figure 16 Detailed Report Use Case/
+***** /Figure 13 Detailed Report Use Case/
 
 *** 3.2.10 Predict length of study and graduation GPA for a student Use Case
 
@@ -345,7 +339,7 @@ Professors can learn prediction of students graduation GPA and their length of s
 
 [[https://i.hizliresim.com/zJ65Q7.png]]
 
-***** /Figure 17 Predict length of study and graduation GPA for a student Use Case/
+***** /Figure 14 Predict length of study and graduation GPA for a student Use Case/
 
 
 ** 3.3 Nonfunctional Requirements
