@@ -343,11 +343,11 @@ Professors can learn prediction of students graduation GPA and their length of s
 
 ***** /Figure 14 Predict length of study and graduation GPA for a student Use Case/
 
-*** 3.2.10 Create a Model
+*** 3.2.11 Create a Model
 
 *Brief Description:*
 
-*** 3.2.10 Add Data
+*** 3.2.12 Add Data
 
 *Brief Description:*
 
