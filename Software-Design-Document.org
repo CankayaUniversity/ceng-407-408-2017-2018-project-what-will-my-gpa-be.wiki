@@ -56,11 +56,11 @@ Sergen İSPİR - 201311026
 
 [[#figure-1-class-diagram][Figure 1 Class Diagram]]
 
-[[#figure-2-function-trained-data-table][Figure 5 Function Trained Data Table]]
+[[#figure-2-function-trained-data-table][Figure 2 Function Trained Data Table]]
 
-[[#figure-3-login-web-applicaton][Figure 6 Login Web Application]]
+[[#figure-3-login-web-applicaton][Figure 3 Login Web Application]]
 
-[[#figure-4-view-student-information-diagram][Figure 7 View Student Information Diagram]]
+[[#figure-4-view-student-information-diagram][Figure 4 View Student Information Diagram]]
 
 [[#figure-5-detailed-report][Figure 8 Detailed Report]]
 
