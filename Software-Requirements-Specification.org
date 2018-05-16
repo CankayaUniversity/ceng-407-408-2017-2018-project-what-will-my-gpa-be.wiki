@@ -347,9 +347,25 @@ Professors can learn prediction of students graduation GPA and their length of s
 
 *Brief Description:*
 
+Creating machine learning model for prediction.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Predict length of study’ and graduation GPA for a student’ button.
+1. System opens Predict length and graduation GPA for a student of study panel.
+1. User enter student's ıd number and the system access all previous course grades.
+
 *** 3.2.12 Add Data
 
 *Brief Description:*
+
+Users can add new .cvc files.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Predict length of study’ and graduation GPA for a student’ button.
+1. System opens Predict length and graduation GPA for a student of study panel.
+1. User enter student's ıd number and the system access all previous course grades.
 
 
 ** 3.3 Nonfunctional Requirements
