@@ -62,19 +62,19 @@ Sergen İSPİR - 201311026
 
 [[#figure-4-view-student-information-diagram][Figure 4 View Student Information Diagram]]
 
-[[#figure-5-detailed-report][Figure 8 Detailed Report]]
+[[#figure-5-detailed-report][Figure 5 Detailed Report]]
 
-[[#figure-6-prediction-of-gpa-diagram][Figure 9 Prediction of GPA Diagram]]
+[[#figure-6-prediction-of-gpa-diagram][Figure 6 Prediction of GPA Diagram]]
 
-[[#figure-7-prediction-of-length-of-study-and-graduation-gpa-for-a-student-diagram][Figure 10 Prediction of Length of study and Graduation GPA for a Student Diagram]]
+[[#figure-7-prediction-of-length-of-study-and-graduation-gpa-for-a-student-diagram][Figure 7 Prediction of Length of study and Graduation GPA for a Student Diagram]]
 
-[[#figure-8-prediction-of-critical-courses-for-dropout-diagram][Figure 11 Prediction of Critical Courses for Dropout Diagram]]
+[[#figure-8-prediction-of-critical-courses-for-dropout-diagram][Figure 8 Prediction of Critical Courses for Dropout Diagram]]
 
-[[#figure-9-prediction-of-course-grade-diagram][Figure 12 Prediction of Course Grade Diagram]]
+[[#figure-9-prediction-of-course-grade-diagram][Figure 9 Prediction of Course Grade Diagram]]
 
-[[#figure-10-activity-diagram][Figure 13 Activity Diagram]]
+[[#figure-10-activity-diagram][Figure 10 Activity Diagram]]
 
-[[#figure-11-block-diagram][Figure 14 Block Diagram]]
+[[#figure-11-block-diagram][Figure 11 Block Diagram]]
 
 
 * 1. Introduction
@@ -168,7 +168,7 @@ The user click the “View Student Information” button and necessary informati
 
 [[https://i.hizliresim.com/lbojOl.png]]
 
-***** /Figure 6 Detailed Report/
+***** /Figure 5 Detailed Report/
 
 The user click the “Detailed Report” button and reports are showed by the system.
 
@@ -177,7 +177,7 @@ The user click the “Detailed Report” button and reports are showed by the sy
 
 [[https://i.hizliresim.com/QpkZ2k.png]]
 
-***** /Figure 8 Prediction of GPA Diagram/
+***** /Figure 6 Prediction of GPA Diagram/
 
 The user click the “Detailed Report” button and GPA value are showed by the system.
 
@@ -193,7 +193,7 @@ The user click the “Predict of length of study and Graduation GPA for a studen
 
 [[https://i.hizliresim.com/a14284.png]]
 
-***** /Figure 10 Prediction of critical courses for dropout Diagram/
+***** /Figure 7 Prediction of critical courses for dropout Diagram/
 
 The user click the “Predict of critical courses for dropout” button and list of critical courses are showed by the system.
 
@@ -201,7 +201,7 @@ The user click the “Predict of critical courses for dropout” button and list
 
 [[https://i.hizliresim.com/DyL4r3.png]]
 
-***** /Figure 11 Prediction of course grade Diagram/
+***** /Figure 8 Prediction of course grade Diagram/
 
 The user click the “Predict of course grade” button and course grade are showed by the system.
 
