@@ -37,7 +37,6 @@ Sergen İSPİR - 201311026
   * [[#321-profile-management-use-case][3.2.1 Profile Management Use Case]]
   * [[#322-gpa-predict-use-case][3.2.2 GPA Predict Use Case]]
   * [[#323-predict-course-grade-use-case][3.2.3 Predict Course Grade Use Case]]
-  * [[#327-predict-critical-courses-for-dropout-use-case][3.2.7 Predict critical courses for dropout Use Case]]
   * [[#328-view-student-information-use-case][3.2.8 View student information Use Case]]
   * [[#329-detailed-report-use-case][3.2.9 Detailed Report Use Case]]
   * [[#3210-predict-length-of-study-and-graduation-gpa-use-case][3.2.10 Predict length of study and graduation GPA Use Case]]
