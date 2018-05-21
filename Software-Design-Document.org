@@ -326,7 +326,7 @@ The user clicks ‘Add Data Button’ user selects which data file to add. The s
 
 ** 2.3Activity Diagram
 
-[[https://i.hizliresim.com/yzBEN0.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/activity.png]]
 ***** /Figure 10 Activity Diagram/
 
 Figure 16 shows that how the scenario generation works as an activity diagram. When the user login to the system, it controls whether the user is a member of Cankaya University or not. If the user is a member, system opens user’s home page with all buttons. User selects a button which he/she wants and then system generate this buttons functions. When he/she finished their request to the system, they can exit from the system.
