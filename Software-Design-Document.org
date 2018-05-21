@@ -128,7 +128,7 @@ For developing the project, we have planned to use Scrum which is an agile softw
 
 *** 2.1.1 Class Diagram
 
-[[https://i.hizliresim.com/g9NZkZ.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/classdiagram.jpg]]
 
 ***** /Figure 1 Class Diagram/
 
@@ -332,7 +332,7 @@ The user clicks ‘Add Data Button’ user selects which data file to add. The s
 Figure 16 shows that how the scenario generation works as an activity diagram. When the user login to the system, it controls whether the user is a member of Cankaya University or not. If the user is a member, system opens user’s home page with all buttons. User selects a button which he/she wants and then system generate this buttons functions. When he/she finished their request to the system, they can exit from the system.
 
 * 3. Use Case Realizations
-[[https://i.hizliresim.com/YgRrZz.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/blockdiagram.png]]
 ***** /Figure 11 Block Diagram/
 
 ** 3.1 Brief Description of Figure 17
