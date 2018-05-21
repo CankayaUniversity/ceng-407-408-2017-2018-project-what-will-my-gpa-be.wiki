@@ -37,11 +37,11 @@ Sergen İSPİR - 201311026
   * [[#321-profile-management-use-case][3.2.1 Profile Management Use Case]]
   * [[#322-gpa-predict-use-case][3.2.2 GPA Predict Use Case]]
   * [[#323-predict-course-grade-use-case][3.2.3 Predict Course Grade Use Case]]
-  * [[#328-view-student-information-use-case][3.2.8 View student information Use Case]]
-  * [[#329-detailed-report-use-case][3.2.9 Detailed Report Use Case]]
-  * [[#3210-predict-length-of-study-and-graduation-gpa-use-case][3.2.10 Predict length of study and graduation GPA Use Case]]
-  * [[#3211-create-a-model-use-case][3.2.11 Create a Model Use Case]]
-  * [[#3212-add-data-file-use-case][3.2.12 Add Data File Use Case]]
+  * [[#324-view-student-information-use-case][3.2.4 View student information Use Case]]
+  * [[#325-detailed-report-use-case][3.2.5 Detailed Report Use Case]]
+  * [[#326-predict-length-of-study-and-graduation-gpa-use-case][3.2.6 Predict length of study and graduation GPA Use Case]]
+  * [[#327-create-a-model-use-case][3.2.7 Create a Model Use Case]]
+  * [[#328-add-data-file-use-case][3.2.8 Add Data File Use Case]]
  * [[#33-nonfunctional-requirements][3.3 Nonfunctional Requirements]]
   * [[#331-adaptability][3.3.1 Adaptability]]
   * [[#332-security][3.3.2 Security]]
@@ -71,17 +71,15 @@ Sergen İSPİR - 201311026
 
 [[#figure-10-predict-course-grade-use-case][Figure 10 Predict Course Grade Use Case]]
 
-[[#figure-11-predict-critical-courses-for-GPA-use-case][Figure 11 Predict critical courses for GPA Use Case]]
+[[#figure-11-view-student-information-use-case][Figure 11 View student information Use Case]]
 
-[[#figure-12-view-student-information-use-case][Figure 12 View student information Use Case]]
+[[#figure-12-detailed-report-use-case][Figure 12 Detailed Report Use Case]]
 
-[[#figure-13-detailed-report-use-case][Figure 13 Detailed Report Use Case]]
+[[#figure-13-predict-length-of-study-and-graduation-gpa-use-case][Figure 13 Predict length of study and graduation GPA Use Case]]
 
-[[#figure-14-predict-length-of-study-and-graduation-gpa-use-case][Figure 14 Predict length of study and graduation GPA Use Case]]
+[[#figure-14-create-a-model-use-case][Figure 14 Create a Model Use Case]]
 
-[[#figure-15-create-a-model-use-case][Figure 13 Create a Model Use Case]]
-
-[[#figure-16-add-data-file-use-case][Figure 13 Add Data File Use Case]]
+[[#figure-15-add-data-file-use-case][Figure 15 Add Data File Use Case]]
 
 
 
@@ -250,27 +248,7 @@ When student login to the system, he/she be able to see own transcript. Student 
 ***** /Figure 10 Predict Course Grade Use Case/
 
 
-
-*** 3.2.7 Predict critical courses for dropout Use Case
-
-*Brief Description:*
-
-The user(excluding Students) can learn failing which courses cause dropout.
-
-*Initial Step by Step Description:*
-
-1. The user clicks ‘Predict critical courses for dropout’ button.
-1. System opens Predict critical courses for dropout panel.
-1. System access all dropout information which course causes.
-1. The system shows courses’ information with list into the Predict critical courses for dropout panel.
-
-*Diagram*
-
-[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/criticalcourseGPA.png]]
-
-***** /Figure 11 Predict critical courses for GPA Use Case/
-
-*** 3.2.8 View student information Use Case
+*** 3.2.4 View student information Use Case
 
 *Brief Description:*
 
@@ -290,9 +268,9 @@ The user (excluding student) learns all information for the student he/she wants
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentinfo.png]]
 
-***** /Figure 12 View student information Use Case/
+***** /Figure 11 View student information Use Case/
 
-*** 3.2.9 Detailed Report Use Case
+*** 3.2.5 Detailed Report Use Case
 
 *Brief Description:*
 
@@ -324,9 +302,9 @@ The user(excluding Student) get detailed report with graphs or lists about:
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/REPORT.png]]
 
-***** /Figure 13 Detailed Report Use Case/
+***** /Figure 12 Detailed Report Use Case/
 
-*** 3.2.10 Predict length of study and graduation GPA Use Case
+*** 3.2.6 Predict length of study and graduation GPA Use Case
 
 *Brief Description:*
 
@@ -344,9 +322,9 @@ Professors can learn prediction of students graduation GPA and their length of s
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/lenthpredictgpa.png]]
 
-***** /Figure 14 Predict length of study and graduation GPA Use Case/
+***** /Figure 13 Predict length of study and graduation GPA Use Case/
 
-*** 3.2.11 Create a Model Use Case
+*** 3.2.7 Create a Model Use Case
 
 *Brief Description:*
 
@@ -365,9 +343,9 @@ Creating machine learning model for prediction.
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/model.png]]
 
-***** /Figure 15 Create a Model Use Case/
+***** /Figure 14 Create a Model Use Case/
 
-*** 3.2.12 Add Data File Use Case
+*** 3.2.8 Add Data File Use Case
 
 *Brief Description:*
 
@@ -382,7 +360,7 @@ Users can add new .csv files.
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/data.png]]
 
-***** /Figure 16 Add Data File Use Case/
+***** /Figure 15 Add Data File Use Case/
 
 ** 3.3 Nonfunctional Requirements
 
