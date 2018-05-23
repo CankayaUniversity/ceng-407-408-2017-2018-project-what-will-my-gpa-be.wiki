@@ -37,7 +37,7 @@ Sergen İSPİR - 201311026
   * [[#321-profile-management-use-case][3.2.1 Profile Management Use Case]]
   * [[#322-gpa-predict-use-case][3.2.2 GPA Predict Use Case]]
   * [[#323-predict-course-grade-use-case][3.2.3 Predict Course Grade Use Case]]
-  * [[#324-view-student-information-use-case][3.2.4 View student information Use Case]]
+  * [[#324-see-my-all-courses-use-case][3.2.4 See My All Courses Use Case]]
   * [[#325-detailed-report-use-case][3.2.5 Detailed Report Use Case]]
   * [[#326-predict-length-of-study-and-graduation-gpa-use-case][3.2.6 Predict length of study Use Case]]
   * [[#327-create-a-model-use-case][3.2.7 Create a Model Use Case]]
@@ -83,7 +83,7 @@ Sergen İSPİR - 201311026
 
 [[#figure-15-predict-course-grade-use-case][Figure 15 Predict Course Grade Use Case]]
 
-[[#figure-16-view-student-information-use-case][Figure 16 View student information Use Case]]
+[[#figure-16-see-my-all-courses-use-case][Figure 16 See My All Courses Use Case]]
 
 [[#figure-17-detailed-report-use-case][Figure 17 Detailed Report Use Case]]
 
@@ -277,7 +277,7 @@ When student login to the system, he/she be able to see own transcript. Student 
 ***** /Figure 15 Predict Course Grade Use Case/
 
 
-*** 3.2.4 View student information Use Case
+*** 3.2.4 See My All Courses Use Case
 
 *Brief Description:*
 
@@ -294,7 +294,7 @@ Students learns all courses through a list. List includes semesters,course grade
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentinfo.png]]
 
-***** /Figure 16 View student information Use Case/
+***** /Figure 16 See My All Courses Use Case/
 
 *** 3.2.5 Detailed Report Use Case
 
