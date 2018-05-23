@@ -50,36 +50,45 @@ Sergen İSPİR - 201311026
 1. [[#4-references][References]]
 
 * List of Figures
+[[#figure-1-homepage-panel][Figure 1 Homepage Panel]]
 
-[[#figure-1-login-panel][Figure 1 Login Panel]]
+[[#figure-2-login-panel][Figure 2 Login Panel]]
 
-[[#figure-2-admin-control-panel][Figure 2 Admin Control Panel]]
+[[#figure-3-student-control-panel][Figure 3 Student Panel]]
 
-[[#figure-3-student-panel][Figure 3 Student Panel]]
+[[#figure-4-rector-faculty head-professor-department head -panel][Figure 4 Rector-Faculty Head-Professor-Department Head Panel]]
 
-[[#figure-4-course-prediction-panel][Figure 4 Course Prediction Panel]]
+[[#figure-5-course-prediction-panel][Figure 5 Course Prediction Panel]]
 
-[[#figure-5-gpa-prediction-panel][Figure 5 GPA Prediction Panel]]
+[[#figure-6-gpa-prediction-panel][Figure 6 GPA Prediction Panel]]
 
-[[#figure-6-result-and-advice-panel][Figure 6 Result and Advice Panel]]
+[[#figure-7-report-panel][Figure 7 Report Panel]]
 
-[[#figure-7-gpa-prediction-use-case][Figure 7 GPA Prediction Use Case]]
+[[#figure-8-student-success-rate-Panel][Figure 8 Student Success Rate Panel]]
 
-[[#figure-8-profile-management-use-case][Figure 8 Profile Management Use Case]]
+[[#Figure-9-create-model-homepage-panel][Figure 9 Create Model Homepage Panel]]
 
-[[#figure-9-gpa-predict-use-case][Figure 9 GPA Predict Use Case]]
+[[#figure-10-create-model-panel][Figure 10 Create Model  Panel]]
 
-[[#figure-10-predict-course-grade-use-case][Figure 10 Predict Course Grade Use Case]]
+[[#figure-11-add-data-file-panel][Figure 11 Add Data File Panel]]
 
-[[#figure-11-view-student-information-use-case][Figure 11 View student information Use Case]]
+[[#figure-12-student-performance-evaluation-system-diagram][Figure 12 Student Performance Evaluation System Diagram]]
 
-[[#figure-12-detailed-report-use-case][Figure 12 Detailed Report Use Case]]
+[[#figure-13-profile-management-use-case][Figure 13 Profile Management Use Case]]
 
-[[#figure-13-predict-length-of-study-and-graduation-gpa-use-case][Figure 13 Predict length of study and graduation GPA Use Case]]
+[[#figure-14-gpa-predict-use-case][Figure 14 GPA Predict Use Case]]
 
-[[#figure-14-create-a-model-use-case][Figure 14 Create a Model Use Case]]
+[[#figure-15-predict-course-grade-use-case][Figure 15 Predict Course Grade Use Case]]
 
-[[#figure-15-add-data-file-use-case][Figure 15 Add Data File Use Case]]
+[[#figure-16-view-student-information-use-case][Figure 16 View student information Use Case]]
+
+[[#figure-15-predict-course-grade-use-case][Figure 15 Predict Course Grade Use Case]]
+
+[[#figure-15-predict-course-grade-use-case][Figure 15 Predict Course Grade Use Case]]
+
+[[#figure-15-predict-course-grade-use-case][Figure 15 Predict Course Grade Use Case]]
+
+[[#figure-15-predict-course-grade-use-case][Figure 15 Predict Course Grade Use Case]]
 
 
 
@@ -148,25 +157,38 @@ If participant is a student, he or she must enter at least the first term letter
 *** 3.1.1 User interfaces
 	
 The user interface will be worked on web application.
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/Anasayfa.PNG]]
+***** /Figure 1 Homepage Panel/
 
-[[https://i.hizliresim.com/POjv4Q.png]]
-***** /Figure 1 Login Panel/
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/login.png]]
+***** /Figure 2 Login Panel/
 
-[[https://i.hizliresim.com/rJGYBM.png]]
-***** /Figure 2 Admin Control Panel/
-
-[[https://i.hizliresim.com/g9Qjz2.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/student.PNG]]
 ***** /Figure 3 Student Panel/
 
-[[https://i.hizliresim.com/9Djv8Q.png]]
-***** /Figure 4 Course Prediction Panel/
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/head.PNG]]
+***** /Figure 4 Rector-Faculty Head-Professor-Department Head Panel/
 
-[[https://i.hizliresim.com/qJz91W.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/kurs.PNG]]
+***** /Figure 5 Course Prediction Panel/
 
-***** /Figure 5 GPA Prediction Panel/
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/gpa.PNG]]
+***** /Figure 6 GPA Prediction Panel/
 
-[[https://i.hizliresim.com/7yj2Ev.png]]
-***** /Figure 6 Result and Advice Panel/
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/raporhome.PNG]]
+***** /Figure 7 Report Panel/
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/rapor.PNG]]
+***** /Figure 8 Student Success Rate Panel/
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/Createana.PNG]]
+***** /Figure 9 Create Model Homepage Panel/
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/CREATE.PNG]]
+***** /Figure 10 Create Model  Panel/
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/AddData.PNG]]
+***** /Figure 11 Add Data File Panel/
 
 *** 3.1.2 Hardware interfaces
 
@@ -183,7 +205,7 @@ There is no external communication interface requirement.
 ** 3.2 Functional Requirements
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/usecase.png]]
 
-***** /Figure 7 Student Performance Evaluation System Diagram/
+***** /Figure 12 Student Performance Evaluation System Diagram/
 
 *** 3.2.1 Profile Management Use Case
 
@@ -197,7 +219,7 @@ There is no external communication interface requirement.
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/LOG%C4%B0N.PNG]]
 
-***** /Figure 8 Profile Management Use Case/
+***** /Figure 13 Profile Management Use Case/
 
 
 *Brief Description:*
@@ -227,7 +249,7 @@ Students easily learn new future GPA through old lessons grades. The system acce
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/gpapredict.PNG]]
 
-***** /Figure 9 GPA Predict Use Case/
+***** /Figure 14 GPA Predict Use Case/
 
 *** 3.2.3 Predict Course Grade Use Case
 
@@ -245,7 +267,7 @@ When student login to the system, he/she be able to see own transcript. Student 
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/COURSEPREDICT.PNG]]
 
-***** /Figure 10 Predict Course Grade Use Case/
+***** /Figure 15 Predict Course Grade Use Case/
 
 
 *** 3.2.4 View student information Use Case
@@ -268,7 +290,7 @@ The user (excluding student) learns all information for the student he/she wants
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentinfo.png]]
 
-***** /Figure 11 View student information Use Case/
+***** /Figure 16 View student information Use Case/
 
 *** 3.2.5 Detailed Report Use Case
 
@@ -302,7 +324,7 @@ The user(excluding Student) get detailed report with graphs or lists about:
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/REPORT.png]]
 
-***** /Figure 12 Detailed Report Use Case/
+***** /Figure 17 Detailed Report Use Case/
 
 *** 3.2.6 Predict length of study and graduation GPA Use Case
 
@@ -322,7 +344,7 @@ Professors can learn prediction of students graduation GPA and their length of s
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/lenthpredictgpa.png]]
 
-***** /Figure 13 Predict length of study and graduation GPA Use Case/
+***** /Figure 18 Predict length of study and graduation GPA Use Case/
 
 *** 3.2.7 Create a Model Use Case
 
@@ -343,7 +365,7 @@ Creating machine learning model for prediction.
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/model.png]]
 
-***** /Figure 14 Create a Model Use Case/
+***** /Figure 19 Create a Model Use Case/
 
 *** 3.2.8 Add Data File Use Case
 
@@ -360,7 +382,7 @@ Users can add new .csv files.
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/data.png]]
 
-***** /Figure 15 Add Data File Use Case/
+***** /Figure 20 Add Data File Use Case/
 
 ** 3.3 Nonfunctional Requirements
 
