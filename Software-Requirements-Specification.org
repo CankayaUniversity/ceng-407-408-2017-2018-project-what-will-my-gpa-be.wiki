@@ -86,7 +86,7 @@ Sergen İSPİR - 201311026
 
 [[#figure-18-predict-length-of-study-and-graduation-gpa-use-case][Figure 18 Predict length of study and graduation GPA Use Case]]
 
-[[#figure-19-create-a-model-use-case[Figure 19 Create a Model Use Case]]
+[[#figure-19-create-a-model-use-case[[Figure 19 Create a Model Use Case]]
 
 [[#figure-20-add-data-file-use-case][Figure 20 Add Data File Use Case]]
 
