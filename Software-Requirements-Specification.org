@@ -39,9 +39,12 @@ Sergen İSPİR - 201311026
   * [[#323-predict-course-grade-use-case][3.2.3 Predict Course Grade Use Case]]
   * [[#324-view-student-information-use-case][3.2.4 View student information Use Case]]
   * [[#325-detailed-report-use-case][3.2.5 Detailed Report Use Case]]
-  * [[#326-predict-length-of-study-and-graduation-gpa-use-case][3.2.6 Predict length of study and graduation GPA Use Case]]
+  * [[#326-predict-length-of-study-and-graduation-gpa-use-case][3.2.6 Predict length of study Use Case]]
   * [[#327-create-a-model-use-case][3.2.7 Create a Model Use Case]]
-  * [[#328-add-data-file-use-case][3.2.8 Add Data File Use Case]]
+  * [[#328-add-new-student-data-file-use-case][3.2.8 Add New Student Data File Use Case]]
+  * [[#329-predict-dropout-for-a-student-use-case][3.2.9 Predict dropout for a student Use Case]]
+  * [[#3210-edit-lessons-use-case][3.2.10 Edit Lessons Use Case]]
+  * [[#3211-add-new-grade-data-file-use-case][3.2.11 Add New Grade Data File Use Case]]
  * [[#33-nonfunctional-requirements][3.3 Nonfunctional Requirements]]
   * [[#331-adaptability][3.3.1 Adaptability]]
   * [[#332-security][3.3.2 Security]]
@@ -86,11 +89,15 @@ Sergen İSPİR - 201311026
 
 [[#figure-18-predict-length-of-study-and-graduation-gpa-use-case][Figure 18 Predict length of study and graduation GPA Use Case]]
 
-[[#figure-19-create-a-model-use-case[[Figure 19 Create a Model Use Case]]
+[[#figure-19-create-a-model-use-case][Figure 19 Create a Model Use Case]]
 
-[[#figure-20-add-data-file-use-case][Figure 20 Add Data File Use Case]]
+[[#figure-20-add-new-student-data-file-use-case][Figure 20 Add New Student Data File Use Case]]
 
+[[#figure-21-predict-dropout-for-a-student-use-case][Figure 21 Predict dropout for a student Use Case]]
 
+[[#figure-22-edit-lessons-use-case][Figure 22 Edit lessons Use Case]]
+
+[[#figure-23-add-new-grade-data-file-use-case][Figure 23 Add New Grade Data File Use Case]]
 
 * 1. Introduction
 ** 1.1 Purpose
@@ -203,7 +210,8 @@ There is no external software interface requirement.
 There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
-[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/usecase.png]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/usecasye.png]]
 
 ***** /Figure 12 Student Performance Evaluation System Diagram/
 
@@ -229,8 +237,7 @@ Login Use Case describes related actions that all users (admin) can perform. The
 *Initial Step by Step Description:*
 
 1. Participants should start system with login.
-1. Participants must login using student mail as username and password.
-1. Participants must login using university mail username and password.
+1. Participants must login using username and password.
 1. Participants can exit from system.
 
 *** 3.2.2 GPA Predict Use Case
@@ -274,17 +281,14 @@ When student login to the system, he/she be able to see own transcript. Student 
 
 *Brief Description:*
 
-The user (excluding student) learns all information for the student he/she wants with graphs or lists. Graphs show the comparison of other students’ success with chosen student’s success rate of the each lesson. Lists show the success rate of each spring terms or fall terms and also they can access students' transcripts.
+Students learns all courses through a list. List includes semesters,course grades and names of courses.
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘View Student Information’ button.
+1. The user clicks ‘See My All Courses’ button.
 1. System opens Learn Student Information panel.
-1. The user enter student’s ıd number and choose what they want to learn about this student.
-1. If the user want to learn success rate, they enter course grade and the system creates graph of comparison informations.
-1. If the user want to learn just student transcript, the system access just that chosen student's transcript.
-1. If the user want to learn terms' success rate, the system creates lists of success rate of spring and fall terms.
-1. The system shows related informations about this student with graphs or list into the Learn Student Information panel.
+1. System access that student previous courses and create a list which includes these courses.
+1. The system shows related informations about this student with list into the Learn Student Information panel.
 
 *Diagram*
 
@@ -326,19 +330,19 @@ The user(excluding Student) get detailed report with graphs or lists about:
 
 ***** /Figure 17 Detailed Report Use Case/
 
-*** 3.2.6 Predict length of study and graduation GPA Use Case
+*** 3.2.6 Predict length of study Use Case
 
 *Brief Description:*
 
-Professors can learn prediction of students graduation GPA and their length of study.
+Students can learn prediction of students graduation GPA and their length of study.
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘Predict length of study’ and graduation GPA for a student’ button.
-1. System opens Predict length and graduation GPA for a student of study panel.
+1. The user clicks ‘Predict length of study’ for a student button.
+1. System opens Predict length of study panel.
 1. User enter student's ıd number and the system access all previous course grades.
-1. System predicts length of the study and graduation GPA for a chosen student.
-1. System shows this predictions into a Predict length and graduation GPA for a student of study panel.
+1. System predicts length of the study for a that student.
+1. System shows this prediction into a Predict length of study panel.
 
 *Diagram*
 
@@ -367,22 +371,79 @@ Creating machine learning model for prediction.
 
 ***** /Figure 19 Create a Model Use Case/
 
-*** 3.2.8 Add Data File Use Case
+*** 3.2.8 Add New Student Data File Use Case
 
 *Brief Description:*
 
-Users can add new .csv files.
+Users (except Students) can add new .csv files which includes our university students' informations.
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘Add Data Button’ user selects which data file to add.
-1. The system add data file and show calculations for that file.
+1. The user clicks ‘Add New Student Data Button’ user selects which data file to add.
+1. The system add new data file and show new predictions and reports for that file.
 
 *Diagram*
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/data.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/gradedata.png]]
 
-***** /Figure 20 Add Data File Use Case/
+***** /Figure 20 Add New Student Data File Use Case/
+
+*** 3.2.9 Predict dropout for a student Use Case
+
+*Brief Description:*
+
+Students can learn the prediction of dropout for a our University.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Dropout Prediction’ button.
+1. System opens predict dropout for a student of study panel.
+1. The user clicks ‘Predict’ button.
+1. System predicts dropout for a student with True or False.
+1. System shows this predictions into a Predict dropout for a student panel.
+
+*Diagram*
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/predictdropout.png]]
+
+***** /Figure 21 Predict dropout for a student Use Case/
+
+*** 3.2.10 Edit Lessons Use Case
+
+*Brief Description:*
+
+Students can edit their previous courses' informations.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘See My All Courses’ button.
+1. System opens Learn Student Information panel.
+1. System shows the list of courses and 'Edit Lessons' button.
+1. The user clicks ‘Edit Lessons’ button.
+1. System opens Edit Lessons panel.
+
+*Diagram*
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/editlessons.png]]
+
+***** /Figure 22 Edit Lessons Use Case/
+
+*** 3.2.11 Add New Grade Data File Use Case
+
+*Brief Description:*
+
+Users (except Students) can add new .csv files which includes our university students' grades informations.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Add New Grade Data Button’ user selects which data file to add.
+1. The system add new data file and show new predictions and reports for that file.
+
+*Diagram*
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentdata.png]]
+
+***** /Figure 23 Add New Grade Data File Use Case/
 
 ** 3.3 Nonfunctional Requirements
 
