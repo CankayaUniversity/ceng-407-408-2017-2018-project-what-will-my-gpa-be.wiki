@@ -65,21 +65,34 @@ Sergen İSPİR - 201311026
 
 [[#figure-2-function-trained-data-table][Figure 2 Function Trained Data Table]]
 
-[[#figure-3-login-web-applicaton][Figure 3 Login Web Application]]
+[[#figure-3-login][Figure 3 Login]]
 
-[[#figure-4-view-student-information-diagram][Figure 4 View Student Information Diagram]]
+[[#figure-4-show-all-courses-diagram][Figure 4 Show all courses Diagram]]
 
-[[#figure-5-detailed-report][Figure 5 Detailed Report]]
+[[#figure-5-report][Figure 5 Report]]
 
 [[#figure-6-prediction-of-gpa-diagram][Figure 6 Prediction of GPA Diagram]]
 
-[[#figure-7-prediction-of-length-of-study-and-graduation-gpa-for-a-student-diagram][Figure 7 Prediction of Length of study and Graduation GPA for a Student Diagram]]
+[[#figure-7-prediction-of-length-of-study-for-a-student-diagram][Figure 7 Prediction of Length of study  for a Student Diagram]]
 
 [[#figure-8-prediction-of-course-grade-diagram][Figure 8 Prediction of Course Grade Diagram]]
 
-[[#figure-9-activity-diagram][Figure 9 Activity Diagram]]
+[[#figure-9-dropout-prediction-diagram][Figure 9 Dropout Prediction Diagram]]
 
-[[#figure-10-block-diagram][Figure 10 Block Diagram]]
+[[#figure-10-create-a-model-diagram][Figure 10 Create a Model Diagram]
+
+[[#figure-11-save-model-diagram][Figure 11 Save Model Diagram]
+
+[[#figure-12-add-new-grade-file-diagram][Figure 12 Add New Grade File Diagram]
+
+[[#figure-13-add-new-student-file-diagram][Figure 13  Add New Student File Diagram]
+
+[[#figure-14-edit-courses-diagram][Figure 14 Edit Courses Diagram]
+
+[[#figure-15-activity-diagram][Figure 15 Activity Diagram]
+
+[[#figure-16-block-diagram][Figure 16 Block Diagram]
+
 
 
 * 1. Introduction
@@ -227,7 +240,7 @@ User can save a model as default or not after create model. If model is saved as
 
 The user clicks ‘Add New Grade’ button in homepage. User selects which data file to add. The system add data file and show calculations for that file.
 
-***** /Figure 12 Add New Grade FileDiagram/
+***** /Figure 12 Add New Grade File Diagram/
 
 **** 2.1.3.11 Add New Student File
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentfile.png]]
@@ -382,13 +395,13 @@ The user click the “Edit courses” button in show all courses page and change
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/activity.png]]
 
-***** /Figure 10 Activity Diagram/
+***** /Figure 15 Activity Diagram/
 
 Figure 16 shows that how the scenario generation works as an activity diagram. When the user login to the system, it controls whether the user is a member of Cankaya University or not. If the user is a member, system opens user’s home page with all buttons. User selects a button which he/she wants and then system generate this buttons functions. When he/she finished their request to the system, they can exit from the system.
 
 * 3. Use Case Realizations
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/blockdiagram.png]]
-***** /Figure 11 Block Diagram/
+***** /Figure 16 Block Diagram/
 
 ** 3.1 Brief Description of Figure 17
 In figure 17, all designed system is displayed in block diagram. Diagram includes five main component and their sub-systems.
