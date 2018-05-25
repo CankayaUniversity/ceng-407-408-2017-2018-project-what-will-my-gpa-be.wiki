@@ -279,7 +279,7 @@ When student login to the system, he/she be able to see own transcript. Student 
 ***** /Figure 15 Predict Course Grade Use Case/
 
 
-*** 3.2.4 See My All Courses Use Case
+*** 3.2.4 See All Courses Use Case
 
 *Brief Description:*
 
