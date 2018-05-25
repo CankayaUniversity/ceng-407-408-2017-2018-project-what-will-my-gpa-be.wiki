@@ -157,7 +157,7 @@ FunctionTrainedData table contains path of trained data files. Trained data can 
 
 ***** /Figure 3 Login Web Application/
 
-In figure 1,All participants enter their emails and passwords then the system sends this information to the database system and if the informations about people is true, they can login to the web page succesfully and access their homepages.
+In figure 1, all participants enter their emails and passwords then the system sends this information to the database and if the informations about people information is exist, they can login to the web page succesfully and access their homepages.
 
 **** 2.1.3.2 View Student Information
 
