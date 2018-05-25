@@ -305,18 +305,15 @@ Students learns all courses through a list. List includes semesters,course grade
 
 The user(excluding Student) get detailed report with graphs or lists about: 
 
--Grade distributions: by course/year, course/program/year, department/year, faculty/year, university/year, professor/year, gender/year
+-Grade distributions: by course/year, course/program/year, department/year, gender/year
 
--Graduation distributions: by length/dept/year, length/faculty/year, length/univ/year
+-Graduation distributions: by length/dept/year, length/univ/year
 
--Course success distributions: fail/pass rates by professor/year
+-Course success distributions: fail/pass rates/year
 
--Professor success distributions: fail/pass rates by course/year
+-Dropout distributions: by department/year
 
--Dropout distributions: by department/year, faculty/year, university/year
-
--Average GPA distributions: by dept/year, faculty/year, university/year
-
+-Average GPA distributions: by dept/year
 
 *Initial Step by Step Description:*
 
