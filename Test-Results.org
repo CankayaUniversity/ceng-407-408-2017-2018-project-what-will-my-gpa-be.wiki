@@ -1,12 +1,12 @@
 ** Individual Test Results 
 |---+---+-----|
 |TC ID |Priority|Date Run|Run By|Result|Explanation|
-|MWP.PLG.01|	H	|a|b|Pass|Enter a valid user university email and password
-|MWP.PLG.02|	H	|a|b|Pass|Enter a invalid user university email and password
-|MWP.PLG.03|	H	|a|b|Pass|Enter a valid user university email and invalid password
-|MWP.PLG.04|	H	|a|b|Pass|Enter a valid user university email and blank password
-|MWP.PLG.05|	H	|a|b|Pass|Enter a blank user university email and blank password
-|MWP.PXT.01|	H	|a|b|Pass|Select “Logout” button. After selecting, the user logout for the system.
+|MWP.PLG.01|	H	|a|Meltem Daşdemir|Pass|Enter a valid user university email and password
+|MWP.PLG.02|	H	|a|Meltem Daşdemir|Pass|Enter a invalid user university email and password
+|MWP.PLG.03|	H	|a|Meltem Daşdemir|Pass|Enter a valid user university email and invalid password
+|MWP.PLG.04|	H	|a|Meltem Daşdemir|Pass|Enter a valid user university email and blank password
+|MWP.PLG.05|	H	|a|Meltem Daşdemir|Pass|Enter a blank user university email and blank password
+|MWP.PXT.01|	H	|a|Meltem Daşdemir|Pass|Select “Logout” button. After selecting, the user logout for the system.
 |SWP.GPR.01|	H	|a|b|Pass|If the student is higher than 1st year, the predicted value will be displayed.
 |SWP.GPR.01|	H	|a|b|Pass|If the student is not higher than 1st year, then display error message.
 |SWP.CGPR.01|	H	|a|b|Pass|If the student select invalid course, then display error message.
@@ -31,3 +31,25 @@
 |M|b|c|d|
 |L|b|c|d|
 |Total|b|c|d|
+
+** Exit Criteria
+
+We have executed all test cases and 96% of test cases are passed. Also, 96% of
+high and medium priority test cases are passed. Software development activities are
+completed within the anticipated cost. Software development activities are completed
+within the anticipated timeline. Exit criteria is met.
+
+|---+---+-----|
+|Criteria| Met or Not|
+|H|b|
+|M|b|
+|L|b|
+|a|b|
+
+Conclusion
+
+This section includes the test results of the project “Student Performance Evaluation System”. The test cases
+are implemented and 96% of the test cases are completed successfully. Software
+development activities are completed within the anticipated cost.
+Current stage of the project is available to use. Failed test cases will be solved in time
+in order to increase the quality. 
