@@ -85,7 +85,7 @@ Sergen İSPİR - 201311026
 
 [[#figure-15-predict-course-grade-use-case][Figure 15 Predict Course Grade Use Case]]
 
-[[#figure-16-see-my-all-courses-use-case][Figure 16 See My All Courses Use Case]]
+[[#figure-16-show-all-courses-use-case][Figure 16 Show All Courses Use Case]]
 
 [[#figure-17-detailed-report-use-case][Figure 17 Detailed Report Use Case]]
 
@@ -101,28 +101,28 @@ Sergen İSPİR - 201311026
 
 [[#figure-23-add-new-grade-data-file-use-case][Figure 23 Add New Grade Data File Use Case]]
 
-[[#figure-24-save-model-use-case][Figure 23 Save Model Use Case]]
+[[#figure-24-save-model-use-case][Figure 24 Save Model Use Case]]
 * 1. Introduction
 ** 1.1 Purpose
 
-This document describes a system capable of estimating the objective GPA Prediction. There are different conditions for teachers and students in GPA prediction. 
+This document describes a system capable of estimating the objective Student Evaluation Performance System. There are different conditions for different users and students in Student Evaluation Performance System. 
 
-In this system, students have the option of calculating future GPA through old lessons' grades and also the system allows students to choosing only one lesson and calculating new final score through just this choosen lesson. On the other hand, the system does not always calculate GPA or notes, it can give advise through these calculations and it warns students who can not graduate because of fail lessons and students who are below a certain grade average. 
+In this system, students have the option of calculating future GPA through old lessons' grades and also the system allows students to choosing only one lesson and calculating new final score through just this choosen lesson. On the other hand, the system does not always calculate GPA or new future course notes, it can predict length of a study and dropout for a student to our school. 
 
-In terms of teachers, the system aimed to inform about previous lessons information including who passes, fails, lesson grades or students’ informations with graphs. Especially departmenthead,facultyhead or rector can be used our system. They can do what the teachers can do. This document contains information on the following topics. The identified headings specify the specified functions and details of the work to be performed. Otherwise, the SRS document describes the functions and activities of persons using the GPA system. This document describes how stakeholders' needs are addressed.
+In terms of other users, the system aimed to inform about previous lessons information including who passes, fails, lesson grades or students’ informations with graphs. Especially departmenthead,facultyhead, rector and professors can be used our system. This document contains information on the following topics. The identified headings specify the specified functions and details of the work to be performed. Otherwise, the SRS document describes the functions and activities of persons using the Student Evaluation Performance System. This document describes how stakeholders' needs are addressed.
 
 ** 1.2 Scope of Project
-Students often want to have future knowledge of the notes. In addition, teachers may want to be informed about GPA or previous lessons’ letter grades and also in universities, there are worries caused by student grades and uncertainty. In the system, teachers can have knowledge about GPA estimation. A system for estimating GPA was developed to remove the problems for teachers and students.
+Students often want to have future knowledge of the notes. In addition, teachers may want to be informed about GPA or previous lessons’ letter grades and also in universities, there are worries caused by student grades and uncertainty. In the system, students can have knowledge about GPA estimation so that way teachers can also. A system for GPA prediction or other predictions were developed to remove the problems for teachers and students.
 
-The goal of the GPA estimation system is to create a guide that can be answered by the questions, which may be information for teachers, students and students. Teachers and students use this system by making different entries. Students need to find e-mails and passwords in order to access the system. It is possible for teachers to input by e-mail to the stakeholder. Teachers have detailed information about the lessons of students from past years after they have been logged in.
+The goal of the Student Evaluation Performance System is to create a guide that can be answered by the questions, which may be information for students. Students use this system by making different entries. Students need to find usernames and passwords in order to access the system. It is possible for other users to input by usernames to the stakeholder. Users(except students) have detailed information about the lessons of students from past years after they have been logged in.
 
-The GPA system has two user entrances, teachers and students. After entering the user, there are different options for teachers and students. When they enter, teachers can reach all informations about past years. They can reach all of students' grades, lessons' informations and they can access the graphs based on years of students' GPAs. Students can calculate their average from next year, or choose a course and system calculate final score through just this choosen lesson. Also, they can be warned by system to working hard more through graduation or their GPA's. Each section going to provide an advice after make prediction. In other words, the fact that students know their future is important to them. For example, if the system calculates a low GPA, the student may be aware of his / her situation and then he / she can fix it and work more. So knowing GPA in advance affects how they will perform in lessons in the future. On the other hand teachers reach the informations about the previous lessons' with students’ success or failures and also they can reach statistical data with graphics or lists of lessons' informations.
+The Student Evaluation Performance System has two user entrances, users such as rector, faculty head, department head, profesors and students. After entering the user, there are different options for other users and students. Users except of the students can get all the information about past years. They can reach all of students' grades, lessons' informations and they can access the graphs based on years of students' GPAs. Students can calculate their average from graduation, or choose a course and system calculate final score through just this choosen lesson. Also, they can learn prediction of dropout of a school or length of a study. In other words, the fact that students know their future is important to them. For example, if the system calculates a low GPA, the student may be aware of his / her situation and then he / she can fix it and work more. So knowing GPA in advance affects how they will perform in lessons in the future. On the other hand other users reach the informations about the previous lessons' with students’ success or failures and also they can reach statistical data with graphics or lists of lessons' informations.
 
 ** 1.3 Glosarry
 
 |Term|Definition|
 |---+---|
-|Participant|The user who interacts with the web address of GPA Prediction. Generally  departmenthead,facultyhead, rector or students of the Cankaya University|
+|Participant|The user who interacts with the web address of Student Evaluation Performance System. Generally  departmenthead,facultyhead, rector or students of the Cankaya University|
 |Stakeholders|Any person who has contribution in the project|
 |Web Site Environment|The environment that allows students learn new GPAs or allows to other important persons to show old lessons’ informations and graphics|
 |Data of students|Students’ personal informations and also their grades in lessons|
@@ -136,9 +136,8 @@ The second part of the document describes functionalities of our project. Inform
 * 2. Overall Description
 ** 2.1 Product Perspective
 
-GPA Prediction: It is a web-based program that allows students to learn future GPAs and also allows teachers or other workers learn previous lessons’ all informations with graphics or lists. The project divided into two parts: student mode and teacher mode.
-Student mode allows student learn future GPAs. Students enter previous lessons’ letter grades then the system calculates new GPA or student choose a lesson and the system calculate new final score through just this choosen lesson. After each calculation the system provide an advice to students or alert students.
-Teacher mode allows teachers to learn previous lessons’ informations with graphics and lists and also they can learn all informations about choosen students. On the other hand, they do everything that students can do. 
+Student Performance Evaluation System: It is a web-based program that allows students to learn future GPAs and also allows teachers or other workers learn previous lessons’ all informations with graphics or lists. The project divided into two parts: student mode and other users mode such as rector, faculty head, department head and professors.
+Student mode allows student learn new future predictions. For example, they can learn future GPAs. Students enter previous lessons’ letter grades then the system calculates new GPA or student choose a lesson and the system calculate new final score through just this choosen lesson. On the other hand, students can learn prediction of dropout for a university and length of a study. Mutual mode allows users to learn previous lessons’ informations with graphics and lists and also they can create new models for predictions.
 
 *** 2.1.1 Development Methodology
 
@@ -251,8 +250,9 @@ Students easily learn new future GPA through old lessons grades. The system acce
 
 *Initial Step by Step Description:*
 	
-1. Student clicks ‘GPA Predict’ button.
+1. Student clicks ‘GPA Prediction’ button.
 1. The system opens GPA Predict Panel and access student’s old lessons grades.
+1. Student clicks ‘Predict’ button.
 1. The system calculates new future GPA and shows this number into the GPA Predict panel.
 		
 *Diagram*
@@ -269,9 +269,10 @@ When student login to the system, he/she be able to see own transcript. Student 
 
 *Initial Step by Step Description:*
 
-1. Student click ‘Predict Course Grade’ button.
+1. Student click ‘Course Grade Prediction’ button.
 1. The system opens Predict Course Grade Panel.
 1. Student chooses any lesson which includes students department.
+1. Student clicks ‘Predict’ button.
 1. The system predicts new final score and appears into the Predict Course Grade panel.
 
 
@@ -288,8 +289,8 @@ Students learns all courses through a list. List includes semesters,course grade
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘See My All Courses’ button.
-1. System opens Learn Student Information panel.
+1. The user clicks ‘Show All Courses’ button.
+1. System opens Show All Courses panel.
 1. System access that student previous courses and create a list which includes these courses.
 1. The system shows related informations about this student with list into the Learn Student Information panel.
 
@@ -297,7 +298,7 @@ Students learns all courses through a list. List includes semesters,course grade
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentinfo.png]]
 
-***** /Figure 16 See My All Courses Use Case/
+***** /Figure 16 Show All Courses Use Case/
 
 *** 3.2.5 Report Use Case
 
@@ -317,8 +318,8 @@ The user(excluding Student) get detailed report with graphs or lists about:
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘Detailed Report’ button.
-1. System opens Detailed Report panel.
+1. The user clicks ‘Report’ button.
+1. System opens Report panel.
 1. The user choose which informations' report want to see.
 1. System access all informations about this chosen report.
 1. System creates graphs or lists with these informations.
@@ -338,9 +339,9 @@ Students can learn prediction of students graduation GPA and their length of stu
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘Predict length of study’ for a student button.
+1. The user clicks ‘Length of study prediction’ for a student button.
 1. System opens Predict length of study panel.
-1. User enter student's ıd number and the system access all previous course grades.
+1. The user clicks ‘Predict’ button.
 1. System predicts length of the study for a that student.
 1. System shows this prediction into a Predict length of study panel.
 
