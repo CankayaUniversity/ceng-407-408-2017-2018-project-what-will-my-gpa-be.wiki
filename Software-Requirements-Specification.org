@@ -45,7 +45,7 @@ Sergen İSPİR - 201311026
   * [[#329-predict-dropout-for-a-student-use-case][3.2.9 Predict dropout for a student Use Case]]
   * [[#3210-edit-courses-use-case][3.2.10 Edit Courses Use Case]]
   * [[#3211-add-new-grade-data-file-use-case][3.2.11 Add New Grade Data File Use Case]]
-  * [[#3212-save-a-model-use-case][3.2.12 Save a Model Use Case]]
+  * [[#3212-save-model-use-case][3.2.12 Save Model Use Case]]
 
  * [[#33-nonfunctional-requirements][3.3 Nonfunctional Requirements]]
   * [[#331-adaptability][3.3.1 Adaptability]]
@@ -101,6 +101,7 @@ Sergen İSPİR - 201311026
 
 [[#figure-23-add-new-grade-data-file-use-case][Figure 23 Add New Grade Data File Use Case]]
 
+[[#figure-24-save-model-use-case][Figure 23 Save Model Use Case]]
 * 1. Introduction
 ** 1.1 Purpose
 
