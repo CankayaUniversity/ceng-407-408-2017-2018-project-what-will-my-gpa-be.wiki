@@ -89,11 +89,9 @@ This document encapsulates the test plan of the use cases, test design specifica
 ** 2.1 Main Web Page Menu 
 In our project, web site components are used. The web site is divided into 6 parts which are Main Menu, Student Menu, Department Head Menu, Faculty Head Menu, Lecturer Menu and University Head Menu. Every part of the menus’ also includes smaller functions. Main Web Page Menu includes testing of the functions of Main Menu components which are used in the project such as button, panel, text, etc.
 ** 2.2 Student Web Page Menu 
-This part includes test cases and test plan of Student Web Page Menu. Student Web Page Menu includes GPA Prediction panel, Prediction of Critical Courses for GPA panel, Course Grade Prediction panel and View Course Suggestion panel. All related calculation of values shall be displayed to the student and it will be expected from the user to view course suggestion in the panel. Testing of the stated requirements will occur in this document.
-** 2.3 Lecturer Web Page Menu 
-This part includes test cases and test plan of Lecturer Web Page Menu. Lecturer Web Page Menu includes Length of the study nad Graduation GPA Panel, Course Grade Prediction panel, Critical Courses for GPA and dropout panel, Dropout Prediction, View student Information and  Detailed Report panel. 
-** 2.4 Department Head / Faculty Head / University Head Web Page Menu
-This section includes the test situation and test plan of the Head of Department / Head of Faculty / University President Web Page.This menu includes panels such as Detailed Report, View Student Information, Predict Critical Courses for Dropout, and Predict Critical Courses for GPA. All related functions are available for three users.Testing of the stated requirements will occur in this document.
+This part includes test cases and test plan of Student Web Page Menu. Student Web Page Menu includes Precdictions panel, Show all courses panel and add courses panel. In predictions panel have four subsystems such as GPA Prediction, Prediction of Course Grade, Dropout prediction and length of the study prediction. All related calculation of values shall be displayed to the student. Testing of the stated requirements will occur in this document.
+** 2.3 Department Head / Faculty Head / University Head / Professor Web Page Menu 
+This part includes test cases and test plan of Mutual Home Page Menu. Home Page Menu includes add new student data file, add new grade data file, create model and report. This section includes the test situation and test plan of the Head of Department / Head of Faculty / University President Web Page. All related functions are available for four users.Testing of the stated requirements will occur in this document.
 
 * 3.ITEM PASS/FAIL CRITERIA
 
@@ -120,11 +118,11 @@ Participants can logout to the system by selecting “Exit” button.
 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|MWP.PLG.01|3.2.1|H|Enter a valid user university email and password|
-|MWP.PLG.02|3.2.1|H|Enter a invalid user university email and password|
-|MWP.PLG.03|3.2.1|H|Enter a valid user university email and invalid password|
-|MWP.PLG.04|3.2.1|H|Enter a valid user university email and blank password|
-|MWP.PLG.05|3.2.1|H|Enter a blank user university email and blank password|
+|MWP.PLG.01|3.2.1|H|Enter a valid username and password|
+|MWP.PLG.02|3.2.1|H|Enter a invalid username and password|
+|MWP.PLG.03|3.2.1|H|Enter a valid username and password|
+|MWP.PLG.04|3.2.1|H|Enter a valid username and password|
+|MWP.PLG.05|3.2.1|H|Enter a blank username and password|
 * 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
@@ -133,93 +131,73 @@ Participants can logout to the system by selecting “Exit” button.
 ** 5.2 Student Web Page Menu (SWP)
 
 *** 5.2.1 Subfeatures to be tested
-**** 5.2.1.1 GPA Predict (SWP.GPR)
+**** 5.2.1.1 GPA Prediction (SWP.GPR)
 Students can display the predicted GPA value which is related to their own previous grades.
-**** 5.2.1.2 Course Grade Predict (SWP.CGPR)
+**** 5.2.1.2 Course Grade Prediction (SWP.CGPR)
 Students can display the predicted course final grade value.
-**** 5.2.1.3 View Course Suggestion (SWP.VCS)
-Students can display the course suggestion which includes course suggestion, their websites and lecturer mails.
+**** 5.2.1.3 Dropout Prediction (SWP.DPR)
+Students can display the predicted dropout value which is related to their own previous grades.
+**** 5.2.1.4 Length of study Prediction (SWP.LPR)
+Students can display the predicted length of study grade value.
+**** 5.2.1.5 Edit Courses (SWP.ECS)
+Students can edit or delete one's course, semester, grade.
 
 *** 5.2.2 Test Cases
 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|SWP.GPR.01|3.2.2|H|If the student is higher than 1st year, the predicted value will be displayed.|
-|SWP.GPR.01|3.2.2|H|If the student is not higher than 1st year, then display error message.|
+|SWP.GPR.01|3.2.2|H|If the student enter courses, the predicted value will be displayed.|
+|SWP.GPR.01|3.2.2|H|If the student no entered any course, then display error message.|
 * 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|SWP.CGPR.01|3.2.5|H|If the student select invalid course, then display error message.|
-|SWP.CGPR.02|3.2.5|H|After selecting  Prediction of course grade button, the predicted value will be displayed.|
+|SWP.CGPR.01|3.2.3|H|If the student select invalid course, then display error message.|
+|SWP.CGPR.02|3.2.3|H|After selecting  Prediction of course grade button, the predicted value will be displayed.|
 * 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|SWP.VCS.01|3.2.4|H|After selecting  view course suggestion button, the list which includes courses' websites and lecturer mails will be displayed.|
+|SWP.DPR.01|3.2.9|H|If the student enter courses, the predicted value will be displayed.|
+|SWP.DPR.02|3.2.9|H|If the student no entered invalid course, then display error message.|
+* 
+|TC_ID|Requirements|Priority|Scenario Description|
+|---+---+-----|
+|SWP.LPR.01|3.2.6|H|If the student enter courses, the predicted value will be displayed.|
+|SWP.LPR.02|3.2.6|H|If the student no entered invalid course, then display error message.|
+* 
+|TC_ID|Requirements|Priority|Scenario Description|
+|---+---+-----|
+|SWP.ECS.01|3.2.10|H|If the student enter valid courses,grades or semsters, courses are edited.|
+|SWP.ECS.02|3.2.10|H|If the student enter invalid courses,grades or semsters, then display error message.|
 
-** 5.3 Lecturer Web Page Menu(LWP)
+
+** 5.3 Mutual Home Page Menu(MWP)
 
 *** 5.3.1 Subfeatures to be tested
 
-**** 5.3.1.1 Length of the study and Graduation GPA Prediction(LWP. LOSGGP)
-Lecturer can view a student’s predicted length of study and graduation GPA.
-**** 5.3.1.2 Course Grade Prediction(LWP.CGP)
-Lecturer can view predicted final grade for a certain course.
-**** 5.3.1.3 Dropout Prediction(LWP.DP)
-Lecturer can view whether a student will dropout or not.
+**** 5.3.1.1 Create Model (MWP.CM)
+Users can create machine learning model and save it.
+**** 5.3.1.2 Report(MWP.RP)
+Users can get report about previous informations from added data files.
 
 *** 5.3.2 Test Cases
 
-|TC_ID|Requirements|Priority|Scenario Description|
-|---+---+-----|
-|LWP.LOSGGP.01|3.2.10|H|Lecturer should select a student from list. After selection lecturer should view that student’s length of study and graduation GPA.|
 * 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|LWP.CGP.01|3.2.3|H|Lecturer should select a student and student’s course from list. After selection lecturer should view that student’s  final course grade for selected course.|
+|MWP.CM.01|3.2.3|H|If users give valid parameters to machine learning algorithms, model is created and save button is enabled.|
+|MWP.CM.02|3.2.3|H|If users give invalid parameters to machine learning algorithms, then display error message.|
 * 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|LWP.DP.01|3.2.11|H|Lecturer should select a student from list. After selection lecturer should view whether student will dropout or not.|
+|MWP.RP.01|3.2.11|H|If users give valid parameters to report, then display reports with graph,bar or lines.|
+|MWP.RP.02|3.2.11|H|If users give invalid parameters to report, then display error message.|
 
-** 5.4 Department Head / Faculty Head / University Head Web Page Menu(OWP)
-
-*** 5.4.1 Subfeatures to be tested
-
-**** 5.4.1.1  Detailed Report (OWP.DR)
-Users can view  reports  based on years.
-**** 5.4.1.2  View Student Information (OWP.VSI)
-The user (excluding student) learns all information for the student he/she wants with graphs or lists. 
-**** 5.4.1.3 Predict Critical Courses for Dropout (OWP.PCD)
-The user (excluding Students) can learn failing which courses cause dropout.
-**** 5.4.1.4  Predict critical courses for GPA(OWP.PCG)
-All users can learn which courses determine the success at GPA.
-*** 5.4.2 Test Cases
-
-|TC_ID|Requirements|Priority|Scenario Description|
-|---+---+-----|
-|OWP.DR.01|3.2.9|H|If the user chooses to report the wrong year, give the error message.|
-|OWP.DR.02|3.2.9|H|After pressing the report button, the reports according to years will be displayed.|
-* 
-|TC_ID|Requirements|Priority|Scenario Description|
-|---+---+-----|
-|OWP.VSI.01|3.2.8|H|If the user (except the student) can not display all the information of the student's desired graphic or lists, an error message is sent.|
-|OWP.VSI.02|3.2.8|H|Once the user has selected the 'View Student Information' button, the student's information can be viewed.|
-* 
-|TC_ID|Requirements|Priority|Scenario Description|
-|---+---+-----|
-|OWP.PCD.01|3.2.7|H|After users select the 'Predict critical courses for dropout' button, they will display the classes that are effective in dropping out of school.|
-* 
-|TC_ID|Requirements|Priority|Scenario Description|
-|---+---+-----|
-|OWP.PCG.01|3.2.6|H|Display the error message if you choose the wrong course that affects success.|
-|OWP.PCG.02|3.2.6|H|After selecting the 'Predict critical courses for GPA' button, GPA success will be displayed according to the selected course.|
-* 
 * 6. Detailed Test Cases
 
 ** 6.1 MWP.PLG.01
 |---+---+-----|
 |TC_ID|MWP.PLG.01|
-|Purpose|Enter a valid user university email and password|
+|Purpose|Enter a valid username and password|
 |Requirements|3.2.1|
 |Priority|High.|
 |Estimated Time Needed|5 Minutes|
@@ -234,7 +212,7 @@ All users can learn which courses determine the success at GPA.
 ** 6.2 MWP.PLG.02
 |---+---+-----|
 |TC_ID|MWP.PLG.02|
-|Purpose|Enter a invalid user university email and password|
+|Purpose|Enter a invalid username and password|
 |Requirements|3.2.1|
 |Priority|High.|
 |Estimated Time Needed|5 Minutes|
@@ -249,7 +227,7 @@ All users can learn which courses determine the success at GPA.
 ** 6.3 MWP.PLG.03
 |---+---+-----|
 |TC_ID|MWP.PLG.03|
-|Purpose|Enter a valid user university email and invalid password|
+|Purpose|Enter a valid username and password|
 |Requirements|3.2.1|
 |Priority|High.|
 |Estimated Time Needed|5 Minutes|
@@ -264,7 +242,7 @@ All users can learn which courses determine the success at GPA.
 ** 6.4 MWP.PLG.04
 |---+---+-----|
 |TC_ID|MWP.PLG.04|
-|Purpose|Enter a valid user university email and blank password|
+|Purpose|Enter a valid user username and blank password|
 |Requirements|3.2.1|
 |Priority|High.|
 |Estimated Time Needed|5 Minutes|
@@ -278,7 +256,7 @@ All users can learn which courses determine the success at GPA.
 ** 6.5 MWP.PLG.05
 |---+---+-----|
 |TC_ID|MWP.PLG.02|
-|Purpose|Enter a valid user university email and blank password|
+|Purpose|Enter a valid username and blank password|
 |Requirements|3.2.1|
 |Priority|High.|
 |Estimated Time Needed|5 Minutes|
@@ -304,253 +282,211 @@ All users can learn which courses determine the success at GPA.
 ** 6.7 SWP.GPR.01
 |---+---+-----|
 |TC_ID|SWP.GPR.01|
-|Purpose|If the student is higher than 1st year, the predicted value will be displayed.|
+|Purpose|If the student enter courses, the predicted value will be displayed.|
 |Requirements|3.2.2|
 |Priority|High.|
 |Estimated Time Needed|3 Minutes|
-|Dependency|GPA Predict page should be opened.|
-|Setup|GPA Predict button is scripted.|
-|Procedure|[A01] Go to GPA Predict page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “GPA Predict” button.|
-||[V01] Verify that student is higher than 1st year.|
-||[V02] Observe that report of model with selected measures are displayed.|
-||[V03] Observe that the value of prediction is displayed.|
-|Cleanup|Close GPA Predict Page|
+|Dependency|If there is no course for that student, Add Courses page should be opened.|
+|Setup|Add Courses button is scripted.|
+|Procedure|[A01] Go to Home page.|
+||[A02] Go to GPA Prediction page.|
+||[A03] Click on the “Predict” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe that the value of prediction is displayed.|
+|Cleanup|Close GPA Prediction Page|
 ** 6.8 SWP.GPR.02
 |---+---+-----|
 |TC_ID|SWP.GPR.02|
-|Purpose|If the student is not higher than 1st year, then display error message|
+|Purpose|If the student no entered any course, then display error message.|
 |Requirements|3.2.2|
 |Priority|High.|
 |Estimated Time Needed|3 Minutes|
 |Dependency|GPA Predict page should be opened.|
-|Setup|GPA Predict button is scripted.|
+|Setup|Predict button is scripted.|
 |Procedure|[A01] Go to GPA Predict page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “GPA Predict” button.|
-||[V01] Verify that student is higher than 1st year.|
-||[V02] Observe that “You are not permission to use this part.” error message is displayed.|
-|Cleanup|Close GPA Predict Page|
+||[A02] Click on the “Predict” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe that “You can not calculate prediction of GPA. Please add new courses.” error message is displayed.|
+|Cleanup|Close GPA Prediction Page|
 ** 6.9 SWP.CGPR.01
 |---+---+-----|
 |TC_ID|SWP.CGPR.01|
 |Purpose|If the student select invalid course, then display error message.|
-|Requirements|3.2.5|
+|Requirements|3.2.3|
 |Priority|High.|
 |Estimated Time Needed|3 Minutes|
 |Dependency|Course Grade Predict page should be opened.|
 |Setup|Show Course Grade” button is scripted.|
 |Procedure|[A01] Go to Course Grade Predict page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “Show Course Grade” button.|
-||[V01] Verify that student is higher than 1st year.|
+||[A02] Click on the “Predict” button.|
+||[V01] Verify that student has courses in the database.|
 ||[V02] Observe that “You are selected invalid course.” error message is displayed.|
-|Cleanup|Close Course Grade Predict Page|
+|Cleanup|Close Course Grade Prediction Page|
 ** 6.10 SWP.CGPR.02
 |---+---+-----|
 |TC_ID|SWP.CGPR.02|
-|Purpose|If the student select invalid course, then display error message.|
-|Requirements|3.2.5|
+|Purpose|After selecting  Prediction of course grade button, the predicted value will be displayed|
+|Requirements|3.2.3|
 |Priority|High.|
 |Estimated Time Needed|3 Minutes|
 |Dependency|Course Grade Predict page should be opened.|
 |Setup|Show Course Grade” button is scripted.|
 |Procedure|[A01] Go to Course Grade Predict page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “Show Course Grade” button.|
-||[V01] Verify that student is higher than 1st year.|
-||[V02] Observe that “You are selected invalid course.” error message is displayed.|
-|Cleanup|Course Grade Predict Page|
-** 6.11 SWP.VCS.01
+||[A02] Click on the “Predict” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe that the value of prediction is displayed.|
+|Cleanup|Close Course Grade Prediction Page|
+** 6.11 SWP.DPR.01
 |---+---+-----|
-|TC_ID|SWP.VCS.01|
-|Purpose|The list which includes courses' websites and lecturer mails will be displayed.|
-|Requirements|3.2.4|
+|TC_ID|SWP.DPR.01|
+|Purpose|If the student enter courses, the predicted value will be displayed|
+|Requirements|3.2.9|
 |Priority|High.|
 |Estimated Time Needed|3 Minutes|
-|Dependency|View Course Suggestion page should be opened.|
-|Setup|Show Course Suggestion” button is scripted.|
-|Procedure|[A01] Go to View Course Suggestion page.|
-||[A02] Click on the “Show Course Suggestion” button.|
-||[V01] Observe that the list of courses are displayed.|
-|Cleanup|Course Suggestion Page|
-** 6.12 LWP.LOSGGP.01
+|Dependency|Dropout Prediction page should be opened.|
+|Setup|"Predict” button is scripted.|
+|Procedure|[A01] Go to Dropout Prediction page.|
+||[A02] Click on the “Predict” button.|
+||[V01] Observe the value of prediction is displayed.|
+|Cleanup|Course Dropout Prediction page|
+
+** 6.12 SWP.DPR.02
 |---+---+-----|
-|TC_ID|LWP.LOSGGP.01|
-|Purpose|Lecturer can view a student’s predicted length of study and graduation GPA.|
+|TC_ID|SWP.DPR.02|
+|Purpose|If the student no entered any course, then display error message.|
+|Requirements|3.2.9|
+|Priority|High.|
+|Estimated Time Needed|3 Minutes|
+|Dependency|Dropout Prediction page should be opened.|
+|Setup|"Predict” button is scripted.|
+|Procedure|[A01] Go to Dropout Prediction page.|
+||[A02] Click on the “Predict” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe the value of prediction is displayed.|
+|Cleanup|Close Dropout Prediction page|
+
+** 6.13 SWP.LPR.01
+|---+---+-----|
+|TC_ID|SWP.LPR.01|
+|Purpose|If the student enter courses, the predicted value will be displayed.|
+|Requirements|3.2.6|
+|Priority|High.|
+|Estimated Time Needed|3 Minutes|
+|Dependency|Length of study prediction page should be opened.|
+|Setup|"Predict” button is scripted.|
+|Procedure|[A01] Go to Length of study prediction page.|
+||[A02] Click on the “Predict” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe the value of prediction is displayed.|
+|Cleanup|Close Length of study prediction page|
+
+** 6.13 SWP.LPR.01
+|---+---+-----|
+|TC_ID|SWP.LPR.01|
+|Purpose|If the student enter courses, the predicted value will be displayed.|
+|Requirements|3.2.6|
+|Priority|High.|
+|Estimated Time Needed|3 Minutes|
+|Dependency|Length of study prediction page should be opened.|
+|Setup|"Predict” button is scripted.|
+|Procedure|[A01] Go to Length of study prediction page.|
+||[A02] Click on the “Predict” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe the value of prediction is displayed.|
+|Cleanup|Close Length of study prediction page|
+
+** 6.14 SWP.LPR.02
+|---+---+-----|
+|TC_ID|SWP.LPR.02|
+|Purpose|If the student no entered any course, then display error message|
+|Requirements|3.2.6|
+|Priority|High.|
+|Estimated Time Needed|3 Minutes|
+|Dependency|Length of study prediction page should be opened.|
+|Setup|"Predict” button is scripted.|
+|Procedure|[A01] Go to Length of study prediction page.|
+||[A02] Click on the “Predict” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe that “You are selected invalid course.” error message is displayed.|
+|Cleanup|Close Length of study prediction page|
+
+** 6.15 SWP.ECS.01
+|---+---+-----|
+|TC_ID|SWP.LPR.02|
+|Purpose|If the student enter valid courses,grades or semsters, courses are edited|
 |Requirements|3.2.10|
 |Priority|High.|
-|Estimated Time Needed|1 Minutes or less|
-|Dependency|Graduation page should be opened.|
-|Setup|Find Graduation GPA” or “Find Length of the study” button is scripted.|
-|Procedure|[A01] Go to “Graduation” page.|
-||[A02] Select a student from list.|
-||[A03] Select an algorithm.|
-||[A04] Set learning parameters of the algorithm.|
-||[A05] Click on the “Show graduation GPA” or “Show length of the study” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] Observe that the predicted graduation GPA or length of the study is displayed.|
-|Cleanup|Close Graduation Page|
-** 6.13 LWP.CGP.01
+|Estimated Time Needed|3 Minutes|
+|Dependency|Show all course page should be opened and then select Edit courses button.|
+|Setup|"Edit courses” button is scripted.|
+|Procedure|[A01] Go to Show all course page.|
+||[A02] Click on the “Edit courses” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe that courses are edited in the database.|
+|Cleanup|Close Edit Courses page|
+
+** 6.16 SWP.ECS.02
+
 |---+---+-----|
-|TC_ID|LWP.CGP.01|
-|Purpose|Lecturer can view predicted final grade for a certain course.|
+|TC_ID|SWP.LPR.02|
+|Purpose|If the student enter invalid courses,grades or semsters, then display error message.|
+|Requirements|3.2.10|
+|Priority|High.|
+|Estimated Time Needed|3 Minutes|
+|Dependency|Show all course page should be opened and then select Edit courses button.|
+|Setup|"Edit courses” button is scripted.|
+|Procedure|[A01] Go to Show all course page.|
+||[A02] Click on the “Edit courses” button.|
+||[V01] Verify that student has courses in the database.|
+||[V02] Observe that “You are entered invalid course.” error message is displayed.|
+|Cleanup|Close Edit Courses page|
+
+
+** 6.17 MWP.CM.01
+|---+---+-----|
+|TC_ID|MWP.CM.01|
+|Purpose|If users give valid parameters to machine learning algorithms, model is created and save button is enabled.|
 |Requirements|3.2.3|
 |Priority|High.|
-|Estimated Time Needed|1 Minutes or less|
-|Dependency|Course Grade page should be opened.|
-|Setup|Show Course Suggestion” button is scripted.|
-|Procedure|[A01] Go to “Course Grade” page.|
-||[A02] Select a student and a course that they have enrolled.|
-||[A03] Select an algorithm.|
-||[A04] Set learning parameters of the algorithm.|
-||[A05] Click on the “Show course grade” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] Observe that the predicted final grade is displayed.|
-|Cleanup|Close Course Grade Page|
-** 6.14 LWP.DP.01
+|Estimated Time Needed|3 Minutes|
+|Dependency|Create Model page should be opened.|
+|Setup|"Create Model” button is scripted.|
+|Procedure|[A01] Go to Create Model page.|
+||[A02] Click on the “Create Model” button.|
+||[V01] Verify that parameters are valid.|
+||[V02] Observe that models are created and save model button is enabled.|
+|Cleanup|Close Edit Courses page|
+
+** 6.18 MWP.CM.02
 |---+---+-----|
-|TC_ID|LWP.DP.01|
-|Purpose|Lecturer can view whether a student will dropout or not.|
+|TC_ID|MWP.CM.02|
+|Purpose|If users give invalid parameters to machine learning algorithms, then display error message.|
+|Requirements|3.2.3|
+|Priority|High.|
+|Estimated Time Needed|3 Minutes|
+|Dependency|Create Model page should be opened.|
+|Setup|"Create Model” button is scripted.|
+|Procedure|[A01] Go to Create Model page.|
+||[A02] Click on the “Create Model” button.|
+||[V01] Verify that parameters are invalid.|
+||[V02] Observe that “You are entered invalid parameters.” error message is displayed.|
+|Cleanup|Close Edit Courses page|
+
+** 6.19 MWP.RP.01
+|---+---+-----|
+|TC_ID|MWP.RP.01|
+|Purpose|If users give valid parameters to report, then display reports with graph,bar or lines.|
 |Requirements|3.2.11|
 |Priority|High.|
-|Estimated Time Needed|1 Minutes or less|
-|Dependency|Dropout page should be opened.|
-|Setup|Show Course Suggestion” button is scripted.|
-|Procedure|[A01] Go to View Course Suggestion page.|
-||[A02] Select a student form list.|
-||[A03] Select an algorithm.|
-||[A04] Set learning parameters of the algorithm.|
-||[A05] Click on the “Show dropout” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] Observe that the “Will dropout” or “Will not dropout” text is displayed.|
-|Cleanup|Close Dropout Page|
-** 6.15 OWP.DR.01 
-|---+---+-----|
-|TC_ID|OWP.DR.01|
-|Purpose|If the user chooses to report the wrong year, give the error message.|
-|Requirements|3.2.9|
-|Priority|High.|
-|Estimated Time Needed|5 Minutes|
-|Dependency|Web Page should be opened.|
-|Setup|Report button is scripted.|
-|Procedure|[A01] Go to report page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “Report” button.|
-||[A05] Click on the “Show dropout” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] Observe that “year is invalid” error message is displayed.|
-|Cleanup|Close Department Head / Faculty Head / University Head Page|
-** 6.16 OWP.DR.02 
-|---+---+-----|
-|TC_ID|OWP.DR.02|
-|Purpose|After pressing the report button,the reports according to years will be displayed.|
-|Requirements|3.2.9|
-|Priority|High.|
-|Estimated Time Needed|5 Minutes|
-|Dependency|Web Page should be opened.|
-|Setup|Report button is scripted.|
-|Procedure|[A01] Go to report page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “Report” button.|
-||[A05] Click on the “Show dropout” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] Observe that entering the report page is successful.|
-|Cleanup|Close Department Head / Faculty Head / University Head Page|
-** 6.17 OWP.VSI.01
-|---+---+-----|
-|TC_ID|OWP.VSI.01|
-|Purpose|lf the user (except the student) can not display all the information of the student’s desired graphic or lists, an error message is sent.|
-|Requirements|3.2.8|
-|Priority|High.|
-|Estimated Time Needed|1 Minutes|
-|Dependency|Web Page should be opened.|
-|Setup|View Student Information button  is scripted.|
-|Procedure|[A01] Go to view student information page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “View Student Information” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] lf you can not get the information of the learner you want, give the error message.|
-|Cleanup|Close Department Head / Faculty Head / University Head Page|
-** 6.18 OWP.VSI.02
-|---+---+-----|
-|TC_ID|OWP.VSI.02|
-|Purpose|Once the user has selected the 'View Student Information' button, the student's information can be viewed.|
-|Requirements|3.2.8|
-|Priority|High.|
-|Estimated Time Needed|1 Minutes|
-|Dependency|Web Page should be opened.|
-|Setup|View Student Information button  is scripted.|
-|Procedure|[A01] Go to view student information page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “View Student Information” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] After the user selects the "View Student Information" button, information about the desired student will be displayed.|
-|Cleanup|Close Department Head / Faculty Head / University Head Page|
-** 6.19 OWP.PCD.01
-|---+---+-----|
-|TC_ID|OWP.PCD.01|
-|Purpose|After users select the ‘Predict critical courses for dropout ‘ button, they  will display the classes that are effective in dropping out of school.|
-|Requirements|3.2.7|
-|Priority|High.|
-|Estimated Time Needed|5 Minutes|
-|Dependency|Web Page should be opened.|
-|Setup|Predict critical courses for dropout button is scripted.|
-|Procedure|[A01] Go to predict critical courses for dropout page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “Predict critical courses for dropout” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] After the user selects the "View Student Information" button, information about the desired student will be displayed.|
-|Cleanup|Close Department Head / Faculty Head / University Head Page|
-** 6.20 OWP.PCG.01
-|---+---+-----|
-|TC_ID|OWP.PCG.01|
-|Purpose|Display the error message if you choose the wrong course that affects success.|
-|Requirements|3.2.6|
-|Priority|High.|
 |Estimated Time Needed|3 Minutes|
-|Dependency|Web Page should be opened.|
-|Setup|Predict critical courses for GPA button is scripted.|
-|Procedure|[A01] Go to predict critical courses for GPA  page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “Predict critical courses for GPA” button.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02] Show an error message if you select the wrong  course while making a GPA estimate.|
-|Cleanup|Close Department Head / Faculty Head / University Head Page|
-** 6.21 OWP.PCG.02
-|---+---+-----|
-|TC_ID|OWP.PCG.02|
-|Purpose|After selecting the ‘Predict critical courses for GPA’ button, GPA success will be displayed according to the selected course.|
-|Requirements|3.2.6|
-|Priority|High.|
-|Estimated Time Needed|3 Minutes|
-|Dependency|Web Page should be opened.|
-|Setup|Predict critical courses for GPA button is scripted.|
-|Procedure|[A01] Go to predict critical courses for GPA  page.|
-||[A02] Select an algorithm.|
-||[A03] Set learning parameters of the algorithm.|
-||[A04] Click on the “Predict critical courses for GPA” button.|
-||[A05] System access all courses’ credits and finds  courses which determine the success at GPA.|
-||[V01] Observe that report of model with selected measures are displayed.|
-||[V02]Observe that entering the predict  critical courses for GPA page is successful.|
-|Cleanup|Close Department Head / Faculty Head / University Head Page|
-
-
-
-
-
-
+|Dependency|Report page should be opened.|
+|Setup|"See Report” button is scripted.|
+|Procedure|[A01] Go to Report page.|
+||[A02] Set parameters to reports.|
+||[A03] Click on the “See Report” button.|
+||[V01] Verify that parameters are invalid.|
+||[V02] Observe that reports are created and displayed by the system.|
+|Cleanup|Close Edit Courses page|
         
 	
        
