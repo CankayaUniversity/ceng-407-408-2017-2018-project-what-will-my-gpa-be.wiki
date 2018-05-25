@@ -10,6 +10,7 @@ Welcome to the "What will my GPA be?" wiki!
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/ProjectReport.pdf)
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1hwHf_CGUfZB2j-VKLX-bZ4MvCnKD7OXTz5bBPSqdBOM/edit?usp=sharing)
 * [Project Video](https://www.youtube.com/watch?v=B6MG4PNBENM)
+* [Project Poster]https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/ProjectPoster.pdf
 
 Here project [website](https://meltem123.github.io/whatwillmygpabe.github.io/)! [Available]
 
