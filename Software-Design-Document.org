@@ -212,13 +212,13 @@ The user click the “Predict” button in predict course page and dropout value
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/createyeni.png]]
 Creating machine learning model for prediction. To create model, user should be in any machine learning create model page. User be able to fill parameters of machine learning algorithm if he/she wants. Otherwise, default paramaters will be used. After click “Create Model” button, created model information shows up in bottom of the page.
 
-***** /Figure 9 Create a Model Diagram/
+***** /Figure 10 Create a Model Diagram/
 
 **** 2.1.3.9 Save Model
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/savemodelyeni.png]]
 User can save a model as default or not after create model. If model is saved as default then related prediction function will use that default model.
 
-***** /Figure 10 Save Model Diagram/
+***** /Figure 11 Save Model Diagram/
 
 **** 2.1.3.10 Add New Grade File
 
@@ -226,18 +226,20 @@ User can save a model as default or not after create model. If model is saved as
 
 The user clicks ‘Add New Grade’ button in homepage. User selects which data file to add. The system add data file and show calculations for that file.
 
-***** /Figure 8 Add New Grade FileDiagram/
+***** /Figure 12 Add New Grade FileDiagram/
 
 **** 2.1.3.11 Add New Student File
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentfile.png]]
 
 The user clicks ‘Add New Student’ button in homepage. User selects which data file to add. The system add data file and show calculations for that file.
 
-***** /Figure 8 Add New Student File Diagram/
+***** /Figure 13 Add New Student File Diagram/
 
 **** 2.1.3.12 Edit Courses
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/editcoursesyeni.png]]
 The user click the “Edit courses” button in show all courses page and change value of a course grade, course name and semester.
+
+***** /Figure 14 Edit Courses Diagram/
 
 
 ** 2.2 Architecture Design of System
