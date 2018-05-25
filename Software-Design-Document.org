@@ -79,19 +79,19 @@ Sergen İSPİR - 201311026
 
 [[#figure-9-dropout-prediction-diagram][Figure 9 Dropout Prediction Diagram]]
 
-[[#figure-10-create-a-model-diagram][Figure 10 Create a Model Diagram]
+[[#figure-10-create-a-model-diagram][Figure 10 Create a Model Diagram]]
 
-[[#figure-11-save-model-diagram][Figure 11 Save Model Diagram]
+[[#figure-11-save-model-diagram][Figure 11 Save Model Diagram]]
 
-[[#figure-12-add-new-grade-file-diagram][Figure 12 Add New Grade File Diagram]
+[[#figure-12-add-new-grade-file-diagram][Figure 12 Add New Grade File Diagram]]
 
-[[#figure-13-add-new-student-file-diagram][Figure 13  Add New Student File Diagram]
+[[#figure-13-add-new-student-file-diagram][Figure 13  Add New Student File Diagram]]
 
-[[#figure-14-edit-courses-diagram][Figure 14 Edit Courses Diagram]
+[[#figure-14-edit-courses-diagram][Figure 14 Edit Courses Diagram]]
 
-[[#figure-15-activity-diagram][Figure 15 Activity Diagram]
+[[#figure-15-activity-diagram][Figure 15 Activity Diagram]]
 
-[[#figure-16-block-diagram][Figure 16 Block Diagram]
+[[#figure-16-block-diagram][Figure 16 Block Diagram]]
 
 
 
