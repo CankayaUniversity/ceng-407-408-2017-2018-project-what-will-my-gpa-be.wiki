@@ -1,0 +1,24 @@
+
+|---+---+-----|
+|TC ID |Priority|Date Run|Run By|Result|Explanation|
+|MWP.PLG.01|	H	|a|b|Pass|Enter a valid user university email and password
+|MWP.PLG.02|	H	|a|b|Pass|Enter a invalid user university email and password
+|MWP.PLG.03|	H	|a|b|Pass|Enter a valid user university email and invalid password
+|MWP.PLG.04|	H	|a|b|Pass|Enter a valid user university email and blank password
+|MWP.PLG.05|	H	|a|b|Pass|Enter a blank user university email and blank password
+|MWP.PXT.01|	H	|a|b|Pass|Select “Logout” button. After selecting, the user logout for the system.
+|SWP.GPR.01|	H	|a|b|Pass|If the student is higher than 1st year, the predicted value will be displayed.
+|SWP.GPR.01|	H	|a|b|Pass|If the student is not higher than 1st year, then display error message.
+|SWP.CGPR.01|	H	|a|b|Pass|If the student select invalid course, then display error message.
+|SWP.CGPR.02|	H	|a|b|Pass|After selecting Prediction of course grade button, the predicted value will be displayed.
+|SWP.VCS.01|	H	|a|b|Pass|After selecting view course suggestion button, the list which includes courses’ websites and lecturer mails will be displayed.
+|LWP.LOSGGP.01|	H	|a|b|Pass|Lecturer should select a student from list. After selection lecturer should view that student’s length of study and graduation GPA.
+|LWP.CGP.01|	H	|a|b|Pass|Lecturer should select a student and student’s course from list. After selection lecturer should view that student’s final course grade for selected course.
+|LWP.DP.01|	H	|a|b|Pass|Lecturer should select a student from list. After selection lecturer should view whether student will dropout or not.
+|OWP.DR.01|	H	|a|b|Pass|If the user chooses to report the wrong year, give the error message.
+|OWP.DR.02|	H	|a|b|Pass|After pressing the report button, the reports according to years will be displayed.
+|OWP.VSI.01|	H	|a|b|Pass|If the user (except the student) can not display all the information of the student’s desired graphic or lists, an error message is sent.
+|OWP.VSI.02|	H	|a|b|Pass|Once the user has selected the ‘View Student Information’ button, the student’s information can be viewed.
+|OWP.PCD.01|	H	|a|b|Pass|After users select the ‘Predict critical courses for dropout’ button, they will display the classes that are effective in dropping out of school.
+|OWP.PCG.01|	H	|a|b|Pass|Display the error message if you choose the wrong course that affects success.
+|OWP.PCG.02|	H	|a|b|Pass|After selecting the ‘Predict critical courses for GPA’ button, GPA success will be displayed according to the selected course.
