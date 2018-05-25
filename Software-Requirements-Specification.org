@@ -213,7 +213,7 @@ There is no external communication interface requirement.
 
 ** 3.2 Functional Requirements
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/usecasye.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/usecase.png]]
 
 ***** /Figure 12 Student Performance Evaluation System Diagram/
 
@@ -447,22 +447,26 @@ Users (except Students) can add new .csv files which includes our university stu
 
 ***** /Figure 23 Add New Grade Data File Use Case/
 
-*** 3.2.12 Save a Model Use Case
+*** 3.2.12 Save Model Use Case
 
 *Brief Description:*
 
-Users (except Students) can add new .csv files which includes our university students' grades informations.
+Users (except Students) can save a model as default or not after create model. If model is saved as default then related prediction function will use that default model.
 
 *Initial Step by Step Description:*
 
-1. The user clicks ‘Add New Grade Data Button’ user selects which data file to add.
-1. The system add new data file and show new predictions and reports for that file.
+1. The user clicks ‘Create a Model’ button.
+1. System opens Create a Model panel.
+1. System shows textbowes and dropdown lists for parameters.
+1. User give parameters to models and click 'Create a Model' button.
+1. The system shows 'Save Model' button.
+1. The user clicks 'Save Model' button and model is saved as default.
 
 *Diagram*
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentdata.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/savemodel.png]]
 
-***** /Figure 23 Add New Grade Data File Use Case/
+***** /Figure 24 Save Model Use Case/
 
 
 ** 3.3 Nonfunctional Requirements
