@@ -157,8 +157,8 @@ Students can edit or delete one's course, semester, grade.
 * 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|SWP.ECS.01|3.2.10|H|If the student enter valid courses,grades or semsters, courses are edited.|
-|SWP.ECS.02|3.2.10|H|If the student enter invalid courses,grades or semsters, then display error message.|
+|SWP.ECS.01|3.2.10|M|If the student enter valid courses,grades or semsters, courses are edited.|
+|SWP.ECS.02|3.2.10|M|If the student enter invalid courses,grades or semsters, then display error message.|
 
 
 ** 5.3 Mutual Home Page Menu(MWP)
@@ -180,8 +180,8 @@ Users can get report about previous informations from added data files.
 * 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|MWP.RP.01|3.2.11|H|If users give valid parameters to report, then display reports with graph,bar or lines.|
-|MWP.RP.02|3.2.11|H|If users give invalid parameters to report, then display error message.|
+|MWP.RP.01|3.2.11|M|If users give valid parameters to report, then display reports with graph,bar or lines.|
+|MWP.RP.02|3.2.11|M|If users give invalid parameters to report, then display error message.|
 
 * 6. Detailed Test Cases
 
@@ -403,10 +403,10 @@ Users can get report about previous informations from added data files.
 
 ** 6.15 SWP.ECS.01
 |---+---+-----|
-|TC_ID|SWP.LPR.02|
+|TC_ID|SWP.ECS.01|
 |Purpose|If the student enter valid courses,grades or semsters, courses are edited|
 |Requirements|3.2.10|
-|Priority|High.|
+|Priority|Medium.|
 |Estimated Time Needed|3 Minutes|
 |Dependency|Show all course page should be opened and then select Edit courses button.|
 |Setup|"Edit courses” button is scripted.|
@@ -419,10 +419,10 @@ Users can get report about previous informations from added data files.
 ** 6.16 SWP.ECS.02
 
 |---+---+-----|
-|TC_ID|SWP.LPR.02|
+|TC_ID|SWP.ECS.02|
 |Purpose|If the student enter invalid courses,grades or semsters, then display error message.|
 |Requirements|3.2.10|
-|Priority|High.|
+|Priority|Medium.|
 |Estimated Time Needed|3 Minutes|
 |Dependency|Show all course page should be opened and then select Edit courses button.|
 |Setup|"Edit courses” button is scripted.|
@@ -468,7 +468,7 @@ Users can get report about previous informations from added data files.
 |TC_ID|MWP.RP.01|
 |Purpose|If users give valid parameters to report, then display reports with graph,bar or lines.|
 |Requirements|3.2.11|
-|Priority|High.|
+|Priority|Medium.|
 |Estimated Time Needed|3 Minutes|
 |Dependency|Report page should be opened.|
 |Setup|"See Report” button is scripted.|
