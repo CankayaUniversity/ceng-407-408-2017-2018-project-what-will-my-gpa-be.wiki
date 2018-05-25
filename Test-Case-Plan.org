@@ -7,16 +7,15 @@
  * [[#2-features-to-be-tested][2. Features to be Tested]]
   * [[#21-main-web-page-menu][2.1 Main Web Page Menu]]
   * [[#22-student-web-page-menu][2.2 Student Web Page Menu]]
-  * [[#23-lecturer-web-page-menu][2.3 Lecturer Web Page Menu]]
-  * [[#][2.4 Department Head / Faculty Head / University Head Web Page Menu]]
+  * [[#23-department-head--faculty-head--university-head--professor-web-page-menu][2.3 Department Head / Faculty Head / University Head / Professor Web Page Menu ]]
  * [[#][3. Item Pass/Fail Criteria]]
   * [[#31-exit-criteria][3.1 Exit Criteria]]
  * [[#4-references][4. References]]
  * [[#5-test-design-specifications][5. Test Design Specifications]]
-  * [[#][5.1 Main Web Page Menu (MWP)]]
+  * [[#][5.1 Main Web Page Menu (MWPM)]]
    * [[#511-subfeatures-to-be-tested][5.1.1 Subfeatures to be tested]]
-    * [[#][5.1.1.1 Login (MWP.PLG)]]
-    * [[#][5.1.1.2 Exit (MWP.PXT)]]
+    * [[#][5.1.1.1 Login (MWPM.PLG)]]
+    * [[#][5.1.1.2 Exit (MWPM.PXT)]]
    * [[#512-test-cases][5.1.2 Test Cases]]
   * [[#][5.2 Student Web Page Menu (SWP)]]
    * [[#521-subfeatures-to-be-tested][5.2.1 Subfeatures to be tested]]
@@ -26,18 +25,18 @@
     * [[#][5.2.1.4 Length of study Prediction (SWP.LPR)]]
     * [[#][5.2.1.5 Edit Courses(SWP.ECS)]]
    * [[#522-test-cases][5.2.2 Test Cases]]
-  * [[#][5.3 Lecturer Web Page Menu (MWP)]]
+  * [[#][5.3 Department Head / Faculty Head / University Head / Professor Web Page Menu (MWP)]]
    * [[#531-subfeatures-to-be-tested][5.3.1 Subfeatures to be tested]]
     * [[#][5.3.1.1 Create Model(MWP.CM)]]
     * [[#][5.3.1.2 Report(MWP.RP)]]
    * [[#532-test-cases][5.3.2 Test Cases]]
  * [[#6-test-design-specifications][6. Test Design Specifications]]
-  * [[#][6.1 MWP.PLG.01]]
-  * [[#][6.2 MWP.PLG.02]]
-  * [[#][6.3 MWP.PLG.03]]
-  * [[#][6.4 MWP.PLG.04]]
-  * [[#][6.5 MWP.PLG.05]]
-  * [[#][6.6 MWP.PXT.01]]
+  * [[#][6.1 MWPM.PLG.01]]
+  * [[#][6.2 MWPM.PLG.02]]
+  * [[#][6.3 MWPM.PLG.03]]
+  * [[#][6.4 MWPM.PLG.04]]
+  * [[#][6.5 MWPM.PLG.05]]
+  * [[#][6.6 MWPM.PXT.01]]
   * [[#][6.7 SWP.GPR.01]]
   * [[#][6.8 SWP.GPR.02]]
   * [[#][6.9 SWP.CGPR.01]]
@@ -71,10 +70,9 @@ This document encapsulates the test plan of the use cases, test design specifica
 
 |Acronym|Definition|
 |---+---+-----|
-|MWP|Main Web Page Menu|
+|MWPM|Main Web Page Menu|
 |SWP|Student Web Page Menu|
-|LWP|Lecturer Web Page Menu|
-|OWP|Department Head / Faculty Head / University Head Web Page Menu|
+|MWP|Department Head / Faculty Head / University Head Web Page Menu|
 
 
 * 2.FEATURES TO BE TESTED
@@ -101,25 +99,25 @@ This part includes test cases and test plan of Mutual Home Page Menu. Home Page 
 [2] 	GitHub. (2018). SDD. [online] Available at: https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/wiki/Software-Design-Document [Accessed 12 Mar. 2018].
 
 * 5.TEST DESIGN SPECIFICATIONS
-** 5.1 Main Web Page Menu (MWP)
+** 5.1 Main Web Page Menu (MWPM)
 *** 5.1.1 Subfeatures to be tested
-**** 5.1.1.1 Login (MWP.PLG)
+**** 5.1.1.1 Login (MWPM.PLG)
 Participants can login to the system by entering their own emails and passwords for being able to use system.
-**** 5.1.1.2 Exit (MWP.PXT)
+**** 5.1.1.2 Exit (MWPM.PXT)
 Participants can logout to the system by selecting “Exit” button.
 *** 5.1.2 Test Cases
 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|MWP.PLG.01|3.2.1|H|Enter a valid username and password|
-|MWP.PLG.02|3.2.1|H|Enter a invalid username and password|
-|MWP.PLG.03|3.2.1|H|Enter a valid username and password|
-|MWP.PLG.04|3.2.1|H|Enter a valid username and password|
-|MWP.PLG.05|3.2.1|H|Enter a blank username and password|
+|MWPM.PLG.01|3.2.1|H|Enter a valid username and password|
+|MWPM.PLG.02|3.2.1|H|Enter a invalid username and password|
+|MWPM.PLG.03|3.2.1|H|Enter a valid username and password|
+|MWPM.PLG.04|3.2.1|H|Enter a valid username and password|
+|MWPM.PLG.05|3.2.1|H|Enter a blank username and password|
 * 
 |TC_ID|Requirements|Priority|Scenario Description|
 |---+---+-----|
-|MWP.PXT.01|3.2.1|H|Select “Logout” button. After selecting, the user logout for the system.|
+|MWPM.PXT.01|3.2.1|H|Select “Logout” button. After selecting, the user logout for the system.|
 
 ** 5.2 Student Web Page Menu (SWP)
 
@@ -187,9 +185,9 @@ Users can get report about previous informations from added data files.
 
 * 6. Detailed Test Cases
 
-** 6.1 MWP.PLG.01
+** 6.1 MWPM.PLG.01
 |---+---+-----|
-|TC_ID|MWP.PLG.01|
+|TC_ID|MWPM.PLG.01|
 |Purpose|Enter a valid username and password|
 |Requirements|3.2.1|
 |Priority|High.|
@@ -202,9 +200,9 @@ Users can get report about previous informations from added data files.
 ||[A04] Click on the “Login” button.|
 ||[V01] Observe that the login is successful and the user main page appears.|
 |Cleanup|Exit|
-** 6.2 MWP.PLG.02
+** 6.2 MWPM.PLG.02
 |---+---+-----|
-|TC_ID|MWP.PLG.02|
+|TC_ID|MWPM.PLG.02|
 |Purpose|Enter a invalid username and password|
 |Requirements|3.2.1|
 |Priority|High.|
@@ -217,9 +215,9 @@ Users can get report about previous informations from added data files.
 ||[A04] Click on the “Login” button.|
 ||[V01] Observe that “Email is invalid” error message is displayed|
 |Cleanup|Close Main Page|
-** 6.3 MWP.PLG.03
+** 6.3 MWPM.PLG.03
 |---+---+-----|
-|TC_ID|MWP.PLG.03|
+|TC_ID|MWPM.PLG.03|
 |Purpose|Enter a valid username and password|
 |Requirements|3.2.1|
 |Priority|High.|
@@ -232,9 +230,9 @@ Users can get report about previous informations from added data files.
 ||[A04] Click on the “Login” button.|
 ||[V01] Observe that “Password is invalid” error message is displayed|
 |Cleanup|Close Main Page|
-** 6.4 MWP.PLG.04
+** 6.4 MWPM.PLG.04
 |---+---+-----|
-|TC_ID|MWP.PLG.04|
+|TC_ID|MWPM.PLG.04|
 |Purpose|Enter a valid user username and blank password|
 |Requirements|3.2.1|
 |Priority|High.|
@@ -246,9 +244,9 @@ Users can get report about previous informations from added data files.
 ||[A03] Click on the “Login” button|
 ||[V01] Observe that “Password is empty” error message is displayed|
 |Cleanup|Close Main Page|
-** 6.5 MWP.PLG.05
+** 6.5 MWPM.PLG.05
 |---+---+-----|
-|TC_ID|MWP.PLG.02|
+|TC_ID|MWPM.PLG.02|
 |Purpose|Enter a valid username and blank password|
 |Requirements|3.2.1|
 |Priority|High.|
@@ -261,7 +259,7 @@ Users can get report about previous informations from added data files.
 |Cleanup|Close Main Page|
 ** 6.6 MWP.PXT.01
 |---+---+-----|
-|TC_ID|MWP.PLG.02|
+|TC_ID|MWPM.PLG.02|
 |Purpose|Exit from the system.|
 |Requirements|3.2.1|
 |Priority|High.|
