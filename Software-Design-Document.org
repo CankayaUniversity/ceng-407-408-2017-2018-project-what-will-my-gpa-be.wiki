@@ -35,7 +35,7 @@ Sergen İSPİR - 201311026
    * [[#2136-prediction-course-grade][2.1.3.6 Prediction of Course  Grade]]
    * [[#2137-create-a-model][2.1.3.7 Create a Model]]
    * [[#2138-add-new-student-data-file][2.1.3.8 Add New Student Data File]]
-   * [[#2139-see-my-all-courses][2.1.3.9 See My All Courses]
+   * [[#2139-see-my-all-courses][2.1.3.9 See My All Courses]]
    * [[#21310-prediction-dropout-for-a-student][2.1.3.10 Prediction Dropout For a Student]]
    * [[#21311-add-new-grade-data-file][2.1.3.11 Add New Grade Data File]]
    * [[#21312-edit-lessons][2.1.3.12 Edit Lessons]]
