@@ -161,7 +161,7 @@ In figure 1, all participants enter their emails and passwords then the system s
 
 **** 2.1.3.2 Show all courses
 
-[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/viewinfosdd.png]]
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/show.png]]
 
 ***** /Figure 4 Show all courses Diagram/
 
