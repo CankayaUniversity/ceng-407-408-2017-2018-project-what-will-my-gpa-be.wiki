@@ -40,7 +40,6 @@ Sergen İSPİR - 201311026
    * [[#21311-add-new-student-file][2.1.3.11 Add New Student File]]
    * [[#21312-edit-courses][2.1.3.12 Edit Courses]]
 
-
  * [[#22-architecture-design-of-system][2.2 Architecture Design of System]]
   * [[#221-profile-management][2.2.1 Profile Management]]
   * [[#222-mutual-home-page][2.2.2 Mutual Home Page]]
