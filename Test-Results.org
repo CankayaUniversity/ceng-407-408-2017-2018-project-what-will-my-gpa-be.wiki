@@ -1,4 +1,4 @@
-
+** Individual Test Results 
 |---+---+-----|
 |TC ID |Priority|Date Run|Run By|Result|Explanation|
 |MWP.PLG.01|	H	|a|b|Pass|Enter a valid user university email and password
@@ -22,3 +22,12 @@
 |OWP.PCD.01|	H	|a|b|Pass|After users select the ‘Predict critical courses for dropout’ button, they will display the classes that are effective in dropping out of school.
 |OWP.PCG.01|	H	|a|b|Pass|Display the error message if you choose the wrong course that affects success.
 |OWP.PCG.02|	H	|a|b|Pass|After selecting the ‘Predict critical courses for GPA’ button, GPA success will be displayed according to the selected course.
+
+** Summary of Test Results 
+
+|---+---+-----|
+|Priority| Number of TCs |Executed |Passed |
+|H|b|c|d|
+|M|b|c|d|
+|L|b|c|d|
+|Total|b|c|d|
