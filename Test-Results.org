@@ -1,55 +1,57 @@
 ** Individual Test Results 
 |---+---+-----|
 |TC ID |Priority|Date Run|Run By|Result|Explanation|
-|MWP.PLG.01|	H	|a|Meltem Daşdemir|Pass|Enter a valid user university email and password
-|MWP.PLG.02|	H	|a|Meltem Daşdemir|Pass|Enter a invalid user university email and password
-|MWP.PLG.03|	H	|a|Meltem Daşdemir|Pass|Enter a valid user university email and invalid password
-|MWP.PLG.04|	H	|a|Meltem Daşdemir|Pass|Enter a valid user university email and blank password
-|MWP.PLG.05|	H	|a|Meltem Daşdemir|Pass|Enter a blank user university email and blank password
-|MWP.PXT.01|	H	|a|Meltem Daşdemir|Pass|Select “Logout” button. After selecting, the user logout for the system.
-|SWP.GPR.01|	H	|a|b|Pass|If the student is higher than 1st year, the predicted value will be displayed.
-|SWP.GPR.01|	H	|a|b|Pass|If the student is not higher than 1st year, then display error message.
-|SWP.CGPR.01|	H	|a|b|Pass|If the student select invalid course, then display error message.
-|SWP.CGPR.02|	H	|a|b|Pass|After selecting Prediction of course grade button, the predicted value will be displayed.
-|SWP.VCS.01|	H	|a|b|Pass|After selecting view course suggestion button, the list which includes courses’ websites and lecturer mails will be displayed.
-|LWP.LOSGGP.01|	H	|a|b|Pass|Lecturer should select a student from list. After selection lecturer should view that student’s length of study and graduation GPA.
-|LWP.CGP.01|	H	|a|b|Pass|Lecturer should select a student and student’s course from list. After selection lecturer should view that student’s final course grade for selected course.
-|LWP.DP.01|	H	|a|b|Pass|Lecturer should select a student from list. After selection lecturer should view whether student will dropout or not.
-|OWP.DR.01|	H	|a|b|Pass|If the user chooses to report the wrong year, give the error message.
-|OWP.DR.02|	H	|a|b|Pass|After pressing the report button, the reports according to years will be displayed.
-|OWP.VSI.01|	H	|a|b|Pass|If the user (except the student) can not display all the information of the student’s desired graphic or lists, an error message is sent.
-|OWP.VSI.02|	H	|a|b|Pass|Once the user has selected the ‘View Student Information’ button, the student’s information can be viewed.
-|OWP.PCD.01|	H	|a|b|Pass|After users select the ‘Predict critical courses for dropout’ button, they will display the classes that are effective in dropping out of school.
-|OWP.PCG.01|	H	|a|b|Pass|Display the error message if you choose the wrong course that affects success.
-|OWP.PCG.02|	H	|a|b|Pass|After selecting the ‘Predict critical courses for GPA’ button, GPA success will be displayed according to the selected course.
+|MWPM.PLG.01|	H	|01.05.2018|Meltem Daşdemir|Pass|Enter a valid username and password
+|MWPM.PLG.02|	H	|01.05.2018|Meltem Daşdemir|Pass|Enter a invalid username and password
+|MWPM.PLG.03|	H	|01.05.2018|Meltem Daşdemir|Pass|Enter a valid username and password
+|MWPM.PLG.04|	H	|01.05.2018|Meltem Daşdemir|Pass|Enter a valid user username and blank password
+|MWPM.PLG.05|	H	|01.05.2018|Meltem Daşdemir|Pass|Enter a valid username and blank password
+|MWPM.PXT.01|	H	|01.05.2018|Meltem Daşdemir|Pass|Exit from the system.
+|SWP.GPR.01|	H	|03.05.2018|Sergen İspir|Pass|If the student enter courses, the predicted value will be displayed.
+|SWP.GPR.02|	H	|03.05.2018|Sergen İspir|Pass|If the student no entered any course, then display error message.
+|SWP.CGPR.01|	H	|03.05.2018|Sergen İspir|Pass|If the student select invalid course, then display error message.
+|SWP.CGPR.02|	H	|03.05.2018|Sergen İspir|Pass|After selecting Prediction of course grade button, the predicted value will be displayed.
+|SWP.DPR.01|	H	|05.05.2018|Sergen İspir|Pass|If the student enter courses, the predicted value will be displayed.
+|SWP.DPR.02|	H	|05.05.2018|Sergen İspir|Pass|If the student no entered invalid course, then display error message.
+|SWP.LPR.01|	H	|05.05.2018|Sergen İspir|Pass|If the student enter courses, the predicted value will be displayed.
+|SWP.LPR.02|	H	|05.05.2018|Sergen İspir|Pass|If the student no entered invalid course, then display error message.
+|SWP.ECS.01|	M	|05.05.2018|Sergen İspir|Pass|If the student enter valid courses,grades or semsters, courses are edited.
+|SWP.ECS.02|	M	|05.05.2018|Sergen İspir|Pass|If the student enter invalid courses,grades or semsters, then display error message.
+|MWP.CM.01|	H	|05.05.2018|Efnan Gülkanat|Pass|If users give valid parameters to machine learning algorithms, model is created and save button is enabled.
+|MWP.CM.02|	H	|05.05.2018|Efnan Gülkanat|Pass|If users give invalid parameters to machine learning algorithms, then display error message.
+|MWP.RP.01|	M	|05.05.2018|Efnan Gülkanat|Pass|If users give valid parameters to report, then display reports with graph,bar or lines.
+|MWP.RP.02|	M	|05.05.2018|Efnan Gülkanat|Pass|If users give invalid parameters to report, then display error message.
+
 
 ** Summary of Test Results 
 
 |---+---+-----|
 |Priority| Number of TCs |Executed |Passed |
-|H|b|c|d|
-|M|b|c|d|
-|L|b|c|d|
-|Total|b|c|d|
+|H|16|16|16|
+|M|4|4|4|
+|L|0|0|0|
+|Total|20|20|20|
 
 ** Exit Criteria
 
-We have executed all test cases and 96% of test cases are passed. Also, 96% of
+We have executed all test cases and 100% of test cases are passed. Also, 100% of
 high and medium priority test cases are passed. Software development activities are
 completed within the anticipated cost. Software development activities are completed
 within the anticipated timeline. Exit criteria is met.
 
 |---+---+-----|
 |Criteria| Met or Not|
-|H|b|
-|M|b|
-|L|b|
-|a|b|
+|100% of the test cases are executed|M|
+|100% of the test cases passed |M|
+|100% of High and Medium Priority test cases passed |M|
+|No high priority or severe bugs are left outstanding.|M|
+|Verify if software development activities are completed within the projected cost.|M|
+|Verify if software development activities are completed within the projected timelines.|M|
 
-Conclusion
+** Conclusion
 
 This section includes the test results of the project “Student Performance Evaluation System”. The test cases
-are implemented and 96% of the test cases are completed successfully. Software
+are implemented and 100% of the test cases are completed successfully. Software
 development activities are completed within the anticipated cost.
 Current stage of the project is available to use. Failed test cases will be solved in time
 in order to increase the quality. 
