@@ -45,8 +45,9 @@ Sergen İSPİR - 201311026
   * [[#221-student][2.2.1 Profile Management]]
   * [[#222-professorlecturer][2.2.2 Mutual Home Page]]
   * [[#223-department-head][2.2.3 Report Page]]
-  * [[#224-faculty-head][2.2.4 Faculty Head]]
-  * [[#225-university-head][2.2.5 University Head]]
+  * [[#224-faculty-head][2.2.4 Create Model Page]]
+  * [[#225-university-head][2.2.5 Student Home Page]]
+  * [[#226-university-head][2.2.6 Prediction Home Page]]
  * [[#23activity-diagram][2.3 Activity Diagram]]
 
 1. [[#3-use-case-realizations][Use Case Realizations]]
@@ -260,7 +261,7 @@ The user click the “Edit courses” button in show all courses page and change
 
 *Exception:* Database connection can be failed.
 
-*Post Conditions:* Participant should be enrolled in Çankaya University system.
+*Post Conditions:* Participant should be enrolled in system.
 
 *Priority:* Low
 
@@ -317,9 +318,29 @@ The user click the “Edit courses” button in show all courses page and change
 
 *Priority:* High
 
-*** 2.2.4 Student Home Page Menu
+*** 2.2.4 Create Model Page
 
-*Summary:* Student can learn prediction of GPA, prediction of course final grade and and also they can view course suggestion.
+*Summary:* Users except students be able to create machine learning models in create model page.
+
+*Actor:* Professor, Rector, Faculty Head, Department Head
+
+*Precondition:* User must be logged in the system.
+
+*Basic Sequence:*
+
+1. User can fill parameter for machine learning algorithm. Otherwise, default algorithms will use.
+1. Click create model button after fill parameters.
+1. Users can exit from the system by selection exit button.
+
+*Exception:* None 
+
+*Post Conditions:* User except student should be enrolled in system.
+
+*Priority:* Medium
+
+*** 2.2.5 Student Home Page Menu
+
+*Summary:* Student be able to enter prediction page and course managament page. Show all courses page includes add, edit or delete courses.
 
 *Actor:* Student
 
@@ -327,36 +348,32 @@ The user click the “Edit courses” button in show all courses page and change
 
 *Basic Sequence:*
 
-1. Student can learn GPA prediction by selecting predict GPA button from Student Home Page menu. 
-1. Student can display course suggestion for boost GPA.
-1. Student can learn critical courses for GPA prediction by selecting predict critical courses for GPA button from Student Home Page menu.
-1. Student can continue the system by selecting predict course final grade button from Student Home Page menu.
+1. Student can open prediction page for gpa, course grade, dropout and length of the study.
+1. Student can add, edit or delete course in show all courses page.
 1. Student can exit from the system by selection exit button.
 
 *Exception:* None 
 
 *Post Conditions:* Student should be enrolled in Cankaya University system.
 
-*Priority:* High
+*Priority:* Medium
 
-*** 2.2.5 Professor Home Page Menu
+*** 2.2.6 Prediction Home Page
 
-*Summary:* Professor can learn length of study and graduation GPA for student, prediction of course final grade for a student and prediction of dropout for a student.
+*Summary:* Student be able to predict gpa, course grade, dropout and length of study.
  
-*Actor:* Professor
+*Actor:* Student
 
-*Precondition:* Professor must be logged in the system.
+*Precondition:* Student must be logged in the system.
 
 *Basic Sequence:*
 
-1. Professor can learn length of study and graduation GPA for any student with selecting prediction of length of study and graduation GPA for student button from Professor Home Page menu. 
-1. Professor can continue the system by selecting predict course final grade button for any student from Professor Home Page menu. 
-1. Professor can learn prediction of students’ dropouts with selecting predict of dropout for a student button from Professor Home Page menu.
-1. Professor can exit from the system by selection exit button.
+1. Student can learn value of predicted gpa, course grade, dropout or length of study after click to predict button in related pages.
+1. Student can exit from the system by selection exit button.
 
 *Exception:* None 
 
-*Post Conditions:* Professor should be enrolled in Cankaya University system.
+*Post Conditions:* Studentshould be enrolled in system.
 
 *Priority:* High
 
