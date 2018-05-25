@@ -279,7 +279,7 @@ When student login to the system, he/she be able to see own transcript. Student 
 ***** /Figure 15 Predict Course Grade Use Case/
 
 
-*** 3.2.4 See All Courses Use Case
+*** 3.2.4 Show All Courses Use Case
 
 *Brief Description:*
 
@@ -298,7 +298,7 @@ Students learns all courses through a list. List includes semesters,course grade
 
 ***** /Figure 16 See My All Courses Use Case/
 
-*** 3.2.5 Detailed Report Use Case
+*** 3.2.5 Report Use Case
 
 *Brief Description:*
 
@@ -330,7 +330,7 @@ The user(excluding Student) get detailed report with graphs or lists about:
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/REPORT.png]]
 
-***** /Figure 17 Detailed Report Use Case/
+***** /Figure 17 Report Use Case/
 
 *** 3.2.6 Predict length of study Use Case
 
@@ -410,7 +410,7 @@ Students can learn the prediction of dropout for a our University.
 
 ***** /Figure 21 Predict dropout for a student Use Case/
 
-*** 3.2.10 Edit Lessons Use Case
+*** 3.2.10 Edit Courses Use Case
 
 *Brief Description:*
 
@@ -422,13 +422,13 @@ Students can edit their previous courses' informations.
 1. System opens Learn Student Information panel.
 1. System shows the list of courses and 'Edit Lessons' button.
 1. The user clicks ‘Edit Lessons’ button.
-1. System opens Edit Lessons panel.
+1. System opens Edit Courses panel.
 
 *Diagram*
 
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/editlessons.png]]
 
-***** /Figure 22 Edit Lessons Use Case/
+***** /Figure 22 Edit Courses Use Case/
 
 *** 3.2.11 Add New Grade Data File Use Case
 
@@ -446,6 +446,24 @@ Users (except Students) can add new .csv files which includes our university stu
 [[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentdata.png]]
 
 ***** /Figure 23 Add New Grade Data File Use Case/
+
+*** 3.2.12 Save a Model Use Case
+
+*Brief Description:*
+
+Users (except Students) can add new .csv files which includes our university students' grades informations.
+
+*Initial Step by Step Description:*
+
+1. The user clicks ‘Add New Grade Data Button’ user selects which data file to add.
+1. The system add new data file and show new predictions and reports for that file.
+
+*Diagram*
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/studentdata.png]]
+
+***** /Figure 23 Add New Grade Data File Use Case/
+
 
 ** 3.3 Nonfunctional Requirements
 
