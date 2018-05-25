@@ -42,9 +42,9 @@ Sergen İSPİR - 201311026
 
 
  * [[#22architecture-design-of-system][2.2 Architecture Design of System]]
-  * [[#221-student][2.2.1 Student]]
-  * [[#222-professorlecturer][2.2.2 Professor/Lecturer]]
-  * [[#223-department-head][2.2.3 Department Head]]
+  * [[#221-student][2.2.1 Profile Management]]
+  * [[#222-professorlecturer][2.2.2 Mutual Home Page]]
+  * [[#223-department-head][2.2.3 Report Page]]
   * [[#224-faculty-head][2.2.4 Faculty Head]]
   * [[#225-university-head][2.2.5 University Head]]
  * [[#23activity-diagram][2.3 Activity Diagram]]
@@ -88,9 +88,10 @@ Sergen İSPİR - 201311026
 
              The target audience is primarily the students, teachers, rector, department head, faculty head. When GPA is calculated, students can get clearer results about their education life. The teacher, rector, department chair, faculty president may have knowledge about the information, graphics and various documents belonging to the student. Students are expected to take GPA calculations in the future by taking past course grades. The other users are aimed to get information about the students, graphics, course contents.
           
-             The aim of the GPA estimating project is to create an easy-to-use system that is both realistic and user-friendly. The GPA estimate is available in two different modes. If you are a student, you will be logged in via email and password. Other  users  can  only login with their  username. The student logs in to the system with e-mail and password. GPA predict, Predict course grade, view course suggestion. After doing the teacher user login, predict length of study and graduation GPA for a student, predict course grade for a student, detailed report, view student information, predict critical courses for GPA, predict dropout for a student, predict critical courses for dropout.Once the department head user enters the system, he / she performs detailed report, view student information, predict critical courses for GPA, predict dropout for a student, predict critical courses for dropout.After login to the faculty head user login, you can perform detailed reports, view student information, predict critical courses for GPA, predict critical courses for dropout. After logging in, the Rector can view student information, predict critical courses for GPA, predict critical courses for dropout, detailed report. Users in the system can perform many operations. They exit the system after their processes are finished.
-       
-      All the elements that can help the user from the system are in the category when they are entered into the system. Our GPA estimate can be in the form of an application site that will be easy to reach by everyone. SDD, Block Diagram, and UML Diagram are available for better and detailed introduction to the system.
+The aim of the system is to create an easy-to-use ui that both realistic and user-friendly. The prediction functions are available for students. All users can enter system via email and password. Student be able to do GPA prediction, course grade prediction, dropout prediction and length of the study prediction. Users except students can create machine learning models and save them, add new data file to system, view report. They exit the system after their processes are finished.
+
+All the elements that can help the user from the system are in the category when they are entered into the system. Our prediction functions can be in the form of an application site that will be easy to reach by everyone. SDD, Block Diagram, and UML Diagram are available for better and detailed introduction to the system.
+
 
 
 ** 1.2 Scope
@@ -227,9 +228,9 @@ The user click the “Edit courses” button in show all courses page and change
 
 *** 2.2.1 Profile Management
 
-*Summary:* This system is used by all user and admin. Users can login and exit from the system. In addition to this, admin can delete an account, approve participant accounts and add a new admin.
+*Summary:* This system is used by students, professors, department head, faculty head and rector. Users can login and exit from the system.
 
-*Actor:* Professors, Rector, Faculty Head,Department Head, Admin
+*Actor:* Professors, Rector, Faculty Head, Department Head
 
 *Precondition:* User must enter the website.
 
@@ -241,33 +242,33 @@ The user click the “Edit courses” button in show all courses page and change
 
 *Exception:* Database connection can be failed.
 
-*Post Conditions:* Participant should be enrolled in Cankaya University system.
+*Post Conditions:* Participant should be enrolled in Çankaya University system.
 
 *Priority:* Low
 
-*** 2.2.2 Mutual Home Page Menu 
+*** 2.2.2 Mutual Home Page 
 
-*Summary:* This page is used by all users. They can predict of critical courses that directly affect the GPA.
+*Summary:* This page is used by all users except students. This page provides add new data file for grades and student, view reports and create machine learning model page.
 
-*Actor:* Student, Professor, Rector, Faculty Head, Department Head
+*Actor:* Professor, Rector, Faculty Head, Department Head
 
 *Prediction:* All users must be logged in the system.
 
 *Basic Sequence:*
 
-1. Users can learn critical courses for GPA that determines the high GPA by selecting predict of critical courses for GPA button from Prediction of critical courses for GPA page.
+1. User can select any page such as report, create model and data from menu.
 1. Users can exit from the system by selection exit button.
 
 *Exception:* None 
 
-*Post Conditions:* All users should be enrolled in Cankaya University system.
+*Post Conditions:* All users should be enrolled in Çankaya University system.
 
 *Priority:* High
 
 
-*** 2.2.3 Reporting and learning student success page
+*** 2.2.3 Report Page
 
-*Summary:* This page is used by all users excepting student. They can learn prediction of critical courses which causes of dropout of students. They can learn students’ transcript, students’ lessons informations with graphs or lists. Graphs show the comparison of other students’ success with chosen student’s success rate of the each lesson. Lists show the success rate of each spring terms or fall terms and also they can access students’ transcripts.  On the other hand, users get detailed report about: 
+*Summary:* This page is used by all users except students. There are three main report section in the page: course, student and department reports. Each of them contains subreports that can be shown as graph, line, bar.
 
 -Grade distributions: by course/year, course/program/year, department/year, faculty/year, university/year, professor/year, gender/year
 
@@ -287,14 +288,14 @@ The user click the “Edit courses” button in show all courses page and change
 
 *Basic Sequence:* 
 
-1. Users can learn critical courses for dropout by selecting critical courses for dropout button from mutual home Page menu.
-1. Users can get detailed report by selection the desired report type. For this, they can select detailed report button and select report’s type from mutual home Page menu.
+1. User should choose which type of report they want to see.
+1. Users can get any report by selection the desired report type. For doing this, they can select report button and select report’s type from mutual home page menu.
 1. Users can continue the system by selecting detailed report button from mutual home page menu.
 1. Users can exit from the system by selection exit button.
 
 *Exception:* None 
 
-*Post Conditions:* All users should be enrolled in Cankaya University system.
+*Post Conditions:* All users should be enrolled in Çankaya University system.
 
 *Priority:* High
 
