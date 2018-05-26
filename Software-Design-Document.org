@@ -110,7 +110,7 @@ All the elements that can help the user from the system are in the category when
 
         Python is an object-oriented, interactive, modular, handy high-level programming language. Python graphical faces are very convenient to use in intermediate design, web site construction, database access, software and games. It has a dynamic structure and can be integrated very quickly and easily into languages. Python is a programming language that can perform operations quickly and dynamically with the system.
 
-       Python was rich in visuality, easy to understand by people, and we preferred the programming language because it had a lot of features in its structure. We have enriched our project with visualization using Kibana visualization. The designed user interface is made more dynamic. Thus, people entering the system can easily exit the system after using the system and performing the necessary operations.
+       Python was rich in visuality, easy to understand by people, and we preferred the programming language because it had a lot of features in its structure. 
 
 
 ** 1.3 Glossary
