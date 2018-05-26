@@ -108,7 +108,8 @@ All the elements that can help the user from the system are in the category when
 
             This document should read "Student Evaluation Performance System" provides details and information about the design of the project.
 
-        Python is an object-oriented, interactive, modular, handy high-level programming language. Python graphical faces are very convenient to use in intermediate design, web site construction, database access, software and games. It has a dynamic structure and can be integrated very quickly and easily into languages. Python is a programming language that can perform operations quickly and dynamically with the system. 
+        Python is an object-oriented, interactive, modular, handy high-level programming language. Python graphical faces are very convenient to use in intermediate design, web site construction, database access, software and games. It has a dynamic structure and can be integrated very quickly and easily into languages. Python is a programming language that can perform operations quickly and dynamically with the system.
+ 
        Kibana provides diversity and ease of visualization. We can make a transition by clicking on the overview part in the system by naming the cluster part in Kibana.
 There are various graphics on this page. It is possible to reach the index number, node number, document pages. Elasticsearch  it allows us to easily visualize the indices found. Once visualization has been enabled, it is possible to do so without reaching various tables. Using Elasticsearch summaries, you can create charts that show the trends, increments, and diversions you need.
 
