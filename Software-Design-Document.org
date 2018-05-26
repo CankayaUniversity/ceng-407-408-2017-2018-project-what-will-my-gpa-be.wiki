@@ -155,7 +155,10 @@ The class diagram consists of four tables. User, Controller, Report, UserInfo ta
 
 *Description:*
 
-FunctionTrainedData table contains path of trained data files. Trained data can obtain after finding pattern from machine learning algorithms. When user want to use any prediction function, these trained data uses or updates. After analyzing or retrain data, related files should update.
+Users tables contains information of students, professors, department head, faculty head and university head. 
+Student's added course informations such as course name, course grade and semester are stored in gpas table. All changes about courses happens in this table.
+System provides to create machine learning models and prediction using this models. Therefore, our models information and their paths are stored in models table.
+Models are created by using grade and student csv files. Each row includes model algorithm. For instance, If data trained with logistic regression algorithm name is logistic. Not only models information stored but accuracy and loss of model as well. If model is default then related prediction function use that model.
 
 *** 2.1.3 Sequence Diagram
 
