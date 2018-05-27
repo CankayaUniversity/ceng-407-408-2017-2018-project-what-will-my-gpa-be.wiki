@@ -1,0 +1,68 @@
+** User Plan
+** Table of Contents
+1. [[#Overview][Overview]]
+1. [[#2-user-interface][User Interface]]
+
+ * [[#21-web-site][2.1 Web Site]]
+
+** 1. Overview
+Student Performance Evaluation System is a web site for students to learn future predictions of gpa, course grade, length of study and dropout for a our university. Another objective is to allow information to our rector, university head, faculty head and professors about our university's old data with reports. There will be two different interfaces for students and other users. 
+
+On students’ side, they have three options. They can calculate new predictions, add new courses, access list of courses and also they can edit courses.
+
+On other users’ side, they have four options. They can create machine learning models or save these models in files for new calculations of predictions. They can see reports of university data by years/semesters. They can add new student or grade data file for analyzing.
+
+** 2. User Interface
+** 2.1 Web Site
+
+Firstly, all users have to login to the system by entering username and password for performing various actions by clicking login button (Figure 2). If they dont have an account, they should register to our system. You can register the system with clicking register button. This register page will open(Figure 3). After all registering and logging ,according to user type, their homepage will change.
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/Anasayfa.PNG]]
+***** /Figure 1 Student Performance Evuluation System/ 
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/login.png]]
+***** /Figure 2 Login Panel/
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/login.png]]
+***** /Figure 3 Register Panel/
+
+After loginning the system,If you are a student, you will see and use this homepage (Figure 4). There are three links; Add Courses, Show All Courses and Prediction. You can go to add courses page by clicking the link. You can go to show all courses page by clicking the link. You can go to predictions page by clicking the link. You can logout from the system by clicking back button.
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/student.PNG]]
+***** /Figure 4 Student Panel/
+
+
+This page is the add courses page(Figure 5). You can add courses with semesters, grades and names. "+" button means that you can add two or more courses at the same time. After "+" button clicked, you see "-" button, this means that you can delete course that you dont want to add.
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/student.PNG]]
+***** /Figure 5 Add Courses Page/
+
+This page is the show all courses page(Figure 6). You can access the list of your added courses. And also, you can edit courses with by clicking edit courses button. 
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/student.PNG]]
+***** /Figure 6 Show All Courses Page/
+
+This page is the edit courses page (Figure 7). You can edit your own course informations and also you can delete courses with select the 'delete' option to right dropdownlist.
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/student.PNG]]
+***** /Figure 7 Edit Courses Page/
+
+This page is the predictions home page (Figure 8). There are four different option for predictions. You can access each page by clicking their links.
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/student.PNG]]
+***** /Figure 8 Predictions Home Page/
+
+This page is the  gpa predictions home page (Figure 9). This page design is same with dropout prediction page and length of a study prediction page. If you click "Predict" button. The predicted value is displayed in the page.
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/gpa.PNG]]
+***** /Figure 9 GPA Prediction Home Page/
+
+This page is the gpa predictions home page (Figure 10). Unlike other prediction pages, it includes one textbox for which course grade you  want to predict. If you click "Predict" button. The predicted value is displayed in the page.
+
+[[https://github.com/CankayaUniversity/ceng-407-408-project-what-will-my-gpa-be/blob/master/src/images/gpa.PNG]]
+***** /Figure 10 Course Grade Prediction Home Page/
+
+If you are not a student, you will see and use this homepage (Figure 11). There are four links; add new student data file, add new grade data file, create model and report. You can go each page by clicking with links.
+
+
+
+
