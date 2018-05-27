@@ -110,7 +110,7 @@ All the elements that can help the user from the system are in the category when
 
         Python is an object-oriented, interactive, modular, handy high-level programming language. Python graphical faces are very convenient to use in intermediate design, web site construction, database access, software and games. It has a dynamic structure and can be integrated very quickly and easily into languages. Python is a programming language that can perform operations quickly and dynamically with the system.
 
-       Python was rich in visuality, easy to understand by people, and we preferred the programming language because it had a lot of features in its structure. 
+       Python was rich in visuality and easy to maintain. Thanks to Python, we used Flask for web development. Flask is a micro framework for Python. Flask provides diversity and ease of visualization. We can easily combine Python code to Flask so that way the design of the web site becomes more dynamic. We preferred Python programming language that can perform operations quickly and dynamically because it had a lot of features in its structure. Thus, people entering the system can easily exit the system after using the system and performing the necessary operations. The designed user interface is made more dynamic. 
 
 
 ** 1.3 Glossary
