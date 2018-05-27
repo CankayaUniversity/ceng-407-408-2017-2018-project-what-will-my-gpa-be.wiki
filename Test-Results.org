@@ -1,4 +1,11 @@
-** Individual Test Results 
+*** Table of Contents
+ * [[#1-individual-test-results][1. Individual Test Results]]
+ * [[#2-summary-of-test-results][2. Summary of Test Results ]]
+ * [[#3-exit-criteria][3. Exit Criteria ]]
+ * [[#4-conclusion][4. Conclusion ]]
+
+
+** 1. Individual Test Results 
 |---+---+-----|
 |TC ID |Priority|Date Run|Run By|Result|Explanation|
 |MWPM.PLG.01|	H	|01.05.2018|Meltem Daşdemir|Pass|Enter a valid username and password
@@ -23,7 +30,7 @@
 |MWP.RP.02|	M	|05.05.2018|Efnan Gülkanat|Pass|If users give invalid parameters to report, then display error message.
 
 
-** Summary of Test Results 
+** 2. Summary of Test Results 
 
 |---+---+-----|
 |Priority| Number of TCs |Executed |Passed |
@@ -32,7 +39,7 @@
 |L|0|0|0|
 |Total|20|20|20|
 
-** Exit Criteria
+** 3. Exit Criteria
 
 We have executed all test cases and 100% of test cases are passed. Also, 100% of
 high and medium priority test cases are passed. Software development activities are
@@ -48,7 +55,7 @@ within the anticipated timeline. Exit criteria is met.
 |Verify if software development activities are completed within the projected cost.|M|
 |Verify if software development activities are completed within the projected timelines.|M|
 
-** Conclusion
+** 4. Conclusion
 
 This section includes the test results of the project “Student Performance Evaluation System”. The test cases
 are implemented and 100% of the test cases are completed successfully. Software
